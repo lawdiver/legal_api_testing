@@ -1,18 +1,21 @@
 # Legal API testing
 
-Input datasets and answer keys for testing a legal research API, or any product that checks citations, searches case law, or retrieves a case by name or citation.
-
-These sets are copied here so a test harness can live on its own.
+**This repo is the single home for LawDiver / legal-API testing datasets.**  
+Authoring copies may still live under `casediver`; rebuild here with `node scripts/package-datasets.mjs`.
 
 Every suite splits **inputs** (what you send) from **answer keys** (what a correct product returns). Do not send the answer-key files to the system under test.
 
-| Suite | What you send | Cases | Answer key |
+**Start here:** [`CATALOG.md`](CATALOG.md) — every suite, what it actually tests, and whether the answer key is reliable.
+
+| Suite | What you send | Cases | Answer key reliability |
 |---|---|---:|---|
-| [Cite checker](datasets/citechecker/README.md) | A citation string | 5,300 + 1,006 + 100 | Verdict, and why |
-| [Search](datasets/search/README.md) | A research query | 3,000 + 77 graded | Landmark case, when one exists |
-| [Case-name retrieval](datasets/case-name-retrieval/README.md) | A case caption | 1,461 + 6 landmarks | The reporter locator of that case |
-| [Citation retrieval](datasets/citation-retrieval/README.md) | A citation string | 5,300 + 8 landmarks | Hit, corrected hit, or no hit |
-| [CLR bulk repair](datasets/clr-bulk-repair/README.md) | A cite, a case name, or a research query | 16 in each list | The reporter cite the bulk file omitted |
+| [Cite checker](datasets/citechecker/README.md) | A citation string | 5,350 + slices | Reliable (Anatomy 480 = partial) |
+| [Search](datasets/search/README.md) | A research query | 3,000 + 77 + 200 held-out | Partial / reliable golden / none |
+| [Case-name retrieval](datasets/case-name-retrieval/README.md) | A case caption | 1,461 + 6 landmarks | Reliable |
+| [Citation retrieval](datasets/citation-retrieval/README.md) | A citation string | 5,350 + 8 landmarks | Reliable |
+| [CLR bulk repair](datasets/clr-bulk-repair/README.md) | Cite, name, or query | 16 × 3 | Reliable |
+| [API smoke](datasets/api-smoke/README.md) | Path + body | 11 | Smoke expects only |
+| [Document cite-check](datasets/document-citecheck/README.md) | Florida PDFs | 20 | None (fixtures) |
 
 Counts and family totals are in [`datasets/manifest.json`](datasets/manifest.json).
 
