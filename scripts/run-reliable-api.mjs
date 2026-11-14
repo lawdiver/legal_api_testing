@@ -184,13 +184,63 @@ if (!RESUME && existsSync(MISS_JSONL)) {
   writeFileSync(MISS_JSONL, '', 'utf8');
 }
 
+const PROGRESS_PATH = resolve(OUT, 'progress.json');
+
+function emptyTotals() {
+  return { done: 0, total: 0, accept: 0, partial: 0, reject: 0, outside: 0, error: 0 };
+}
+
+/** Restore suite counters from a prior progress.json so --resume keeps scores. */
+function loadResumedSuites() {
+  if (!RESUME || !existsSync(PROGRESS_PATH)) {
+    return { suites: {}, totals: emptyTotals(), startedAt: new Date().toISOString() };
+  }
+  try {
+    const prior = JSON.parse(readFileSync(PROGRESS_PATH, 'utf8'));
+    const suites = {};
+    const totals = emptyTotals();
+    for (const [id, s] of Object.entries(prior.suites || {})) {
+      suites[id] = {
+        id,
+        total: s.total || 0,
+        done: s.done || 0,
+        accept: s.accept || 0,
+        partial: s.partial || 0,
+        reject: s.reject || 0,
+        outside: s.outside || 0,
+        error: s.error || 0,
+        byFamily: s.byFamily || {},
+        samples: Array.isArray(s.samples) ? s.samples.slice(0, 80) : [],
+      };
+      totals.total += suites[id].total;
+      totals.done += suites[id].done;
+      for (const band of ['accept', 'partial', 'reject', 'outside', 'error']) {
+        totals[band] += suites[id][band];
+      }
+    }
+    console.log(
+      `Resuming ${completedIds.size} completed ids; restored ${Object.keys(suites).length} suite scoreboards`,
+    );
+    return {
+      suites,
+      totals,
+      startedAt: prior.startedAt || new Date().toISOString(),
+    };
+  } catch (err) {
+    console.warn('Could not restore progress.json; starting scoreboards fresh:', err?.message || err);
+    return { suites: {}, totals: emptyTotals(), startedAt: new Date().toISOString() };
+  }
+}
+
+const resumed = loadResumedSuites();
+
 const state = {
-  startedAt: new Date().toISOString(),
+  startedAt: resumed.startedAt,
   base: BASE,
   dedupeNote:
     'Skipped overruled-100, clr-gap-50, state-1006, anatomy-480, citation-retrieval-5350 (covered by 5300 / different grading of same cites).',
-  suites: {},
-  totals: { done: 0, total: 0, accept: 0, partial: 0, reject: 0, outside: 0, error: 0 },
+  suites: resumed.suites,
+  totals: resumed.totals,
   lastReportAt: Date.now(),
   finished: false,
   resumedCompletedIds: completedIds.size,
@@ -211,6 +261,11 @@ function ensureSuite(id, total) {
       samples: [],
     };
     state.totals.total += total;
+  } else if (state.suites[id].total !== total) {
+    // Keep restored done/accept counts; only fix total if the suite definition changed.
+    const delta = total - state.suites[id].total;
+    state.suites[id].total = total;
+    state.totals.total += delta;
   }
   return state.suites[id];
 }
@@ -221,6 +276,13 @@ function qualityDenom(s) {
 
 function recordScore(suiteId, band, sample) {
   const s = state.suites[suiteId];
+  // Unique-id scoring: never double-count a row across resume / retries.
+  const idKey = `${suiteId}:${sample?.id ?? `${s.done + 1}`}`;
+  if (completedIds.has(idKey)) {
+    return;
+  }
+  completedIds.add(idKey);
+
   s.done += 1;
   s[band] = (s[band] || 0) + 1;
   state.totals.done += 1;
@@ -230,9 +292,6 @@ function recordScore(suiteId, band, sample) {
     s.byFamily[family] = { accept: 0, partial: 0, reject: 0, outside: 0, error: 0 };
   }
   s.byFamily[family][band] = (s.byFamily[family][band] || 0) + 1;
-
-  const idKey = `${suiteId}:${sample?.id ?? s.done}`;
-  completedIds.add(idKey);
 
   if (band !== 'accept' && band !== 'partial') {
     appendFileSync(
@@ -593,18 +652,26 @@ async function runClrBulkRepair() {
   ensureSuite('clr-bulk-repair', all.length);
   const todo = all.filter((r) => !alreadyDone('clr-bulk-repair', `${r.id}:${r.mode}`));
 
+  /** Scope CLR search to the row's court family so FL/NY are not drowned by federal NL rank. */
+  function clrSearchJurisdiction(row) {
+    const id = String(row.id || '');
+    if (id.startsWith('fl-')) return { type: 'one_state_plus_federal', state: 'FL' };
+    if (id.startsWith('ny-')) return { type: 'one_state_plus_federal', state: 'NY' };
+    if (id.startsWith('scotus-')) return { type: 'us_supreme_court' };
+    if (id.startsWith('dist-')) return { type: 'all_federal' };
+    return { type: 'all_states_and_federal' };
+  }
+
   await mapPool(todo, CONCURRENCY, async (row) => {
     const rowId = `${row.id}:${row.mode}`;
     let json;
     let status;
     if (row.mode === 'search') {
-      // Jurisdiction is required. CLR probes span FL / NY / SCOTUS / D.D.C.,
-      // so use the broadest published scope rather than all_federal alone.
       ({ status, json } = await api('POST', '/api/v1/search', {
         query: row.query,
         searchType: 'auto',
         limit: 10,
-        jurisdiction: { type: 'all_states_and_federal' },
+        jurisdiction: clrSearchJurisdiction(row),
       }));
       const results = json?.results || json?.cases || [];
       const blob = results
