@@ -2,13 +2,15 @@
 
 Send a citation. The product should say whether it is a real authority, what is wrong if it is not, and (for overruled law) that the case is no longer good law.
 
-Three banks. The 5,300-item set is the one to run. The other two are the earlier banks it was built from, kept so a harness can run a smaller or differently labeled slice.
+The combined suite is the one to run for accuracy. The others are focused or predecessor slices. Full reliability notes: [`../../CATALOG.md`](../../CATALOG.md).
 
-| Bank | Inputs | Answer key | Rows |
-|---|---|---|---:|
-| Combined suite | [`5300/inputs.json`](5300/inputs.json) | [`5300/answer-key.json`](5300/answer-key.json) | 5,300 |
-| Per-state bank | [`state-1006/inputs.json`](state-1006/inputs.json) | [`state-1006/bank.json`](state-1006/bank.json) | 1,006 |
-| Overruled only | [`overruled-100/inputs.json`](overruled-100/inputs.json) | [`overruled-100/answer-key.json`](overruled-100/answer-key.json) | 100 |
+| Bank | Inputs | Answer key | Rows | Key reliability |
+|---|---|---|---:|---|
+| Combined suite | [`5300/inputs.json`](5300/inputs.json) | [`5300/answer-key.json`](5300/answer-key.json) | 5,350 | Reliable |
+| Per-state bank | [`state-1006/inputs.json`](state-1006/inputs.json) | [`state-1006/bank.json`](state-1006/bank.json) | 1,006 | Reliable |
+| Overruled only | [`overruled-100/inputs.json`](overruled-100/inputs.json) | [`overruled-100/answer-key.json`](overruled-100/answer-key.json) | 100 | Reliable |
+| CLR-gap only | [`clr-gap-50/inputs.json`](clr-gap-50/inputs.json) | [`clr-gap-50/answer-key.json`](clr-gap-50/answer-key.json) | 50 | Reliable |
+| Anatomy 480 | [`anatomy-480/inputs.json`](anatomy-480/inputs.json) | [`anatomy-480/answer-key.json`](anatomy-480/answer-key.json) | 480 | Partial / baseline |
 
 Human-readable twins sit next to the JSON (`inputs.md`, `answer-key.md`, `bank.md`). The JSON is what a runner should load. Each input row is `{ "id", "query" }` in the smaller `inputs.json` files. The 5,300 `inputs.json` keeps the original wrapper (`n`, `id`, `cite`).
 

@@ -12647,4 +12647,4 @@ This bank is meant to be audited by a stronger model or a human before it is tru
 
 ## Machine-readable copy
 
-The same bank is emitted as JSON for harness use: `bank.json`.
+The same bank is emitted as JSON for harness use: `docs/citecheck-test-bank.json`.

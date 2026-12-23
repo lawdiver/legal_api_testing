@@ -1,0 +1,93 @@
+[
+  {
+    "id": "irs-2018-31-status",
+    "family": "tax",
+    "path": "/api/v1/tax/retrieve",
+    "body": { "query": "Rev. Proc. 2018-31", "mode": "retrieve" },
+    "expect": { "statusNot": "ok", "bodyHas": "superseded" }
+  },
+  {
+    "id": "treaty-france-in-force",
+    "family": "tax",
+    "path": "/api/v1/tax/treaty",
+    "body": { "country": "France", "mode": "search", "limit": 10 },
+    "expect": { "anyInForceTitle": "France" }
+  },
+  {
+    "id": "treaty-uk-country-rank",
+    "family": "tax",
+    "path": "/api/v1/tax/treaty",
+    "body": { "country": "United Kingdom", "mode": "search", "limit": 5 },
+    "expect": { "topParty": "United Kingdom" }
+  },
+  {
+    "id": "treaty-uk-article-10",
+    "family": "tax",
+    "path": "/api/v1/tax/treaty",
+    "body": { "ldId": 800200200000013, "article": "Article 10 — Dividends", "mode": "retrieve" },
+    "expect": { "articleLabel": "Article 10" }
+  },
+  {
+    "id": "treaty-canada-income",
+    "family": "tax",
+    "path": "/api/v1/tax/treaty",
+    "body": { "country": "Canada", "query": "income", "mode": "search", "limit": 10 },
+    "expect": { "anyTitleIncludes": "Canada" }
+  },
+  {
+    "id": "cite-roe-not-dobbs-first",
+    "family": "caselaw",
+    "path": "/api/v1/search",
+    "body": {
+      "query": "410 U.S. 113",
+      "searchType": "citation",
+      "jurisdiction": { "type": "us_supreme_court" },
+      "limit": 5
+    },
+    "expect": { "firstNameIncludes": "Roe" }
+  },
+  {
+    "id": "name-iqbal",
+    "family": "caselaw",
+    "path": "/api/v1/search",
+    "body": {
+      "query": "Ashcroft v. Iqbal",
+      "jurisdiction": { "type": "all_federal" },
+      "limit": 5
+    },
+    "expect": { "anyNameIncludes": "Iqbal" }
+  },
+  {
+    "id": "batson-post-2015",
+    "family": "caselaw",
+    "path": "/api/v1/search",
+    "body": {
+      "query": "Batson",
+      "jurisdiction": { "type": "federal_circuit", "circuit": "5" },
+      "filters": { "dateFrom": "2015-01-01" },
+      "limit": 5
+    },
+    "expect": { "minResults": 1 }
+  },
+  {
+    "id": "zod-state-required",
+    "family": "caselaw",
+    "path": "/api/v1/search",
+    "body": { "query": "negligence", "jurisdiction": { "type": "one_state" }, "limit": 1 },
+    "expect": { "errorMessageIncludes": "state" }
+  },
+  {
+    "id": "tm-tmep-1209",
+    "family": "trademark",
+    "path": "/api/v1/trademark/search",
+    "body": { "query": "TMEP 1209", "mode": "search", "limit": 5 },
+    "expect": { "anySection": "1209" }
+  },
+  {
+    "id": "tm-courtIds-ttab",
+    "family": "trademark",
+    "path": "/api/v1/trademark/case",
+    "body": { "query": "likelihood of confusion", "courtIds": ["ttab"], "limit": 5 },
+    "expect": { "allCourts": "ttab" }
+  }
+]

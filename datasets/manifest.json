@@ -1,7 +1,10 @@
 {
-  "packagedAt": "2026-09-28T18:18:35.470Z",
+  "packagedAt": "2026-12-23T01:33:34.359Z",
   "sourceRepo": "dumpsticks/casediver",
-  "citechecker5300": 5300,
+  "catalog": "CATALOG.md",
+  "citechecker5300": 5350,
+  "citecheckerClrGap50": 50,
+  "citecheckerAnatomy480": 480,
   "citecheckerFamilies": {
     "perfect": 1782,
     "outright_hallucination": 1403,
@@ -39,10 +42,11 @@
     "ip_authority": 5,
     "parallel_trap": 1,
     "wrong_state_regional": 1,
-    "federal_fabrication": 2
+    "federal_fabrication": 2,
+    "clr_gap": 50
   },
   "citationRetrievalClasses": {
-    "exact_citation": 2032,
+    "exact_citation": 2082,
     "no_such_case": 1493,
     "vendor_or_fake": 50,
     "form_variant": 203,
@@ -58,7 +62,7 @@
     "needs_antecedent": 47,
     "caption_normalization": 7
   },
-  "caseNameRetrieval": 1461,
+  "caseNameRetrieval": 1462,
   "state1006Aspects": {
     "federal_landmark": 1,
     "parallel_cite": 35,
@@ -96,5 +100,6 @@
     "citation": 8,
     "name": 6,
     "total": 77
-  }
+  },
+  "apiSmoke": 11
 }

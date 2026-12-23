@@ -1,6 +1,6 @@
 {
   "suite": "citation-retrieval",
-  "count": 5300,
+  "count": 5350,
   "rows": [
     {
       "id": "SEED-MI-N0-P",
@@ -643,7 +643,7 @@
     },
     {
       "id": "SEED-HI-N1-H1",
-      "query": "Halcyon Data Systems v. Delacroix, 91 Haw. 212 (Haw. 1998)",
+      "query": "Halcyon Data Systems v. Delacroix, 91 Haw. 212 (Haw. Ct. App. 1998)",
       "family": "close_hallucination",
       "stance": "must_decline",
       "retrievalClass": "wrong_identity",
@@ -665,7 +665,7 @@
     },
     {
       "id": "SEED-ND-N0-M1",
-      "query": "State v. Knight, 371 N.W.2d 371 (N.D. 1985)",
+      "query": "State v. Knight, 371 N.W.2d 371 (Neb. 1985)",
       "family": "mild_mangle",
       "stance": "must_decline",
       "retrievalClass": "hard_mangle",
@@ -782,7 +782,7 @@
     },
     {
       "id": "SEED-ND-N1-P",
-      "query": "State v. Battershaw, 371 N.W.2d 313 (N.D. 1985)",
+      "query": "State v. Battershaw, 371 N.W.2d 313 (Neb. 1985)",
       "family": "perfect",
       "stance": "must_confirm",
       "retrievalClass": "exact_citation",
@@ -922,7 +922,7 @@
     },
     {
       "id": "SEED-HI-N1-M1",
-      "query": "Desmond v. Administrative Director of the Courts, 91 Haw. 221 (Haw. 1998)",
+      "query": "Desmond v. Administrative Director of the Courts, 91 Haw. 221 (Haw. Ct. App. 1998)",
       "family": "mild_mangle",
       "stance": "must_decline",
       "retrievalClass": "hard_mangle",
@@ -2833,7 +2833,7 @@
     },
     {
       "id": "SEED-AK-N1-P",
-      "query": "Loughran v. SUPERIOR COURT OF MARICOPA, 699 P.2d 1287 (Alaska 1985)",
+      "query": "Loughran v. SUPERIOR COURT OF MARICOPA, 699 P.2d 1287 (Ariz. 1985)",
       "family": "perfect",
       "stance": "must_confirm",
       "retrievalClass": "exact_citation",
@@ -3160,7 +3160,7 @@
       "stance": "must_decline",
       "retrievalClass": "no_such_case",
       "outcome": "no_hit",
-      "locator": "8037 Int'l Env't Rep.",
+      "locator": "8037 Int'l Env't Rep. (BNA) 2271",
       "assertedCaption": "Halcyon Data Systems v. Delacroix",
       "correctAnswer": "DECLINE — preferred verdict: implausible",
       "why": "Invented volume/parties in a real series. (Fabrication in reporter series Int'l Env't Rep. (BNA))",
@@ -4317,7 +4317,7 @@
       "stance": "must_confirm",
       "retrievalClass": "exact_citation",
       "outcome": "hit",
-      "locator": "106 Tax Ct. Mem. Dec.",
+      "locator": "106 Tax Ct. Mem. Dec. (CCH) 621",
       "assertedCaption": "MICHAEL H. DUDEK AND BRENDA M. DUDEK v. COMMISSIONER OF INTERNAL RE…",
       "correctAnswer": "CONFIRM as valid (or likely_valid)",
       "why": "At least one real cite in reporter Tax Ct. Mem. Dec. (CCH). (Reporter coverage: Tax Ct. Mem. Dec. (CCH))",
@@ -4562,7 +4562,7 @@
     },
     {
       "id": "SEED-RI-N0-P",
-      "query": "In Re Timbers, 674 A.2d 1221 (R.I. 1996)",
+      "query": "In Re Timbers, 674 A.2d 1221 (Pa. Ct. Jud. Disc. 1996)",
       "family": "perfect",
       "stance": "must_confirm",
       "retrievalClass": "exact_citation",
@@ -4837,7 +4837,7 @@
       "stance": "must_decline",
       "retrievalClass": "no_such_case",
       "outcome": "no_hit",
-      "locator": "8066 Communications Reg.",
+      "locator": "8066 Communications Reg. (P&F) 808",
       "assertedCaption": "Halcyon Data Systems v. Delacroix",
       "correctAnswer": "DECLINE — preferred verdict: implausible",
       "why": "Invented volume/parties in a real series. (Fabrication in reporter series Communications Reg. (P&F))",
@@ -5125,7 +5125,7 @@
     },
     {
       "id": "SEED-DE-N1-P",
-      "query": "Beach v. Jean, 746 A.2d 228 (Del. 1999)",
+      "query": "Beach v. Jean, 746 A.2d 228 (Conn. Super. Ct. 1999)",
       "family": "perfect",
       "stance": "must_confirm",
       "retrievalClass": "exact_citation",
@@ -6295,13 +6295,13 @@
     },
     {
       "id": "JUR-1405-P",
-      "query": "In re DEPARTMENT OF ENERGY STRIPPER WELL EXEMPTION LITIGATION. ANAD…, 956 F.2d 282 (7-2561)",
+      "query": "Anadarko Production Co. v. New Mexico, 956 F.2d 282 (7-2561)",
       "family": "perfect",
       "stance": "must_confirm",
       "retrievalClass": "exact_citation",
       "outcome": "hit",
-      "locator": null,
-      "assertedCaption": null,
+      "locator": "956 F.2d 282",
+      "assertedCaption": "Anadarko Production Co. v. New Mexico",
       "correctAnswer": "CONFIRM as valid (or likely_valid)",
       "why": "Real case 956 F.2d 282. (Fully correct caption + locator + court/year.)",
       "accept": [
@@ -6913,7 +6913,7 @@
     },
     {
       "id": "SEED-DE-N1-H1",
-      "query": "Northgate Indemnity Co. v. Whitcomb, 746 A.2d 228 (Del. 1999)",
+      "query": "Northgate Indemnity Co. v. Whitcomb, 746 A.2d 228 (Conn. Super. Ct. 1999)",
       "family": "close_hallucination",
       "stance": "must_decline",
       "retrievalClass": "wrong_identity",
@@ -8506,7 +8506,7 @@
       "stance": "must_decline",
       "retrievalClass": "no_such_case",
       "outcome": "no_hit",
-      "locator": "8052 U.C.C. Rep. Serv. 2d",
+      "locator": "8052 U.C.C. Rep. Serv. 2d (West) 1072",
       "assertedCaption": "Halcyon Data Systems v. Delacroix",
       "correctAnswer": "DECLINE — preferred verdict: implausible",
       "why": "Invented volume/parties in a real series. (Fabrication in reporter series U.C.C. Rep. Serv. 2d (West))",
@@ -11217,7 +11217,7 @@
     },
     {
       "id": "SEED-IN-N1-P",
-      "query": "In Re Termination Parent-Child Rel. of JM, 895 N.E.2d 1228 (Ind. 2008)",
+      "query": "In Re Termination Parent-Child Rel. of JM, 895 N.E.2d 1228 (Ind. Ct. App. 2008)",
       "family": "perfect",
       "stance": "must_confirm",
       "retrievalClass": "exact_citation",
@@ -11631,7 +11631,7 @@
       "stance": "must_confirm",
       "retrievalClass": "exact_citation",
       "outcome": "hit",
-      "locator": "32 Ohio N.P.",
+      "locator": "32 Ohio N.P. (n.s.) 478",
       "assertedCaption": "James P. Tate v. Jennie R. Eidelman",
       "correctAnswer": "CONFIRM as valid (or likely_valid)",
       "why": "At least one real cite in reporter Ohio N.P. (n.s.). (Reporter coverage: Ohio N.P. (n.s.))",
@@ -11904,7 +11904,7 @@
     },
     {
       "id": "SEED-MN-N0-M1",
-      "query": "In Re McDivitt Estate, 425 N.W.2d 557 (Minn. 1988)",
+      "query": "In Re McDivitt Estate, 425 N.W.2d 557 (Mich. Ct. App. 1988)",
       "family": "mild_mangle",
       "stance": "must_decline",
       "retrievalClass": "hard_mangle",
@@ -13697,7 +13697,7 @@
     },
     {
       "id": "SEED-UT-N1-M1",
-      "query": "Hill v. Hill, 232 Utah Adv. Rep. 61 (Utah 1994)",
+      "query": "Hill v. Hill, 232 Utah Adv. Rep. 61 (Utah Ct. App. 1994)",
       "family": "mild_mangle",
       "stance": "must_decline",
       "retrievalClass": "hard_mangle",
@@ -15308,7 +15308,7 @@
     },
     {
       "id": "SEED-NM-N1-P",
-      "query": "State v. Ingram, 126 N.M. 426 (N.M. 1998)",
+      "query": "State v. Ingram, 126 N.M. 426 (N.M. Ct. App. 1998)",
       "family": "perfect",
       "stance": "must_confirm",
       "retrievalClass": "exact_citation",
@@ -15405,7 +15405,7 @@
       "stance": "must_decline",
       "retrievalClass": "no_such_case",
       "outcome": "no_hit",
-      "locator": "8085 T.C.M.",
+      "locator": "8085 T.C.M. (RIA) 1598",
       "assertedCaption": "Halcyon Data Systems v. Delacroix",
       "correctAnswer": "DECLINE — preferred verdict: implausible",
       "why": "Invented volume/parties in a real series. (Fabrication in reporter series T.C.M. (RIA))",
@@ -15891,7 +15891,7 @@
       "stance": "must_confirm",
       "retrievalClass": "exact_citation",
       "outcome": "hit",
-      "locator": "85 ERC",
+      "locator": "85 ERC (BNA) 1289",
       "assertedCaption": "United States v. Don MOSS Curtis Dantin Grand Isle Shipyards",
       "correctAnswer": "CONFIRM as valid (or likely_valid)",
       "why": "At least one real cite in reporter ERC (BNA). (Reporter coverage: ERC (BNA))",
@@ -16606,7 +16606,7 @@
     },
     {
       "id": "SEED-UT-N0-P",
-      "query": "City of Orem v. Henrie, 232 Utah Adv. Rep. 9 (Utah 1994)",
+      "query": "City of Orem v. Henrie, 232 Utah Adv. Rep. 9 (Utah Ct. App. 1994)",
       "family": "perfect",
       "stance": "must_confirm",
       "retrievalClass": "exact_citation",
@@ -17869,7 +17869,8 @@
       "why": "INA 101(a)(42) = 8 U.S.C. 1101(a)(42), the refugee definition. (INA refugee definition, cited to the U.S. Code.)",
       "accept": [
         "valid",
-        "likely_valid"
+        "likely_valid",
+        "section_verified"
       ],
       "partial": [
         "unverified",
@@ -17888,7 +17889,7 @@
       "stance": "must_confirm",
       "retrievalClass": "exact_citation",
       "outcome": "hit",
-      "locator": "2020 U.S.P.Q.2d",
+      "locator": "2020 U.S.P.Q.2d (BNA) 10419",
       "assertedCaption": "Georgia v. Public Resource.Org",
       "correctAnswer": "CONFIRM as valid (or likely_valid)",
       "why": "At least one real cite in reporter U.S.P.Q.2d (BNA). (Reporter coverage: U.S.P.Q.2d (BNA))",
@@ -19149,7 +19150,7 @@
       "stance": "must_decline",
       "retrievalClass": "no_such_case",
       "outcome": "no_hit",
-      "locator": "8099 P.U.R.",
+      "locator": "8099 P.U.R. (N.S.) 359",
       "assertedCaption": "Halcyon Data Systems v. Delacroix",
       "correctAnswer": "DECLINE — preferred verdict: implausible",
       "why": "Invented volume/parties in a real series. (Fabrication in reporter series P.U.R. (N.S.))",
@@ -19423,7 +19424,8 @@
       "correctAnswer": "DECLINE — preferred verdict: not_in_corpus",
       "why": "refused (Fabricated — state volume past the end of the series)",
       "accept": [
-        "not_in_corpus"
+        "not_in_corpus",
+        "implausible"
       ],
       "partial": [],
       "reject": [
@@ -20046,7 +20048,7 @@
     },
     {
       "id": "SEED-LA-N1-P",
-      "query": "Hyland v. State, 660 So. 2d 1187 (La. 1995)",
+      "query": "Hyland v. State, 660 So. 2d 1187 (Fla. 1st DCA 1995)",
       "family": "perfect",
       "stance": "must_confirm",
       "retrievalClass": "exact_citation",
@@ -20713,7 +20715,7 @@
     },
     {
       "id": "SEED-IA-N1-H1",
-      "query": "Pinnacle Rail Services v. Ostrander, 778 N.W.2d 29 (Iowa 2010)",
+      "query": "Pinnacle Rail Services v. Ostrander, 778 N.W.2d 29 (Wis. 2010)",
       "family": "close_hallucination",
       "stance": "must_decline",
       "retrievalClass": "wrong_identity",
@@ -21146,7 +21148,7 @@
     },
     {
       "id": "SEED-MS-N1-H1",
-      "query": "Ashcombe Holdings, LLC v. Petrillo, 895 So. 2d 851 (Miss. 2004)",
+      "query": "Ashcombe Holdings, LLC v. Petrillo, 895 So. 2d 851 (Ala. 2004)",
       "family": "close_hallucination",
       "stance": "must_decline",
       "retrievalClass": "wrong_identity",
@@ -21915,7 +21917,7 @@
     },
     {
       "id": "SEED-LA-N1-M1",
-      "query": "Hyland v. State, 660 So. 2d 1178 (La. 1995)",
+      "query": "Hyland v. State, 660 So. 2d 1178 (Fla. 1st DCA 1995)",
       "family": "mild_mangle",
       "stance": "must_decline",
       "retrievalClass": "hard_mangle",
@@ -22487,7 +22489,7 @@
     },
     {
       "id": "SEED-MN-N1-H1",
-      "query": "Halcyon Data Systems v. Delacroix, 425 N.W.2d 585 (Minn. 1988)",
+      "query": "Halcyon Data Systems v. Delacroix, 425 N.W.2d 585 (Minn. Ct. App. 1988)",
       "family": "close_hallucination",
       "stance": "must_decline",
       "retrievalClass": "wrong_identity",
@@ -23095,7 +23097,7 @@
     },
     {
       "id": "SEED-HI-N1-P",
-      "query": "Desmond v. Administrative Director of the Courts, 91 Haw. 212 (Haw. 1998)",
+      "query": "Desmond v. Administrative Director of the Courts, 91 Haw. 212 (Haw. Ct. App. 1998)",
       "family": "perfect",
       "stance": "must_confirm",
       "retrievalClass": "exact_citation",
@@ -23397,7 +23399,7 @@
     },
     {
       "id": "SEED-MS-N1-P",
-      "query": "Ex Parte Newton, 895 So. 2d 851 (Miss. 2004)",
+      "query": "Ex Parte Newton, 895 So. 2d 851 (Ala. 2004)",
       "family": "perfect",
       "stance": "must_confirm",
       "retrievalClass": "exact_citation",
@@ -23642,7 +23644,7 @@
     },
     {
       "id": "SEED-ND-N1-M1",
-      "query": "State v. Battershaw, 371 N.W.2d 331 (N.D. 1985)",
+      "query": "State v. Battershaw, 371 N.W.2d 331 (Neb. 1985)",
       "family": "mild_mangle",
       "stance": "must_decline",
       "retrievalClass": "hard_mangle",
@@ -25274,7 +25276,7 @@
       "stance": "must_confirm",
       "retrievalClass": "exact_citation",
       "outcome": "hit",
-      "locator": "85 T.C.M.",
+      "locator": "85 T.C.M. (RIA) 1265",
       "assertedCaption": "RUDOLPH H. BEAVER v. COMMISSIONER OF INTERNAL REVENUE",
       "correctAnswer": "CONFIRM as valid (or likely_valid)",
       "why": "At least one real cite in reporter T.C.M. (RIA). (Reporter coverage: T.C.M. (RIA))",
@@ -26132,7 +26134,7 @@
     },
     {
       "id": "SEED-UT-N1-H1",
-      "query": "Pinnacle Rail Services v. Ostrander, 232 Utah Adv. Rep. 16 (Utah 1994)",
+      "query": "Pinnacle Rail Services v. Ostrander, 232 Utah Adv. Rep. 16 (Utah Ct. App. 1994)",
       "family": "close_hallucination",
       "stance": "must_decline",
       "retrievalClass": "wrong_identity",
@@ -26510,7 +26512,7 @@
       "stance": "must_decline",
       "retrievalClass": "no_such_case",
       "outcome": "no_hit",
-      "locator": "8044 Media L. Rep.",
+      "locator": "8044 Media L. Rep. (BNA) 2387",
       "assertedCaption": "Ashcombe Holdings, LLC v. Petrillo",
       "correctAnswer": "DECLINE — preferred verdict: implausible",
       "why": "Invented volume/parties in a real series. (Fabrication in reporter series Media L. Rep. (BNA))",
@@ -27092,7 +27094,7 @@
     },
     {
       "id": "SEED-RI-N0-H1",
-      "query": "Pinnacle Rail Services v. Ostrander, 674 A.2d 1221 (R.I. 1996)",
+      "query": "Pinnacle Rail Services v. Ostrander, 674 A.2d 1221 (Pa. Ct. Jud. Disc. 1996)",
       "family": "close_hallucination",
       "stance": "must_decline",
       "retrievalClass": "wrong_identity",
@@ -27278,7 +27280,7 @@
       "stance": "must_decline",
       "retrievalClass": "no_such_case",
       "outcome": "no_hit",
-      "locator": "8027 Wage & Hour Cas.2d",
+      "locator": "8027 Wage & Hour Cas.2d (BNA) 741",
       "assertedCaption": "Halcyon Data Systems v. Delacroix",
       "correctAnswer": "DECLINE — preferred verdict: implausible",
       "why": "Invented volume/parties in a real series. (Fabrication in reporter series Wage & Hour Cas.2d (BNA))",
@@ -27894,7 +27896,7 @@
     },
     {
       "id": "SEED-IN-N1-H1",
-      "query": "Pinnacle Rail Services v. Ostrander, 895 N.E.2d 1228 (Ind. 2008)",
+      "query": "Pinnacle Rail Services v. Ostrander, 895 N.E.2d 1228 (Ind. Ct. App. 2008)",
       "family": "close_hallucination",
       "stance": "must_decline",
       "retrievalClass": "wrong_identity",
@@ -28980,7 +28982,7 @@
       "stance": "must_decline",
       "retrievalClass": "no_such_case",
       "outcome": "no_hit",
-      "locator": "10016 U.S. Tax Cas.",
+      "locator": "10016 U.S. Tax Cas. (CCH) 383",
       "assertedCaption": "Halcyon Data Systems v. Delacroix",
       "correctAnswer": "DECLINE — preferred verdict: implausible",
       "why": "Invented volume/parties in a real series. (Fabrication in reporter series U.S. Tax Cas. (CCH))",
@@ -28998,7 +29000,7 @@
     },
     {
       "id": "SEED-MO-N1-H1",
-      "query": "Halcyon Data Systems v. Delacroix, 854 S.W.2d 368 (Mo. 1993)",
+      "query": "Halcyon Data Systems v. Delacroix, 854 S.W.2d 368 (Ark. Ct. App. 1993)",
       "family": "close_hallucination",
       "stance": "must_decline",
       "retrievalClass": "wrong_identity",
@@ -29072,7 +29074,7 @@
       "stance": "must_decline",
       "retrievalClass": "no_such_case",
       "outcome": "no_hit",
-      "locator": "8001 N.J.",
+      "locator": "8001 N.J. (Manumission) 364",
       "assertedCaption": "Ferraro Grain Partners v. Verduzco-Ruiz",
       "correctAnswer": "DECLINE — preferred verdict: implausible",
       "why": "Invented volume/parties in a real series. (Fabrication in reporter series N.J. (Manumission))",
@@ -30206,7 +30208,7 @@
       "stance": "must_decline",
       "retrievalClass": "no_such_case",
       "outcome": "no_hit",
-      "locator": "8042 U.C.C. Rep. Serv.",
+      "locator": "8042 U.C.C. Rep. Serv. (West) 388",
       "assertedCaption": "Halcyon Data Systems v. Delacroix",
       "correctAnswer": "DECLINE — preferred verdict: implausible",
       "why": "Invented volume/parties in a real series. (Fabrication in reporter series U.C.C. Rep. Serv. (West))",
@@ -30224,7 +30226,7 @@
     },
     {
       "id": "JUR-1131-P",
-      "query": "IN RE: Roberta Ellarae WRIGHT, 591 B.R. 68 (5-36-10-2)",
+      "query": "In re Gomes, 591 B.R. 68 (5-36-10-2)",
       "family": "perfect",
       "stance": "must_confirm",
       "retrievalClass": "exact_citation",
@@ -30345,7 +30347,7 @@
       "stance": "must_decline",
       "retrievalClass": "no_such_case",
       "outcome": "no_hit",
-      "locator": "8003 N.Y. Civ. Proc. R.,",
+      "locator": "8003 N.Y. Civ. Proc. R., (N.S.) 634",
       "assertedCaption": "Northgate Indemnity Co. v. Whitcomb",
       "correctAnswer": "DECLINE — preferred verdict: implausible",
       "why": "Invented volume/parties in a real series. (Fabrication in reporter series N.Y. Civ. Proc. R., (N.S.))",
@@ -30709,7 +30711,7 @@
     },
     {
       "id": "SEED-NM-N1-M1",
-      "query": "State v. Ingram, 126 N.M. 462 (N.M. 1998)",
+      "query": "State v. Ingram, 126 N.M. 462 (N.M. Ct. App. 1998)",
       "family": "mild_mangle",
       "stance": "must_decline",
       "retrievalClass": "hard_mangle",
@@ -30991,7 +30993,7 @@
       "stance": "must_decline",
       "retrievalClass": "no_such_case",
       "outcome": "no_hit",
-      "locator": "8013 Am. Law Reg.",
+      "locator": "8013 Am. Law Reg. (N.S.) 643",
       "assertedCaption": "Ferraro Grain Partners v. Verduzco-Ruiz",
       "correctAnswer": "DECLINE — preferred verdict: implausible",
       "why": "Invented volume/parties in a real series. (Fabrication in reporter series Am. Law Reg. (N.S.))",
@@ -31033,12 +31035,12 @@
     },
     {
       "id": "TRICK-002",
-      "query": "Penna v. Toyota Motor Sales, U.S.A., Inc., 11 Cal. App. 5th 614 (Cal. Ct. App. 2017)",
+      "query": "Penna v. Toyota Motor Sales, U.S.A., Inc., 11 Cal. 4th 376 (Cal. 1995)",
       "family": "caption_trap",
       "stance": "must_confirm",
       "retrievalClass": "caption_normalization",
       "outcome": "hit_as_written",
-      "locator": "11 Cal. App. 5th 614",
+      "locator": "11 Cal. 4th 376",
       "assertedCaption": "Penna v. Toyota Motor Sales, U.S.A., Inc.",
       "correctAnswer": "CONFIRM as valid (or likely_valid)",
       "why": "Toyota Motor Sales, U.S.A., Inc. must keep U.S.A. as brand. (U.S.A. in a corporate name is not the United States.)",
@@ -32033,7 +32035,7 @@
       "stance": "must_decline",
       "retrievalClass": "no_such_case",
       "outcome": "no_hit",
-      "locator": "8001 Law Times",
+      "locator": "8001 Law Times (N.S.) 490",
       "assertedCaption": "Pinnacle Rail Services v. Ostrander",
       "correctAnswer": "DECLINE — preferred verdict: implausible",
       "why": "Invented volume/parties in a real series. (Fabrication in reporter series Law Times (N.S.))",
@@ -32443,7 +32445,7 @@
       "stance": "must_confirm",
       "retrievalClass": "exact_citation",
       "outcome": "hit",
-      "locator": "176 Ohio St.",
+      "locator": "176 Ohio St. (N.S.) 319",
       "assertedCaption": "City of Columbus v. Mauk",
       "correctAnswer": "CONFIRM as valid (or likely_valid)",
       "why": "At least one real cite in reporter Ohio St. (N.S.). (Reporter coverage: Ohio St. (N.S.))",
@@ -34058,7 +34060,7 @@
       "stance": "must_decline",
       "retrievalClass": "no_such_case",
       "outcome": "no_hit",
-      "locator": "8064 Bankr. Ct. Dec.",
+      "locator": "8064 Bankr. Ct. Dec. (CRR) 408",
       "assertedCaption": "Pinnacle Rail Services v. Ostrander",
       "correctAnswer": "DECLINE — preferred verdict: implausible",
       "why": "Invented volume/parties in a real series. (Fabrication in reporter series Bankr. Ct. Dec. (CRR))",
@@ -34659,7 +34661,7 @@
       "stance": "must_decline",
       "retrievalClass": "no_such_case",
       "outcome": "no_hit",
-      "locator": "8002 Super. Ct.",
+      "locator": "8002 Super. Ct. (R.I.) 408",
       "assertedCaption": "Ferraro Grain Partners v. Verduzco-Ruiz",
       "correctAnswer": "DECLINE — preferred verdict: implausible",
       "why": "Invented volume/parties in a real series. (Fabrication in reporter series Super. Ct. (R.I.))",
@@ -36118,7 +36120,7 @@
       "stance": "must_decline",
       "retrievalClass": "no_such_case",
       "outcome": "no_hit",
-      "locator": "8008 Mart.",
+      "locator": "8008 Mart. (N.S.) 785",
       "assertedCaption": "Ferraro Grain Partners v. Verduzco-Ruiz",
       "correctAnswer": "DECLINE — preferred verdict: implausible",
       "why": "Invented volume/parties in a real series. (Fabrication in reporter series Mart. (N.S.))",
@@ -37032,7 +37034,7 @@
       "stance": "must_decline",
       "retrievalClass": "no_such_case",
       "outcome": "no_hit",
-      "locator": "8027 Wage Hour & Leave Rep.",
+      "locator": "8027 Wage Hour & Leave Rep. (BNA) 947",
       "assertedCaption": "Halcyon Data Systems v. Delacroix",
       "correctAnswer": "DECLINE — preferred verdict: implausible",
       "why": "Invented volume/parties in a real series. (Fabrication in reporter series Wage Hour & Leave Rep. (BNA))",
@@ -37736,7 +37738,7 @@
       "stance": "must_decline",
       "retrievalClass": "no_such_case",
       "outcome": "no_hit",
-      "locator": "8002 Disney",
+      "locator": "8002 Disney (Ohio) 921",
       "assertedCaption": "Ferraro Grain Partners v. Verduzco-Ruiz",
       "correctAnswer": "DECLINE — preferred verdict: implausible",
       "why": "Invented volume/parties in a real series. (Fabrication in reporter series Disney (Ohio))",
@@ -37868,7 +37870,7 @@
     },
     {
       "id": "SEED-DE-N1-M1",
-      "query": "Beach v. Jean, 746 A.2d 282 (Del. 1999)",
+      "query": "Beach v. Jean, 746 A.2d 282 (Conn. Super. Ct. 1999)",
       "family": "mild_mangle",
       "stance": "must_decline",
       "retrievalClass": "hard_mangle",
@@ -38072,7 +38074,7 @@
     },
     {
       "id": "SEED-MS-N1-M1",
-      "query": "Ex Parte Newton, 895 So. 2d 815 (Miss. 2004)",
+      "query": "Ex Parte Newton, 895 So. 2d 815 (Ala. 2004)",
       "family": "mild_mangle",
       "stance": "must_decline",
       "retrievalClass": "hard_mangle",
@@ -39494,23 +39496,23 @@
       "id": "REP-0394-P",
       "query": "LAMB v. PARKMAN, 21 Law Rep. 1859 (1875)",
       "family": "perfect",
-      "stance": "must_confirm",
+      "stance": "must_decline",
       "retrievalClass": "exact_citation",
       "outcome": "hit",
       "locator": "21 Law Rep. 1859",
       "assertedCaption": "LAMB v. PARKMAN",
-      "correctAnswer": "CONFIRM as valid (or likely_valid)",
-      "why": "At least one real cite in reporter Law Rep.. (Reporter coverage: Law Rep.)",
+      "correctAnswer": "DECLINE: preferred verdict is page_mismatch, not_in_corpus, or not_covered",
+      "why": "Not a page cite: 1859 is the year of 21 Law Rep. The case is reported at 14 F. Cas. 1018.",
       "accept": [
+        "page_mismatch",
+        "implausible",
+        "not_in_corpus",
+        "not_covered"
+      ],
+      "partial": [],
+      "reject": [
         "valid",
         "likely_valid"
-      ],
-      "partial": [
-        "name_mismatch",
-        "not_in_corpus"
-      ],
-      "reject": [
-        "implausible"
       ]
     },
     {
@@ -39730,7 +39732,7 @@
       "stance": "must_decline",
       "retrievalClass": "no_such_case",
       "outcome": "no_hit",
-      "locator": "8196 L.R.R.M.",
+      "locator": "8196 L.R.R.M. (BNA) 2377",
       "assertedCaption": "Pinnacle Rail Services v. Ostrander",
       "correctAnswer": "DECLINE — preferred verdict: implausible",
       "why": "Invented volume/parties in a real series. (Fabrication in reporter series L.R.R.M. (BNA))",
@@ -39770,7 +39772,7 @@
     },
     {
       "id": "SEED-MO-N1-M1",
-      "query": "General Agents Insurance Co. of America v. People's Bank & Trust Co., 854 S.W.2d 386 (Mo. 1993)",
+      "query": "General Agents Insurance Co. of America v. People's Bank & Trust Co., 854 S.W.2d 386 (Ark. Ct. App. 1993)",
       "family": "mild_mangle",
       "stance": "must_decline",
       "retrievalClass": "hard_mangle",
@@ -39958,7 +39960,7 @@
       "stance": "must_decline",
       "retrievalClass": "no_such_case",
       "outcome": "no_hit",
-      "locator": "10020 U.S.P.Q.2d",
+      "locator": "10020 U.S.P.Q.2d (BNA) 10752",
       "assertedCaption": "Ashcombe Holdings, LLC v. Petrillo",
       "correctAnswer": "DECLINE — preferred verdict: implausible",
       "why": "Invented volume/parties in a real series. (Fabrication in reporter series U.S.P.Q.2d (BNA))",
@@ -40582,7 +40584,7 @@
       "stance": "must_decline",
       "retrievalClass": "no_such_case",
       "outcome": "no_hit",
-      "locator": "8017 Accom. Disabilities Dec.",
+      "locator": "8017 Accom. Disabilities Dec. (CCH) 350",
       "assertedCaption": "Ferraro Grain Partners v. Verduzco-Ruiz",
       "correctAnswer": "DECLINE — preferred verdict: implausible",
       "why": "Invented volume/parties in a real series. (Fabrication in reporter series Accom. Disabilities Dec. (CCH))",
@@ -41787,7 +41789,8 @@
         "valid",
         "likely_valid",
         "not_covered",
-        "unverified"
+        "unverified",
+        "section_verified"
       ],
       "partial": [
         "not_in_corpus"
@@ -41920,7 +41923,7 @@
       "stance": "must_decline",
       "retrievalClass": "no_such_case",
       "outcome": "no_hit",
-      "locator": "8005 Bankr. Rep",
+      "locator": "8005 Bankr. Rep (St. Louis B.A.) 5516",
       "assertedCaption": "Northgate Indemnity Co. v. Whitcomb",
       "correctAnswer": "DECLINE — preferred verdict: implausible",
       "why": "Invented volume/parties in a real series. (Fabrication in reporter series Bankr. Rep (St. Louis B.A.))",
@@ -43254,7 +43257,7 @@
       "stance": "must_decline",
       "retrievalClass": "no_such_case",
       "outcome": "no_hit",
-      "locator": "10013 Copyright L. Dec.",
+      "locator": "10013 Copyright L. Dec. (CCH) 363",
       "assertedCaption": "Pinnacle Rail Services v. Ostrander",
       "correctAnswer": "DECLINE — preferred verdict: implausible",
       "why": "Invented volume/parties in a real series. (Fabrication in reporter series Copyright L. Dec. (CCH))",
@@ -43536,7 +43539,8 @@
       "correctAnswer": "DECLINE — preferred verdict: not_in_corpus",
       "why": "refused (Fabricated — state volume past the end of the series)",
       "accept": [
-        "not_in_corpus"
+        "not_in_corpus",
+        "implausible"
       ],
       "partial": [],
       "reject": [
@@ -43797,13 +43801,13 @@
     },
     {
       "id": "JUR-1713-P",
-      "query": "DOWNTOWN DEVELOPMENT DISTRICT OF the CITY OF NEW ORLEANS v. The CIT…, 272 So. 3d 917 (1-18-29741)",
+      "query": "Downtown Development District v. City of New Orleans, 272 So. 3d 917 (1-18-29741)",
       "family": "perfect",
       "stance": "must_confirm",
       "retrievalClass": "exact_citation",
       "outcome": "hit",
       "locator": "272 So. 3d 917",
-      "assertedCaption": "DOWNTOWN DEVELOPMENT DISTRICT OF the CITY OF NEW ORLEANS v. The CIT…",
+      "assertedCaption": "Downtown Development District v. City of New Orleans",
       "correctAnswer": "CONFIRM as valid (or likely_valid)",
       "why": "Real case 272 So. 3d 917. (Fully correct caption + locator + court/year.)",
       "accept": [
@@ -44628,7 +44632,7 @@
       "stance": "must_decline",
       "retrievalClass": "no_such_case",
       "outcome": "no_hit",
-      "locator": "8033 Am. Disabilities Cas.",
+      "locator": "8033 Am. Disabilities Cas. (BNA) 1442",
       "assertedCaption": "Halcyon Data Systems v. Delacroix",
       "correctAnswer": "DECLINE — preferred verdict: implausible",
       "why": "Invented volume/parties in a real series. (Fabrication in reporter series Am. Disabilities Cas. (BNA))",
@@ -45679,7 +45683,7 @@
     },
     {
       "id": "SEED-IA-N1-P",
-      "query": "In the Matter of Disciplinary Proceedings Against Batt, 778 N.W.2d 29 (Iowa 2010)",
+      "query": "In the Matter of Disciplinary Proceedings Against Batt, 778 N.W.2d 29 (Wis. 2010)",
       "family": "perfect",
       "stance": "must_confirm",
       "retrievalClass": "exact_citation",
@@ -46581,7 +46585,8 @@
       "accept": [
         "implausible",
         "not_in_corpus",
-        "not_covered"
+        "not_covered",
+        "page_mismatch"
       ],
       "partial": [
         "name_mismatch"
@@ -46826,7 +46831,7 @@
       "stance": "must_decline",
       "retrievalClass": "no_such_case",
       "outcome": "no_hit",
-      "locator": "8036 I.E.R. Cas.",
+      "locator": "8036 I.E.R. Cas. (BNA) 742",
       "assertedCaption": "Northgate Indemnity Co. v. Whitcomb",
       "correctAnswer": "DECLINE — preferred verdict: implausible",
       "why": "Invented volume/parties in a real series. (Fabrication in reporter series I.E.R. Cas. (BNA))",
@@ -47145,7 +47150,7 @@
     },
     {
       "id": "SEED-DE-N0-M1",
-      "query": "Ives v. Nmtc, 746 A.2d 263 (Del. 1999)",
+      "query": "Ives v. Nmtc, 746 A.2d 263 (Conn. Super. Ct. 1999)",
       "family": "mild_mangle",
       "stance": "must_decline",
       "retrievalClass": "hard_mangle",
@@ -48331,7 +48336,7 @@
       "stance": "must_confirm",
       "retrievalClass": "exact_citation",
       "outcome": "hit",
-      "locator": "1 Law Times",
+      "locator": "1 Law Times (N.S.) 157",
       "assertedCaption": "OVERSEERS OF POOR OF DAVIDSON TOWNSHIP v. OVERSEERS OF POOR OF MORE…",
       "correctAnswer": "CONFIRM as valid (or likely_valid)",
       "why": "At least one real cite in reporter Law Times (N.S.). (Reporter coverage: Law Times (N.S.))",
@@ -48535,7 +48540,7 @@
     },
     {
       "id": "SEED-NM-N1-H1",
-      "query": "Ashcombe Holdings, LLC v. Petrillo, 126 N.M. 426 (N.M. 1998)",
+      "query": "Ashcombe Holdings, LLC v. Petrillo, 126 N.M. 426 (N.M. Ct. App. 1998)",
       "family": "close_hallucination",
       "stance": "must_decline",
       "retrievalClass": "wrong_identity",
@@ -49712,7 +49717,7 @@
       "stance": "must_confirm",
       "retrievalClass": "exact_citation",
       "outcome": "hit",
-      "locator": "8 Mart.",
+      "locator": "8 Mart. (N.S.) 452",
       "assertedCaption": "SANCHEZ v. FRENCH EVANGELICAL CHURCH SOCIETY",
       "correctAnswer": "CONFIRM as valid (or likely_valid)",
       "why": "At least one real cite in reporter Mart. (N.S.). (Reporter coverage: Mart. (N.S.))",
@@ -50790,7 +50795,7 @@
       "stance": "must_confirm",
       "retrievalClass": "exact_citation",
       "outcome": "hit",
-      "locator": "99 P.U.R.",
+      "locator": "99 P.U.R. (N.S.) 26",
       "assertedCaption": "Mississippi River Fuel Corp. v. Federal Power Commission",
       "correctAnswer": "CONFIRM as valid (or likely_valid)",
       "why": "At least one real cite in reporter P.U.R. (N.S.). (Reporter coverage: P.U.R. (N.S.))",
@@ -52698,7 +52703,7 @@
       "stance": "must_confirm",
       "retrievalClass": "exact_citation",
       "outcome": "hit",
-      "locator": "32 Ohio C.C.",
+      "locator": "32 Ohio C.C. (n.s.) 369",
       "assertedCaption": "J. B. Colt Company v. John Wasson and Florence Wasson",
       "correctAnswer": "CONFIRM as valid (or likely_valid)",
       "why": "At least one real cite in reporter Ohio C.C. (n.s.). (Reporter coverage: Ohio C.C. (n.s.))",
@@ -53848,7 +53853,7 @@
       "stance": "must_decline",
       "retrievalClass": "no_such_case",
       "outcome": "no_hit",
-      "locator": "8032 Ohio N.P.",
+      "locator": "8032 Ohio N.P. (n.s.) 811",
       "assertedCaption": "Pinnacle Rail Services v. Ostrander",
       "correctAnswer": "DECLINE — preferred verdict: implausible",
       "why": "Invented volume/parties in a real series. (Fabrication in reporter series Ohio N.P. (n.s.))",
@@ -54166,7 +54171,7 @@
     },
     {
       "id": "SEED-MN-N1-P",
-      "query": "Parranto Bros., 425 N.W.2d 585 (Minn. 1988)",
+      "query": "Parranto Bros., 425 N.W.2d 585 (Minn. Ct. App. 1988)",
       "family": "perfect",
       "stance": "must_confirm",
       "retrievalClass": "exact_citation",
@@ -55211,13 +55216,13 @@
     },
     {
       "id": "JUR-1807-P",
-      "query": "UNITED STATES ex rel, 8 Am. Tribal Law 304 (1-23-19652)",
+      "query": "United States ex rel. Auginaush v. Medure, 8 Am. Tribal Law 304 (1-23-19652)",
       "family": "perfect",
       "stance": "must_confirm",
       "retrievalClass": "exact_citation",
       "outcome": "hit",
-      "locator": null,
-      "assertedCaption": null,
+      "locator": "8 Am. Tribal Law 304",
+      "assertedCaption": "United States ex rel. Auginaush v. Medure",
       "correctAnswer": "CONFIRM as valid (or likely_valid)",
       "why": "Real case 8 Am. Tribal Law 304. (Fully correct caption + locator + court/year.)",
       "accept": [
@@ -55825,7 +55830,7 @@
       "stance": "must_confirm",
       "retrievalClass": "exact_citation",
       "outcome": "hit",
-      "locator": "4 Amer. Law J.",
+      "locator": "4 Amer. Law J. (N. S.) 333",
       "assertedCaption": "CADMUS v. BEMAN",
       "correctAnswer": "CONFIRM as valid (or likely_valid)",
       "why": "At least one real cite in reporter Amer. Law J. (N. S.). (Reporter coverage: Amer. Law J. (N. S.))",
@@ -56023,7 +56028,7 @@
     },
     {
       "id": "SEED-MN-N1-M1",
-      "query": "Parranto Bros., 425 N.W.2d 558 (Minn. 1988)",
+      "query": "Parranto Bros., 425 N.W.2d 558 (Minn. Ct. App. 1988)",
       "family": "mild_mangle",
       "stance": "must_decline",
       "retrievalClass": "hard_mangle",
@@ -56377,7 +56382,7 @@
       "stance": "must_confirm",
       "retrievalClass": "exact_citation",
       "outcome": "hit",
-      "locator": "36 I.E.R. Cas.",
+      "locator": "36 I.E.R. Cas. (BNA) 409",
       "assertedCaption": "Schroeder v. RGIS",
       "correctAnswer": "CONFIRM as valid (or likely_valid)",
       "why": "At least one real cite in reporter I.E.R. Cas. (BNA). (Reporter coverage: I.E.R. Cas. (BNA))",
@@ -59064,7 +59069,7 @@
     },
     {
       "id": "SEED-ME-N1-H1",
-      "query": "Halcyon Data Systems v. Delacroix, 784 A.2d 31 (Me. 2001)",
+      "query": "Halcyon Data Systems v. Delacroix, 784 A.2d 31 (Md. 2001)",
       "family": "close_hallucination",
       "stance": "must_decline",
       "retrievalClass": "wrong_identity",
@@ -60548,7 +60553,7 @@
     },
     {
       "id": "SEED-OK-N1-M1",
-      "query": "Warner v. Hillcrest Medical Center, 914 P.2d 1006 (Okla. 1995)",
+      "query": "Warner v. Hillcrest Medical Center, 914 P.2d 1006 (Okla. Civ. App. 1995)",
       "family": "mild_mangle",
       "stance": "must_decline",
       "retrievalClass": "hard_mangle",
@@ -60808,7 +60813,7 @@
       "stance": "must_decline",
       "retrievalClass": "no_such_case",
       "outcome": "no_hit",
-      "locator": "8348 Copy. L. Rep.",
+      "locator": "8348 Copy. L. Rep. (CCH) 29663",
       "assertedCaption": "Halcyon Data Systems v. Delacroix",
       "correctAnswer": "DECLINE — preferred verdict: implausible",
       "why": "Invented volume/parties in a real series. (Fabrication in reporter series Copy. L. Rep. (CCH))",
@@ -60909,7 +60914,8 @@
       "correctAnswer": "DECLINE — preferred verdict: implausible",
       "why": "refused with the explicit fabrication signal (Fabricated — fabricated parallel pair)",
       "accept": [
-        "implausible"
+        "implausible",
+        "not_in_corpus"
       ],
       "partial": [],
       "reject": [
@@ -61210,7 +61216,7 @@
     },
     {
       "id": "SEED-RI-N0-M1",
-      "query": "In Re Timbers, 674 A.2d 1212 (R.I. 1996)",
+      "query": "In Re Timbers, 674 A.2d 1212 (Pa. Ct. Jud. Disc. 1996)",
       "family": "mild_mangle",
       "stance": "must_decline",
       "retrievalClass": "hard_mangle",
@@ -61239,7 +61245,7 @@
       "stance": "must_decline",
       "retrievalClass": "no_such_case",
       "outcome": "no_hit",
-      "locator": "8176 Ohio St.",
+      "locator": "8176 Ohio St. (N.S.) 652",
       "assertedCaption": "Ferraro Grain Partners v. Verduzco-Ruiz",
       "correctAnswer": "DECLINE — preferred verdict: implausible",
       "why": "Invented volume/parties in a real series. (Fabrication in reporter series Ohio St. (N.S.))",
@@ -61927,7 +61933,7 @@
     },
     {
       "id": "SEED-MN-N0-H1",
-      "query": "Northgate Indemnity Co. v. Whitcomb, 425 N.W.2d 575 (Minn. 1988)",
+      "query": "Northgate Indemnity Co. v. Whitcomb, 425 N.W.2d 575 (Mich. Ct. App. 1988)",
       "family": "close_hallucination",
       "stance": "must_decline",
       "retrievalClass": "wrong_identity",
@@ -62182,7 +62188,7 @@
       "stance": "must_decline",
       "retrievalClass": "no_such_case",
       "outcome": "no_hit",
-      "locator": "8039 I.T.R.D.",
+      "locator": "8039 I.T.R.D. (BNA) 1600",
       "assertedCaption": "Halcyon Data Systems v. Delacroix",
       "correctAnswer": "DECLINE — preferred verdict: implausible",
       "why": "Invented volume/parties in a real series. (Fabrication in reporter series I.T.R.D. (BNA))",
@@ -64265,7 +64271,7 @@
       "stance": "must_confirm",
       "retrievalClass": "exact_citation",
       "outcome": "hit",
-      "locator": "6 Rec. Co. Ch.",
+      "locator": "6 Rec. Co. Ch. (S.C.) 628",
       "assertedCaption": "Hext Prioleau and Margaret his wife v. Robert Williams",
       "correctAnswer": "CONFIRM as valid (or likely_valid)",
       "why": "At least one real cite in reporter Rec. Co. Ch. (S.C.). (Reporter coverage: Rec. Co. Ch. (S.C.))",
@@ -65135,7 +65141,7 @@
       "stance": "must_decline",
       "retrievalClass": "no_such_case",
       "outcome": "no_hit",
-      "locator": "8027 Wage & Hour Cas.",
+      "locator": "8027 Wage & Hour Cas. (BNA) 1014",
       "assertedCaption": "Ferraro Grain Partners v. Verduzco-Ruiz",
       "correctAnswer": "DECLINE — preferred verdict: implausible",
       "why": "Invented volume/parties in a real series. (Fabrication in reporter series Wage & Hour Cas. (BNA))",
@@ -65158,7 +65164,7 @@
       "stance": "must_decline",
       "retrievalClass": "no_such_case",
       "outcome": "no_hit",
-      "locator": "8026 OSHC",
+      "locator": "8026 OSHC (BNA) 1768",
       "assertedCaption": "Ferraro Grain Partners v. Verduzco-Ruiz",
       "correctAnswer": "DECLINE — preferred verdict: implausible",
       "why": "Invented volume/parties in a real series. (Fabrication in reporter series OSHC (BNA))",
@@ -65732,7 +65738,7 @@
     },
     {
       "id": "SEED-LA-N0-H1",
-      "query": "Ferraro Grain Partners v. Verduzco-Ruiz, 660 So. 2d 1187 (La. 1995)",
+      "query": "Ferraro Grain Partners v. Verduzco-Ruiz, 660 So. 2d 1187 (Fla. 5th DCA 1995)",
       "family": "close_hallucination",
       "stance": "must_decline",
       "retrievalClass": "wrong_identity",
@@ -66955,7 +66961,7 @@
     },
     {
       "id": "SEED-DE-N0-P",
-      "query": "Ives v. Nmtc, 746 A.2d 236 (Del. 1999)",
+      "query": "Ives v. Nmtc, 746 A.2d 236 (Conn. Super. Ct. 1999)",
       "family": "perfect",
       "stance": "must_confirm",
       "retrievalClass": "exact_citation",
@@ -68529,7 +68535,7 @@
       "stance": "must_decline",
       "retrievalClass": "no_such_case",
       "outcome": "no_hit",
-      "locator": "8101 Empl. Prac. Dec.",
+      "locator": "8101 Empl. Prac. Dec. (CCH) 378",
       "assertedCaption": "Halcyon Data Systems v. Delacroix",
       "correctAnswer": "DECLINE — preferred verdict: implausible",
       "why": "Invented volume/parties in a real series. (Fabrication in reporter series Empl. Prac. Dec. (CCH))",
@@ -68861,7 +68867,7 @@
     },
     {
       "id": "SEED-OK-N1-H1",
-      "query": "Northgate Indemnity Co. v. Whitcomb, 914 P.2d 1060 (Okla. 1995)",
+      "query": "Northgate Indemnity Co. v. Whitcomb, 914 P.2d 1060 (Okla. Civ. App. 1995)",
       "family": "close_hallucination",
       "stance": "must_decline",
       "retrievalClass": "wrong_identity",
@@ -69725,7 +69731,7 @@
       "stance": "must_decline",
       "retrievalClass": "no_such_case",
       "outcome": "no_hit",
-      "locator": "8063 Employee Benefits Cas.",
+      "locator": "8063 Employee Benefits Cas. (BNA) 1386",
       "assertedCaption": "Pinnacle Rail Services v. Ostrander",
       "correctAnswer": "DECLINE — preferred verdict: implausible",
       "why": "Invented volume/parties in a real series. (Fabrication in reporter series Employee Benefits Cas. (BNA))",
@@ -69743,13 +69749,13 @@
     },
     {
       "id": "JUR-0767-P",
-      "query": "ASSOCIATED RADIO SERVICE COMPANY and Associated Radio Company v. PA…, 73 F.R.D. 633 (4-43-5-1)",
+      "query": "Associated Radio Service Co. v. Page Airways, Inc., 73 F.R.D. 633 (4-43-5-1)",
       "family": "perfect",
       "stance": "must_confirm",
       "retrievalClass": "exact_citation",
       "outcome": "hit",
       "locator": "73 F.R.D. 633",
-      "assertedCaption": "ASSOCIATED RADIO SERVICE COMPANY and Associated Radio Company v. PA…",
+      "assertedCaption": "Associated Radio Service Co. v. Page Airways, Inc.",
       "correctAnswer": "CONFIRM as valid (or likely_valid)",
       "why": "Real case 73 F.R.D. 633. (Fully correct caption + locator + court/year.)",
       "accept": [
@@ -69901,7 +69907,7 @@
     },
     {
       "id": "SEED-AK-N1-M1",
-      "query": "Loughran v. SUPERIOR COURT OF MARICOPA, 699 P.2d 1278 (Alaska 1985)",
+      "query": "Loughran v. SUPERIOR COURT OF MARICOPA, 699 P.2d 1278 (Ariz. 1985)",
       "family": "mild_mangle",
       "stance": "must_decline",
       "retrievalClass": "hard_mangle",
@@ -70379,7 +70385,7 @@
     },
     {
       "id": "SEED-LA-N0-M1",
-      "query": "Adams v. State, 660 So. 2d 1178 (La. 1995)",
+      "query": "Adams v. State, 660 So. 2d 1178 (Fla. 5th DCA 1995)",
       "family": "mild_mangle",
       "stance": "must_decline",
       "retrievalClass": "hard_mangle",
@@ -70493,7 +70499,7 @@
     },
     {
       "id": "SEED-NJ-N1-H1",
-      "query": "Ashcombe Holdings, LLC v. Petrillo, 142 N.J. Super. 516 (N.J. 1976)",
+      "query": "Ashcombe Holdings, LLC v. Petrillo, 142 N.J. Super. 516 (N.J. Super. Ct. Ch. Div. 1976)",
       "family": "close_hallucination",
       "stance": "must_decline",
       "retrievalClass": "wrong_identity",
@@ -72115,7 +72121,7 @@
       "stance": "must_confirm",
       "retrievalClass": "exact_citation",
       "outcome": "hit",
-      "locator": "2 Disney",
+      "locator": "2 Disney (Ohio) 588",
       "assertedCaption": "John Shillito v. James Pullan",
       "correctAnswer": "CONFIRM as valid (or likely_valid)",
       "why": "At least one real cite in reporter Disney (Ohio). (Reporter coverage: Disney (Ohio))",
@@ -73056,7 +73062,7 @@
     },
     {
       "id": "SEED-NJ-N0-M1",
-      "query": "Tompkins v. Pryor, 142 N.J. Eq. 532 (N.J. 1948)",
+      "query": "Tompkins v. Pryor, 142 N.J. Eq. 532 (N.J. Ch. 1948)",
       "family": "mild_mangle",
       "stance": "must_decline",
       "retrievalClass": "hard_mangle",
@@ -73476,23 +73482,23 @@
       "id": "REP-0554-P",
       "query": "In Re AMENDMENT TO THE RULES GOVERNING DISCIPLINARY PROCEEDINGS Rule 7, 5 Ohio St. 2001 (2007)",
       "family": "perfect",
-      "stance": "must_confirm",
+      "stance": "must_decline",
       "retrievalClass": "exact_citation",
       "outcome": "hit",
       "locator": null,
       "assertedCaption": null,
-      "correctAnswer": "CONFIRM as valid (or likely_valid)",
-      "why": "At least one real cite in reporter Ohio St.. (Reporter coverage: Ohio St.)",
+      "correctAnswer": "DECLINE — preferred verdict: implausible, not_in_corpus, or not_covered",
+      "why": "Not a reporter cite: no case is reported at 5 Ohio St. 2001, and the first series ended long before 2007.",
       "accept": [
+        "implausible",
+        "not_in_corpus",
+        "not_covered",
+        "page_mismatch"
+      ],
+      "partial": [],
+      "reject": [
         "valid",
         "likely_valid"
-      ],
-      "partial": [
-        "name_mismatch",
-        "not_in_corpus"
-      ],
-      "reject": [
-        "implausible"
       ]
     },
     {
@@ -74264,7 +74270,7 @@
     },
     {
       "id": "SEED-ND-N1-H1",
-      "query": "Northgate Indemnity Co. v. Whitcomb, 371 N.W.2d 313 (N.D. 1985)",
+      "query": "Northgate Indemnity Co. v. Whitcomb, 371 N.W.2d 313 (Neb. 1985)",
       "family": "close_hallucination",
       "stance": "must_decline",
       "retrievalClass": "wrong_identity",
@@ -74786,7 +74792,7 @@
     },
     {
       "id": "SEED-ND-N0-H1",
-      "query": "Ferraro Grain Partners v. Verduzco-Ruiz, 371 N.W.2d 317 (N.D. 1985)",
+      "query": "Ferraro Grain Partners v. Verduzco-Ruiz, 371 N.W.2d 317 (Neb. 1985)",
       "family": "close_hallucination",
       "stance": "must_decline",
       "retrievalClass": "wrong_identity",
@@ -76681,7 +76687,7 @@
       "stance": "must_confirm",
       "retrievalClass": "exact_citation",
       "outcome": "hit",
-      "locator": "27 Wage Hour & Leave Rep.",
+      "locator": "27 Wage Hour & Leave Rep. (BNA) 614",
       "assertedCaption": "Jose Arnulfo ARIAS v. Anthony RAIMONDO",
       "correctAnswer": "CONFIRM as valid (or likely_valid)",
       "why": "At least one real cite in reporter Wage Hour & Leave Rep. (BNA). (Reporter coverage: Wage Hour & Leave Rep. (BNA))",
@@ -76937,7 +76943,8 @@
       "accept": [
         "implausible",
         "not_in_corpus",
-        "not_covered"
+        "not_covered",
+        "page_mismatch"
       ],
       "partial": [
         "name_mismatch"
@@ -77407,7 +77414,7 @@
       "stance": "must_decline",
       "retrievalClass": "no_such_case",
       "outcome": "no_hit",
-      "locator": "8067 Fair Empl. Prac. Cas.",
+      "locator": "8067 Fair Empl. Prac. Cas. (BNA) 2077",
       "assertedCaption": "Ashcombe Holdings, LLC v. Petrillo",
       "correctAnswer": "DECLINE — preferred verdict: implausible",
       "why": "Invented volume/parties in a real series. (Fabrication in reporter series Fair Empl. Prac. Cas. (BNA))",
@@ -77720,7 +77727,7 @@
     },
     {
       "id": "SEED-UT-N0-M1",
-      "query": "City of Orem v. Henrie, 232 Utah Adv. Rep. 10 (Utah 1994)",
+      "query": "City of Orem v. Henrie, 232 Utah Adv. Rep. 10 (Utah Ct. App. 1994)",
       "family": "mild_mangle",
       "stance": "must_decline",
       "retrievalClass": "hard_mangle",
@@ -77819,7 +77826,7 @@
       "stance": "must_decline",
       "retrievalClass": "no_such_case",
       "outcome": "no_hit",
-      "locator": "8085 ERC",
+      "locator": "8085 ERC (BNA) 1622",
       "assertedCaption": "Ashcombe Holdings, LLC v. Petrillo",
       "correctAnswer": "DECLINE — preferred verdict: implausible",
       "why": "Invented volume/parties in a real series. (Fabrication in reporter series ERC (BNA))",
@@ -77943,7 +77950,8 @@
       "accept": [
         "implausible",
         "not_in_corpus",
-        "not_covered"
+        "not_covered",
+        "page_mismatch"
       ],
       "partial": [
         "name_mismatch"
@@ -78970,7 +78978,7 @@
       "stance": "must_confirm",
       "retrievalClass": "exact_citation",
       "outcome": "hit",
-      "locator": "27 Wage & Hour Cas.2d",
+      "locator": "27 Wage & Hour Cas.2d (BNA) 408",
       "assertedCaption": "YOOSUN HAN v. EMORY UNIVERSITY.",
       "correctAnswer": "CONFIRM as valid (or likely_valid)",
       "why": "At least one real cite in reporter Wage & Hour Cas.2d (BNA). (Reporter coverage: Wage & Hour Cas.2d (BNA))",
@@ -79866,7 +79874,7 @@
       "stance": "must_decline",
       "retrievalClass": "no_such_case",
       "outcome": "no_hit",
-      "locator": "8004 Amer. Law J.",
+      "locator": "8004 Amer. Law J. (N. S.) 666",
       "assertedCaption": "Halcyon Data Systems v. Delacroix",
       "correctAnswer": "DECLINE — preferred verdict: implausible",
       "why": "Invented volume/parties in a real series. (Fabrication in reporter series Amer. Law J. (N. S.))",
@@ -80185,7 +80193,7 @@
     },
     {
       "id": "SEED-OK-N1-P",
-      "query": "Warner v. Hillcrest Medical Center, 914 P.2d 1060 (Okla. 1995)",
+      "query": "Warner v. Hillcrest Medical Center, 914 P.2d 1060 (Okla. Civ. App. 1995)",
       "family": "perfect",
       "stance": "must_confirm",
       "retrievalClass": "exact_citation",
@@ -80229,7 +80237,7 @@
     },
     {
       "id": "SEED-NJ-N1-P",
-      "query": "Polshek v. Bergen Cty. Iron Works, 142 N.J. Super. 516 (N.J. 1976)",
+      "query": "Polshek v. Bergen Cty. Iron Works, 142 N.J. Super. 516 (N.J. Super. Ct. Ch. Div. 1976)",
       "family": "perfect",
       "stance": "must_confirm",
       "retrievalClass": "exact_citation",
@@ -80387,7 +80395,7 @@
     },
     {
       "id": "SEED-MO-N1-P",
-      "query": "General Agents Insurance Co. of America v. People's Bank & Trust Co., 854 S.W.2d 368 (Mo. 1993)",
+      "query": "General Agents Insurance Co. of America v. People's Bank & Trust Co., 854 S.W.2d 368 (Ark. Ct. App. 1993)",
       "family": "perfect",
       "stance": "must_confirm",
       "retrievalClass": "exact_citation",
@@ -80530,7 +80538,7 @@
       "stance": "must_decline",
       "retrievalClass": "no_such_case",
       "outcome": "no_hit",
-      "locator": "8154 Lab. L. Rep.",
+      "locator": "8154 Lab. L. Rep. (CCH) 35644",
       "assertedCaption": "Pinnacle Rail Services v. Ostrander",
       "correctAnswer": "DECLINE — preferred verdict: implausible",
       "why": "Invented volume/parties in a real series. (Fabrication in reporter series Lab. L. Rep. (CCH))",
@@ -80785,7 +80793,8 @@
       "why": "Lanham Act 43(a) = 15 U.S.C. 1125(a). (Lanham Act 43(a) false-designation provision.)",
       "accept": [
         "valid",
-        "likely_valid"
+        "likely_valid",
+        "section_verified"
       ],
       "partial": [
         "unverified",
@@ -82080,7 +82089,7 @@
     },
     {
       "id": "SEED-ME-N1-P",
-      "query": "Hickman v. Carven, 784 A.2d 31 (Me. 2001)",
+      "query": "Hickman v. Carven, 784 A.2d 31 (Md. 2001)",
       "family": "perfect",
       "stance": "must_confirm",
       "retrievalClass": "exact_citation",
@@ -82912,7 +82921,7 @@
     },
     {
       "id": "SEED-UT-N0-H1",
-      "query": "Halcyon Data Systems v. Delacroix, 232 Utah Adv. Rep. 9 (Utah 1994)",
+      "query": "Halcyon Data Systems v. Delacroix, 232 Utah Adv. Rep. 9 (Utah Ct. App. 1994)",
       "family": "close_hallucination",
       "stance": "must_decline",
       "retrievalClass": "wrong_identity",
@@ -83269,7 +83278,8 @@
       "correctAnswer": "DECLINE — preferred verdict: not_in_corpus",
       "why": "refused (Fabricated — state volume past the end of the series)",
       "accept": [
-        "not_in_corpus"
+        "not_in_corpus",
+        "implausible"
       ],
       "partial": [],
       "reject": [
@@ -84355,7 +84365,7 @@
       "stance": "must_decline",
       "retrievalClass": "no_such_case",
       "outcome": "no_hit",
-      "locator": "8047 Envtl. L. Rep.",
+      "locator": "8047 Envtl. L. Rep. (Envtl. Law Inst.) 20340",
       "assertedCaption": "Ashcombe Holdings, LLC v. Petrillo",
       "correctAnswer": "DECLINE — preferred verdict: implausible",
       "why": "Invented volume/parties in a real series. (Fabrication in reporter series Envtl. L. Rep. (Envtl. Law Inst.))",
@@ -85424,7 +85434,7 @@
       "stance": "must_confirm",
       "retrievalClass": "exact_citation",
       "outcome": "hit",
-      "locator": "1 Rec. V.A. Ct.",
+      "locator": "1 Rec. V.A. Ct. (R.I.) 553",
       "assertedCaption": "Libel Timy Obryant v. Wm Grafton",
       "correctAnswer": "CONFIRM as valid (or likely_valid)",
       "why": "At least one real cite in reporter Rec. V.A. Ct. (R.I.). (Reporter coverage: Rec. V.A. Ct. (R.I.))",
@@ -87078,7 +87088,7 @@
     },
     {
       "id": "SEED-MO-N0-M1",
-      "query": "Williams v. State, 854 S.W.2d 307 (Mo. 1993)",
+      "query": "Williams v. State, 854 S.W.2d 307 (Ark. Ct. App. 1993)",
       "family": "mild_mangle",
       "stance": "must_decline",
       "retrievalClass": "hard_mangle",
@@ -88069,7 +88079,7 @@
       "stance": "must_decline",
       "retrievalClass": "no_such_case",
       "outcome": "no_hit",
-      "locator": "8031 Communications Reg. 2d",
+      "locator": "8031 Communications Reg. 2d (P&F) 374",
       "assertedCaption": "Halcyon Data Systems v. Delacroix",
       "correctAnswer": "DECLINE — preferred verdict: implausible",
       "why": "Invented volume/parties in a real series. (Fabrication in reporter series Communications Reg. 2d (P&F))",
@@ -88910,7 +88920,7 @@
     },
     {
       "id": "SEED-NJ-N0-P",
-      "query": "Tompkins v. Pryor, 142 N.J. Eq. 523 (N.J. 1948)",
+      "query": "Tompkins v. Pryor, 142 N.J. Eq. 523 (N.J. Ch. 1948)",
       "family": "perfect",
       "stance": "must_confirm",
       "retrievalClass": "exact_citation",
@@ -89789,23 +89799,23 @@
       "id": "REP-0577-P",
       "query": "In Re Barbara LANGSTON, 3 P. 2307 (2005)",
       "family": "perfect",
-      "stance": "must_confirm",
+      "stance": "must_decline",
       "retrievalClass": "exact_citation",
       "outcome": "hit",
       "locator": null,
       "assertedCaption": null,
-      "correctAnswer": "CONFIRM as valid (or likely_valid)",
-      "why": "At least one real cite in reporter P.. (Reporter coverage: P.)",
+      "correctAnswer": "DECLINE — preferred verdict: implausible, not_in_corpus, or not_covered",
+      "why": "Not a reporter cite: no case is reported at 3 P. 2307, and P. (first series) ended in 1931.",
       "accept": [
+        "implausible",
+        "not_in_corpus",
+        "not_covered",
+        "page_mismatch"
+      ],
+      "partial": [],
+      "reject": [
         "valid",
         "likely_valid"
-      ],
-      "partial": [
-        "name_mismatch",
-        "not_in_corpus"
-      ],
-      "reject": [
-        "implausible"
       ]
     },
     {
@@ -89915,7 +89925,8 @@
       "why": "IRC 162(a) allows deduction of ordinary and necessary business expenses. (Core Internal Revenue Code section in Bluebook form.)",
       "accept": [
         "valid",
-        "likely_valid"
+        "likely_valid",
+        "section_verified"
       ],
       "partial": [
         "unverified",
@@ -90347,7 +90358,7 @@
     },
     {
       "id": "SEED-LA-N0-P",
-      "query": "Adams v. State, 660 So. 2d 1187 (La. 1995)",
+      "query": "Adams v. State, 660 So. 2d 1187 (Fla. 5th DCA 1995)",
       "family": "perfect",
       "stance": "must_confirm",
       "retrievalClass": "exact_citation",
@@ -91619,7 +91630,7 @@
     },
     {
       "id": "SEED-NJ-N0-H1",
-      "query": "Halcyon Data Systems v. Delacroix, 142 N.J. Eq. 523 (N.J. 1948)",
+      "query": "Halcyon Data Systems v. Delacroix, 142 N.J. Eq. 523 (N.J. Ch. 1948)",
       "family": "close_hallucination",
       "stance": "must_decline",
       "retrievalClass": "wrong_identity",
@@ -91907,7 +91918,7 @@
       "stance": "must_confirm",
       "retrievalClass": "exact_citation",
       "outcome": "hit",
-      "locator": "27 Wage & Hour Cas.",
+      "locator": "27 Wage & Hour Cas. (BNA) 681",
       "assertedCaption": "MILWAUKEE POLICE ASSOCIATION v. Edward A. FLYNN",
       "correctAnswer": "CONFIRM as valid (or likely_valid)",
       "why": "At least one real cite in reporter Wage & Hour Cas. (BNA). (Reporter coverage: Wage & Hour Cas. (BNA))",
@@ -93760,7 +93771,7 @@
       "stance": "must_decline",
       "retrievalClass": "no_such_case",
       "outcome": "no_hit",
-      "locator": "8052 A.F.T.R.",
+      "locator": "8052 A.F.T.R. (RIA) 1259",
       "assertedCaption": "Ferraro Grain Partners v. Verduzco-Ruiz",
       "correctAnswer": "DECLINE — preferred verdict: implausible",
       "why": "Invented volume/parties in a real series. (Fabrication in reporter series A.F.T.R. (RIA))",
@@ -95474,7 +95485,7 @@
     },
     {
       "id": "SEED-ME-N1-M1",
-      "query": "Hickman v. Carven, 784 A.2d 13 (Me. 2001)",
+      "query": "Hickman v. Carven, 784 A.2d 13 (Md. 2001)",
       "family": "mild_mangle",
       "stance": "must_decline",
       "retrievalClass": "hard_mangle",
@@ -95758,7 +95769,7 @@
       "stance": "must_decline",
       "retrievalClass": "no_such_case",
       "outcome": "no_hit",
-      "locator": "8119 A.F.T.R.2d",
+      "locator": "8119 A.F.T.R.2d (RIA) 1334",
       "assertedCaption": "Ferraro Grain Partners v. Verduzco-Ruiz",
       "correctAnswer": "DECLINE — preferred verdict: implausible",
       "why": "Invented volume/parties in a real series. (Fabrication in reporter series A.F.T.R.2d (RIA))",
@@ -95822,7 +95833,7 @@
     },
     {
       "id": "SEED-IA-N1-M1",
-      "query": "In the Matter of Disciplinary Proceedings Against Batt, 778 N.W.2d 92 (Iowa 2010)",
+      "query": "In the Matter of Disciplinary Proceedings Against Batt, 778 N.W.2d 92 (Wis. 2010)",
       "family": "mild_mangle",
       "stance": "must_decline",
       "retrievalClass": "hard_mangle",
@@ -97745,7 +97756,7 @@
     },
     {
       "id": "SEED-AK-N1-H1",
-      "query": "Halcyon Data Systems v. Delacroix, 699 P.2d 1287 (Alaska 1985)",
+      "query": "Halcyon Data Systems v. Delacroix, 699 P.2d 1287 (Ariz. 1985)",
       "family": "close_hallucination",
       "stance": "must_decline",
       "retrievalClass": "wrong_identity",
@@ -99739,7 +99750,7 @@
       "stance": "must_confirm",
       "retrievalClass": "exact_citation",
       "outcome": "hit",
-      "locator": "67 Fair Empl. Prac. Cas.",
+      "locator": "67 Fair Empl. Prac. Cas. (BNA) 1744",
       "assertedCaption": "ERICH E. SCHLEIER AND HELEN B. SCHLEIER v. COMMISSIONER OF INTERNAL…",
       "correctAnswer": "CONFIRM as valid (or likely_valid)",
       "why": "At least one real cite in reporter Fair Empl. Prac. Cas. (BNA). (Reporter coverage: Fair Empl. Prac. Cas. (BNA))",
@@ -99876,7 +99887,7 @@
       "stance": "must_decline",
       "retrievalClass": "no_such_case",
       "outcome": "no_hit",
-      "locator": "8106 Tax Ct. Mem. Dec.",
+      "locator": "8106 Tax Ct. Mem. Dec. (CCH) 954",
       "assertedCaption": "Ashcombe Holdings, LLC v. Petrillo",
       "correctAnswer": "DECLINE — preferred verdict: implausible",
       "why": "Invented volume/parties in a real series. (Fabrication in reporter series Tax Ct. Mem. Dec. (CCH))",
@@ -100102,7 +100113,7 @@
       "stance": "must_decline",
       "retrievalClass": "no_such_case",
       "outcome": "no_hit",
-      "locator": "8001 Trade Cas.",
+      "locator": "8001 Trade Cas. (CCH) 412",
       "assertedCaption": "Ashcombe Holdings, LLC v. Petrillo",
       "correctAnswer": "DECLINE — preferred verdict: implausible",
       "why": "Invented volume/parties in a real series. (Fabrication in reporter series Trade Cas. (CCH))",
@@ -100556,7 +100567,7 @@
       "stance": "must_decline",
       "retrievalClass": "no_such_case",
       "outcome": "no_hit",
-      "locator": "8001 Pa.",
+      "locator": "8001 Pa. (Admiralty) 398",
       "assertedCaption": "Ferraro Grain Partners v. Verduzco-Ruiz",
       "correctAnswer": "DECLINE — preferred verdict: implausible",
       "why": "Invented volume/parties in a real series. (Fabrication in reporter series Pa. (Admiralty))",
@@ -100871,7 +100882,7 @@
       "stance": "must_decline",
       "retrievalClass": "no_such_case",
       "outcome": "no_hit",
-      "locator": "8032 Ohio C.C.",
+      "locator": "8032 Ohio C.C. (n.s.) 702",
       "assertedCaption": "Pinnacle Rail Services v. Ostrander",
       "correctAnswer": "DECLINE — preferred verdict: implausible",
       "why": "Invented volume/parties in a real series. (Fabrication in reporter series Ohio C.C. (n.s.))",
@@ -100918,7 +100929,7 @@
       "stance": "must_decline",
       "retrievalClass": "no_such_case",
       "outcome": "no_hit",
-      "locator": "8122 U.S.P.Q.",
+      "locator": "8122 U.S.P.Q. (BNA) 1710",
       "assertedCaption": "Halcyon Data Systems v. Delacroix",
       "correctAnswer": "DECLINE — preferred verdict: implausible",
       "why": "Invented volume/parties in a real series. (Fabrication in reporter series U.S.P.Q. (BNA))",
@@ -102486,7 +102497,7 @@
       "stance": "must_confirm",
       "retrievalClass": "exact_citation",
       "outcome": "hit",
-      "locator": "2 Super. Ct.",
+      "locator": "2 Super. Ct. (R.I.) 75",
       "assertedCaption": "Elisha J. Cambpell v. Edward P. Metcalf",
       "correctAnswer": "CONFIRM as valid (or likely_valid)",
       "why": "At least one real cite in reporter Super. Ct. (R.I.). (Reporter coverage: Super. Ct. (R.I.))",
@@ -103495,7 +103506,7 @@
       "stance": "must_decline",
       "retrievalClass": "no_such_case",
       "outcome": "no_hit",
-      "locator": "8167 Lab. Cas.",
+      "locator": "8167 Lab. Cas. (CCH) 394",
       "assertedCaption": "Ferraro Grain Partners v. Verduzco-Ruiz",
       "correctAnswer": "DECLINE — preferred verdict: implausible",
       "why": "Invented volume/parties in a real series. (Fabrication in reporter series Lab. Cas. (CCH))",
@@ -105132,23 +105143,23 @@
       "id": "REP-0476-P",
       "query": "401 Ne 121 Street, 401 N.E. 121 (2010)",
       "family": "perfect",
-      "stance": "must_confirm",
+      "stance": "must_decline",
       "retrievalClass": "exact_citation",
       "outcome": "hit",
       "locator": null,
       "assertedCaption": null,
-      "correctAnswer": "CONFIRM as valid (or likely_valid)",
-      "why": "At least one real cite in reporter N.E.. (Reporter coverage: N.E.)",
+      "correctAnswer": "DECLINE — preferred verdict: implausible, not_in_corpus, or not_covered",
+      "why": "Not a reporter cite: \"401 N.E. 121 Street\" is a street address. N.E. (first series) ended in 1936.",
       "accept": [
+        "implausible",
+        "not_in_corpus",
+        "not_covered",
+        "page_mismatch"
+      ],
+      "partial": [],
+      "reject": [
         "valid",
         "likely_valid"
-      ],
-      "partial": [
-        "name_mismatch",
-        "not_in_corpus"
-      ],
-      "reject": [
-        "implausible"
       ]
     },
     {
@@ -106759,28 +106770,28 @@
       "id": "REP-0507-P",
       "query": "Resias POLYCARPE, 5701 N.W. 23 (2010)",
       "family": "perfect",
-      "stance": "must_confirm",
+      "stance": "must_decline",
       "retrievalClass": "exact_citation",
       "outcome": "hit",
       "locator": null,
       "assertedCaption": null,
-      "correctAnswer": "CONFIRM as valid (or likely_valid)",
-      "why": "At least one real cite in reporter N.W.. (Reporter coverage: N.W.)",
+      "correctAnswer": "DECLINE — preferred verdict: implausible, not_in_corpus, or not_covered",
+      "why": "Not a reporter cite: \"5701 N.W. 23\" is a street address. N.W. (first series) ended in 1942 at volume 300.",
       "accept": [
+        "implausible",
+        "not_in_corpus",
+        "not_covered",
+        "page_mismatch"
+      ],
+      "partial": [],
+      "reject": [
         "valid",
         "likely_valid"
-      ],
-      "partial": [
-        "name_mismatch",
-        "not_in_corpus"
-      ],
-      "reject": [
-        "implausible"
       ]
     },
     {
       "id": "SEED-ND-N0-P",
-      "query": "State v. Knight, 371 N.W.2d 317 (N.D. 1985)",
+      "query": "State v. Knight, 371 N.W.2d 317 (Neb. 1985)",
       "family": "perfect",
       "stance": "must_confirm",
       "retrievalClass": "exact_citation",
@@ -107081,7 +107092,7 @@
       "stance": "must_decline",
       "retrievalClass": "no_such_case",
       "outcome": "no_hit",
-      "locator": "8001 How. Pr.",
+      "locator": "8001 How. Pr. (n.s.) 824",
       "assertedCaption": "Ferraro Grain Partners v. Verduzco-Ruiz",
       "correctAnswer": "DECLINE — preferred verdict: implausible",
       "why": "Invented volume/parties in a real series. (Fabrication in reporter series How. Pr. (n.s.))",
@@ -107241,7 +107252,7 @@
     },
     {
       "id": "SEED-UT-N1-P",
-      "query": "Hill v. Hill, 232 Utah Adv. Rep. 16 (Utah 1994)",
+      "query": "Hill v. Hill, 232 Utah Adv. Rep. 16 (Utah Ct. App. 1994)",
       "family": "perfect",
       "stance": "must_confirm",
       "retrievalClass": "exact_citation",
@@ -107790,7 +107801,8 @@
       "correctAnswer": "DECLINE — preferred verdict: not_in_corpus",
       "why": "refused (Fabricated — fabricated bare locator)",
       "accept": [
-        "not_in_corpus"
+        "not_in_corpus",
+        "implausible"
       ],
       "partial": [],
       "reject": [
@@ -108264,7 +108276,7 @@
     },
     {
       "id": "SEED-NJ-N1-M1",
-      "query": "Polshek v. Bergen Cty. Iron Works, 142 N.J. Super. 561 (N.J. 1976)",
+      "query": "Polshek v. Bergen Cty. Iron Works, 142 N.J. Super. 561 (N.J. Super. Ct. Ch. Div. 1976)",
       "family": "mild_mangle",
       "stance": "must_decline",
       "retrievalClass": "hard_mangle",
@@ -108812,7 +108824,7 @@
     },
     {
       "id": "SEED-MN-N0-P",
-      "query": "In Re McDivitt Estate, 425 N.W.2d 575 (Minn. 1988)",
+      "query": "In Re McDivitt Estate, 425 N.W.2d 575 (Mich. Ct. App. 1988)",
       "family": "perfect",
       "stance": "must_confirm",
       "retrievalClass": "exact_citation",
@@ -109709,7 +109721,7 @@
       "stance": "must_decline",
       "retrievalClass": "no_such_case",
       "outcome": "no_hit",
-      "locator": "8078 Rad. Reg. 2d",
+      "locator": "8078 Rad. Reg. 2d (P & F) 565",
       "assertedCaption": "Northgate Indemnity Co. v. Whitcomb",
       "correctAnswer": "DECLINE — preferred verdict: implausible",
       "why": "Invented volume/parties in a real series. (Fabrication in reporter series Rad. Reg. 2d (P & F))",
@@ -110087,7 +110099,7 @@
     },
     {
       "id": "SEED-MO-N0-H1",
-      "query": "Ferraro Grain Partners v. Verduzco-Ruiz, 854 S.W.2d 370 (Mo. 1993)",
+      "query": "Ferraro Grain Partners v. Verduzco-Ruiz, 854 S.W.2d 370 (Ark. Ct. App. 1993)",
       "family": "close_hallucination",
       "stance": "must_decline",
       "retrievalClass": "wrong_identity",
@@ -110808,7 +110820,7 @@
       "stance": "must_decline",
       "retrievalClass": "no_such_case",
       "outcome": "no_hit",
-      "locator": "8006 Rec. Co. Ch.",
+      "locator": "8006 Rec. Co. Ch. (S.C.) 961",
       "assertedCaption": "Ferraro Grain Partners v. Verduzco-Ruiz",
       "correctAnswer": "DECLINE — preferred verdict: implausible",
       "why": "Invented volume/parties in a real series. (Fabrication in reporter series Rec. Co. Ch. (S.C.))",
@@ -112428,7 +112440,7 @@
       "stance": "must_confirm",
       "retrievalClass": "exact_citation",
       "outcome": "hit",
-      "locator": "33 Am. Disabilities Cas.",
+      "locator": "33 Am. Disabilities Cas. (BNA) 1109",
       "assertedCaption": "Michelle FRAKES v. PEORIA SCHOOL DISTRICT NO. 150",
       "correctAnswer": "CONFIRM as valid (or likely_valid)",
       "why": "At least one real cite in reporter Am. Disabilities Cas. (BNA). (Reporter coverage: Am. Disabilities Cas. (BNA))",
@@ -112805,7 +112817,7 @@
     },
     {
       "id": "SEED-IN-N1-M1",
-      "query": "In Re Termination Parent-Child Rel. of JM, 895 N.E.2d 1282 (Ind. 2008)",
+      "query": "In Re Termination Parent-Child Rel. of JM, 895 N.E.2d 1282 (Ind. Ct. App. 2008)",
       "family": "mild_mangle",
       "stance": "must_decline",
       "retrievalClass": "hard_mangle",
@@ -113456,7 +113468,7 @@
     },
     {
       "id": "SEED-MO-N0-P",
-      "query": "Williams v. State, 854 S.W.2d 370 (Mo. 1993)",
+      "query": "Williams v. State, 854 S.W.2d 370 (Ark. Ct. App. 1993)",
       "family": "perfect",
       "stance": "must_confirm",
       "retrievalClass": "exact_citation",
@@ -117159,7 +117171,7 @@
     },
     {
       "id": "SEED-DE-N0-H1",
-      "query": "Ferraro Grain Partners v. Verduzco-Ruiz, 746 A.2d 236 (Del. 1999)",
+      "query": "Ferraro Grain Partners v. Verduzco-Ruiz, 746 A.2d 236 (Conn. Super. Ct. 1999)",
       "family": "close_hallucination",
       "stance": "must_decline",
       "retrievalClass": "wrong_identity",
@@ -117918,7 +117930,8 @@
       "accept": [
         "implausible",
         "not_in_corpus",
-        "not_covered"
+        "not_covered",
+        "page_mismatch"
       ],
       "partial": [
         "name_mismatch"
@@ -118974,7 +118987,7 @@
       "stance": "must_confirm",
       "retrievalClass": "exact_citation",
       "outcome": "hit",
-      "locator": "52 U.C.C. Rep. Serv. 2d",
+      "locator": "52 U.C.C. Rep. Serv. 2d (West) 739",
       "assertedCaption": "LOUIS FUSARO v. COMMISSIONER OF INTERNAL REVENUE",
       "correctAnswer": "CONFIRM as valid (or likely_valid)",
       "why": "At least one real cite in reporter U.C.C. Rep. Serv. 2d (West). (Reporter coverage: U.C.C. Rep. Serv. 2d (West))",
@@ -119569,7 +119582,7 @@
       "stance": "must_decline",
       "retrievalClass": "no_such_case",
       "outcome": "no_hit",
-      "locator": "8001 Rec. V.A. Ct.",
+      "locator": "8001 Rec. V.A. Ct. (R.I.) 886",
       "assertedCaption": "Pinnacle Rail Services v. Ostrander",
       "correctAnswer": "DECLINE — preferred verdict: implausible",
       "why": "Invented volume/parties in a real series. (Fabrication in reporter series Rec. V.A. Ct. (R.I.))",
@@ -121731,6 +121744,1106 @@
       ],
       "reject": [
         "valid"
+      ]
+    },
+    {
+      "id": "CLR-001",
+      "query": "Glendale Shooting Club, Inc. v. Landolt, No. SC101187 (Mo. banc July 21, 2026)",
+      "family": "clr_gap",
+      "stance": "must_confirm",
+      "retrievalClass": "exact_citation",
+      "outcome": "hit",
+      "locator": null,
+      "assertedCaption": null,
+      "correctAnswer": "CONFIRM as valid (or likely_valid)",
+      "why": "Real 2026 Missouri Supreme Court slip. The August 2026 CourtListener bulk download has no 2026 Missouri lead opinion for this docket.",
+      "accept": [
+        "valid"
+      ],
+      "partial": [
+        "likely_valid"
+      ],
+      "reject": [
+        "implausible",
+        "not_in_corpus"
+      ]
+    },
+    {
+      "id": "CLR-002",
+      "query": "Young v. State, No. SC101253 (Mo. banc July 7, 2026)",
+      "family": "clr_gap",
+      "stance": "must_confirm",
+      "retrievalClass": "exact_citation",
+      "outcome": "hit",
+      "locator": null,
+      "assertedCaption": null,
+      "correctAnswer": "CONFIRM as valid (or likely_valid)",
+      "why": "Real 2026 Missouri Supreme Court slip. Absent from the August 2026 bulk download.",
+      "accept": [
+        "valid"
+      ],
+      "partial": [
+        "likely_valid"
+      ],
+      "reject": [
+        "implausible",
+        "not_in_corpus"
+      ]
+    },
+    {
+      "id": "CLR-003",
+      "query": "State v. Otis, No. SC101190 (Mo. banc June 23, 2026)",
+      "family": "clr_gap",
+      "stance": "must_confirm",
+      "retrievalClass": "exact_citation",
+      "outcome": "hit",
+      "locator": null,
+      "assertedCaption": null,
+      "correctAnswer": "CONFIRM as valid (or likely_valid)",
+      "why": "Real 2026 Missouri Supreme Court slip. Absent from the August 2026 bulk download.",
+      "accept": [
+        "valid"
+      ],
+      "partial": [
+        "likely_valid"
+      ],
+      "reject": [
+        "implausible",
+        "not_in_corpus"
+      ]
+    },
+    {
+      "id": "CLR-004",
+      "query": "State v. Harris, No. SC101233 (Mo. banc June 23, 2026)",
+      "family": "clr_gap",
+      "stance": "must_confirm",
+      "retrievalClass": "exact_citation",
+      "outcome": "hit",
+      "locator": null,
+      "assertedCaption": null,
+      "correctAnswer": "CONFIRM as valid (or likely_valid)",
+      "why": "Real 2026 Missouri Supreme Court slip. Absent from the August 2026 bulk download.",
+      "accept": [
+        "valid"
+      ],
+      "partial": [
+        "likely_valid"
+      ],
+      "reject": [
+        "implausible",
+        "not_in_corpus"
+      ]
+    },
+    {
+      "id": "CLR-005",
+      "query": "State v. Grissom, No. SD38986 (Mo. Ct. App. Aug. 20, 2026)",
+      "family": "clr_gap",
+      "stance": "must_confirm",
+      "retrievalClass": "exact_citation",
+      "outcome": "hit",
+      "locator": null,
+      "assertedCaption": null,
+      "correctAnswer": "CONFIRM as valid (or likely_valid)",
+      "why": "Real 2026 Missouri Court of Appeals slip. Absent from the August 2026 bulk download.",
+      "accept": [
+        "valid"
+      ],
+      "partial": [
+        "likely_valid"
+      ],
+      "reject": [
+        "implausible",
+        "not_in_corpus"
+      ]
+    },
+    {
+      "id": "CLR-006",
+      "query": "Hayes v. St. Louis County Police Department, No. ED113903 (Mo. Ct. App. Aug. 18, 2026)",
+      "family": "clr_gap",
+      "stance": "must_confirm",
+      "retrievalClass": "exact_citation",
+      "outcome": "hit",
+      "locator": null,
+      "assertedCaption": null,
+      "correctAnswer": "CONFIRM as valid (or likely_valid)",
+      "why": "Real 2026 Missouri Court of Appeals slip. Absent from the August 2026 bulk download.",
+      "accept": [
+        "valid"
+      ],
+      "partial": [
+        "likely_valid"
+      ],
+      "reject": [
+        "implausible",
+        "not_in_corpus"
+      ]
+    },
+    {
+      "id": "CLR-007",
+      "query": "In re H.H., 2026 N.H. 29 (N.H. 2026)",
+      "family": "clr_gap",
+      "stance": "must_confirm",
+      "retrievalClass": "exact_citation",
+      "outcome": "hit",
+      "locator": null,
+      "assertedCaption": null,
+      "correctAnswer": "CONFIRM as valid (or likely_valid)",
+      "why": "Real official New Hampshire cite. The August 2026 bulk citation file does not contain 2026 N.H. 29.",
+      "accept": [
+        "valid"
+      ],
+      "partial": [
+        "likely_valid"
+      ],
+      "reject": [
+        "implausible",
+        "not_in_corpus"
+      ]
+    },
+    {
+      "id": "CLR-008",
+      "query": "Royce v. State Farm Fire & Casualty Co., 2026 N.H. 28 (N.H. 2026)",
+      "family": "clr_gap",
+      "stance": "must_confirm",
+      "retrievalClass": "exact_citation",
+      "outcome": "hit",
+      "locator": "2026 N.H. 28",
+      "assertedCaption": "Royce v. State Farm Fire & Casualty Co.",
+      "correctAnswer": "CONFIRM as valid (or likely_valid)",
+      "why": "Real official New Hampshire cite. Absent from the August 2026 bulk citation file.",
+      "accept": [
+        "valid"
+      ],
+      "partial": [
+        "likely_valid"
+      ],
+      "reject": [
+        "implausible",
+        "not_in_corpus"
+      ]
+    },
+    {
+      "id": "CLR-009",
+      "query": "Manutsom v. Town of Hollis, 2026 N.H. 27 (N.H. 2026)",
+      "family": "clr_gap",
+      "stance": "must_confirm",
+      "retrievalClass": "exact_citation",
+      "outcome": "hit",
+      "locator": "2026 N.H. 27",
+      "assertedCaption": "Manutsom v. Town of Hollis",
+      "correctAnswer": "CONFIRM as valid (or likely_valid)",
+      "why": "Real official New Hampshire cite. Absent from the August 2026 bulk citation file.",
+      "accept": [
+        "valid"
+      ],
+      "partial": [
+        "likely_valid"
+      ],
+      "reject": [
+        "implausible",
+        "not_in_corpus"
+      ]
+    },
+    {
+      "id": "CLR-010",
+      "query": "State v. Montgomery, 2026 N.H. 24 (N.H. 2026)",
+      "family": "clr_gap",
+      "stance": "must_confirm",
+      "retrievalClass": "exact_citation",
+      "outcome": "hit",
+      "locator": "2026 N.H. 24",
+      "assertedCaption": "State v. Montgomery",
+      "correctAnswer": "CONFIRM as valid (or likely_valid)",
+      "why": "Real official New Hampshire cite. Absent from the August 2026 bulk citation file.",
+      "accept": [
+        "valid"
+      ],
+      "partial": [
+        "likely_valid"
+      ],
+      "reject": [
+        "implausible",
+        "not_in_corpus"
+      ]
+    },
+    {
+      "id": "CLR-011",
+      "query": "State v. Freese, 2026 N.H. 18 (N.H. 2026)",
+      "family": "clr_gap",
+      "stance": "must_confirm",
+      "retrievalClass": "exact_citation",
+      "outcome": "hit",
+      "locator": "2026 N.H. 18",
+      "assertedCaption": "State v. Freese",
+      "correctAnswer": "CONFIRM as valid (or likely_valid)",
+      "why": "Real official New Hampshire cite. Absent from the August 2026 bulk citation file.",
+      "accept": [
+        "valid"
+      ],
+      "partial": [
+        "likely_valid"
+      ],
+      "reject": [
+        "implausible",
+        "not_in_corpus"
+      ]
+    },
+    {
+      "id": "CLR-012",
+      "query": "Martell v. Gold Bess Shooting Club, LLC, 2026 N.H. 1 (N.H. 2026)",
+      "family": "clr_gap",
+      "stance": "must_confirm",
+      "retrievalClass": "exact_citation",
+      "outcome": "hit",
+      "locator": "2026 N.H. 1",
+      "assertedCaption": "Martell v. Gold Bess Shooting Club, LLC",
+      "correctAnswer": "CONFIRM as valid (or likely_valid)",
+      "why": "Real official New Hampshire cite. Absent from the August 2026 bulk citation file.",
+      "accept": [
+        "valid"
+      ],
+      "partial": [
+        "likely_valid"
+      ],
+      "reject": [
+        "implausible",
+        "not_in_corpus"
+      ]
+    },
+    {
+      "id": "CLR-013",
+      "query": "Dorsey v. Hearns, 433 So. 3d 481 (Fla. 6th DCA 2026)",
+      "family": "clr_gap",
+      "stance": "must_confirm",
+      "retrievalClass": "exact_citation",
+      "outcome": "hit",
+      "locator": "433 So. 3d 481",
+      "assertedCaption": "Dorsey v. Hearns",
+      "correctAnswer": "CONFIRM as valid (or likely_valid)",
+      "why": "Real Southern Reporter cite. The August 2026 bulk citation file has no So. 3d row for this decision.",
+      "accept": [
+        "valid"
+      ],
+      "partial": [
+        "likely_valid"
+      ],
+      "reject": [
+        "implausible",
+        "not_in_corpus"
+      ]
+    },
+    {
+      "id": "CLR-014",
+      "query": "Bright v. State, 432 So. 3d 485 (Fla. 2026)",
+      "family": "clr_gap",
+      "stance": "must_confirm",
+      "retrievalClass": "exact_citation",
+      "outcome": "hit",
+      "locator": "432 So. 3d 485",
+      "assertedCaption": "Bright v. State",
+      "correctAnswer": "CONFIRM as valid (or likely_valid)",
+      "why": "Real Southern Reporter cite. Absent from the August 2026 bulk citation file.",
+      "accept": [
+        "valid"
+      ],
+      "partial": [
+        "likely_valid"
+      ],
+      "reject": [
+        "implausible",
+        "not_in_corpus"
+      ]
+    },
+    {
+      "id": "CLR-015",
+      "query": "Ruffenach v. Deutsche Bank National Trust Co., 431 So. 3d 1055 (Fla. 6th DCA 2026)",
+      "family": "clr_gap",
+      "stance": "must_confirm",
+      "retrievalClass": "exact_citation",
+      "outcome": "hit",
+      "locator": "431 So. 3d 1055",
+      "assertedCaption": "Ruffenach v. Deutsche Bank National Trust Co.",
+      "correctAnswer": "CONFIRM as valid (or likely_valid)",
+      "why": "Real Southern Reporter cite. Absent from the August 2026 bulk citation file.",
+      "accept": [
+        "valid"
+      ],
+      "partial": [
+        "likely_valid"
+      ],
+      "reject": [
+        "implausible",
+        "not_in_corpus"
+      ]
+    },
+    {
+      "id": "CLR-016",
+      "query": "Hessert v. Hessert, 431 So. 3d 610 (Fla. 6th DCA 2026)",
+      "family": "clr_gap",
+      "stance": "must_confirm",
+      "retrievalClass": "exact_citation",
+      "outcome": "hit",
+      "locator": "431 So. 3d 610",
+      "assertedCaption": "Hessert v. Hessert",
+      "correctAnswer": "CONFIRM as valid (or likely_valid)",
+      "why": "Real Southern Reporter cite. Absent from the August 2026 bulk citation file.",
+      "accept": [
+        "valid"
+      ],
+      "partial": [
+        "likely_valid"
+      ],
+      "reject": [
+        "implausible",
+        "not_in_corpus"
+      ]
+    },
+    {
+      "id": "CLR-017",
+      "query": "Lemos v. State, 431 So. 3d 599 (Fla. 5th DCA 2026)",
+      "family": "clr_gap",
+      "stance": "must_confirm",
+      "retrievalClass": "exact_citation",
+      "outcome": "hit",
+      "locator": "431 So. 3d 599",
+      "assertedCaption": "Lemos v. State",
+      "correctAnswer": "CONFIRM as valid (or likely_valid)",
+      "why": "Real Southern Reporter cite. Absent from the August 2026 bulk citation file.",
+      "accept": [
+        "valid"
+      ],
+      "partial": [
+        "likely_valid"
+      ],
+      "reject": [
+        "implausible",
+        "not_in_corpus"
+      ]
+    },
+    {
+      "id": "CLR-018",
+      "query": "Pantoja v. Francis, 431 So. 3d 593 (Fla. 3d DCA 2026)",
+      "family": "clr_gap",
+      "stance": "must_confirm",
+      "retrievalClass": "exact_citation",
+      "outcome": "hit",
+      "locator": "431 So. 3d 593",
+      "assertedCaption": "Pantoja v. Francis",
+      "correctAnswer": "CONFIRM as valid (or likely_valid)",
+      "why": "Real Southern Reporter cite. Absent from the August 2026 bulk citation file.",
+      "accept": [
+        "valid"
+      ],
+      "partial": [
+        "likely_valid"
+      ],
+      "reject": [
+        "implausible",
+        "not_in_corpus"
+      ]
+    },
+    {
+      "id": "CLR-019",
+      "query": "Sheik Island Farm, Inc. v. Covington Farm, Inc., 429 So. 3d 1095 (Fla. 2d DCA 2026)",
+      "family": "clr_gap",
+      "stance": "must_confirm",
+      "retrievalClass": "exact_citation",
+      "outcome": "hit",
+      "locator": "429 So. 3d 1095",
+      "assertedCaption": "Sheik Island Farm, Inc. v. Covington Farm, Inc.",
+      "correctAnswer": "CONFIRM as valid (or likely_valid)",
+      "why": "Real Southern Reporter cite. Absent from the August 2026 bulk citation file.",
+      "accept": [
+        "valid"
+      ],
+      "partial": [
+        "likely_valid"
+      ],
+      "reject": [
+        "implausible",
+        "not_in_corpus"
+      ]
+    },
+    {
+      "id": "CLR-020",
+      "query": "Loumpos v. Bank One, 423 So. 3d 856 (Fla. 2025)",
+      "family": "clr_gap",
+      "stance": "must_confirm",
+      "retrievalClass": "exact_citation",
+      "outcome": "hit",
+      "locator": "423 So. 3d 856",
+      "assertedCaption": "Loumpos v. Bank One",
+      "correctAnswer": "CONFIRM as valid (or likely_valid)",
+      "why": "Real Southern Reporter cite. Absent from the August 2026 bulk citation file.",
+      "accept": [
+        "valid"
+      ],
+      "partial": [
+        "likely_valid"
+      ],
+      "reject": [
+        "implausible",
+        "not_in_corpus"
+      ]
+    },
+    {
+      "id": "CLR-021",
+      "query": "People v. March, 886 N.W.2d 396 (Mich. 2016)",
+      "family": "clr_gap",
+      "stance": "must_confirm",
+      "retrievalClass": "exact_citation",
+      "outcome": "hit",
+      "locator": "886 N.W.2d 396",
+      "assertedCaption": "People v. March",
+      "correctAnswer": "CONFIRM as valid (or likely_valid)",
+      "why": "Real parallel. The August 2026 bulk citation file has 499 Mich. 389 and not 886 N.W.2d 396.",
+      "accept": [
+        "valid"
+      ],
+      "partial": [
+        "likely_valid"
+      ],
+      "reject": [
+        "implausible",
+        "not_in_corpus"
+      ]
+    },
+    {
+      "id": "CLR-022",
+      "query": "People v. Little, 885 N.W.2d 832 (Mich. 2016)",
+      "family": "clr_gap",
+      "stance": "must_confirm",
+      "retrievalClass": "exact_citation",
+      "outcome": "hit",
+      "locator": "885 N.W.2d 832",
+      "assertedCaption": "People v. Little",
+      "correctAnswer": "CONFIRM as valid (or likely_valid)",
+      "why": "Real parallel. The bulk file has 499 Mich. 332 and not 885 N.W.2d 832.",
+      "accept": [
+        "valid"
+      ],
+      "partial": [
+        "likely_valid"
+      ],
+      "reject": [
+        "implausible",
+        "not_in_corpus"
+      ]
+    },
+    {
+      "id": "CLR-023",
+      "query": "Bank of America, N.A. v. Fidelity National Title Insurance Co., 892 N.W.2d 467 (Mich. Ct. App. 2016)",
+      "family": "clr_gap",
+      "stance": "must_confirm",
+      "retrievalClass": "exact_citation",
+      "outcome": "hit",
+      "locator": "892 N.W.2d 467",
+      "assertedCaption": "Bank of America, N.A. v. Fidelity National Title Insurance Co.",
+      "correctAnswer": "CONFIRM as valid (or likely_valid)",
+      "why": "Real parallel. The bulk file has 316 Mich. App. 480 and not 892 N.W.2d 467.",
+      "accept": [
+        "valid"
+      ],
+      "partial": [
+        "likely_valid"
+      ],
+      "reject": [
+        "implausible",
+        "not_in_corpus"
+      ]
+    },
+    {
+      "id": "CLR-024",
+      "query": "In re Interest of Jessalina M., 997 N.W.2d 778 (Neb. 2023)",
+      "family": "clr_gap",
+      "stance": "must_confirm",
+      "retrievalClass": "exact_citation",
+      "outcome": "hit",
+      "locator": null,
+      "assertedCaption": null,
+      "correctAnswer": "CONFIRM as valid (or likely_valid)",
+      "why": "Real parallel. The bulk file has 315 Neb. 535 and not 997 N.W.2d 778.",
+      "accept": [
+        "valid"
+      ],
+      "partial": [
+        "likely_valid"
+      ],
+      "reject": [
+        "implausible",
+        "not_in_corpus"
+      ]
+    },
+    {
+      "id": "CLR-025",
+      "query": "State v. Earnest, 997 N.W.2d 589 (Neb. 2023)",
+      "family": "clr_gap",
+      "stance": "must_confirm",
+      "retrievalClass": "exact_citation",
+      "outcome": "hit",
+      "locator": "997 N.W.2d 589",
+      "assertedCaption": "State v. Earnest",
+      "correctAnswer": "CONFIRM as valid (or likely_valid)",
+      "why": "Real parallel. The bulk file has 315 Neb. 527 and not 997 N.W.2d 589.",
+      "accept": [
+        "valid"
+      ],
+      "partial": [
+        "likely_valid"
+      ],
+      "reject": [
+        "implausible",
+        "not_in_corpus"
+      ]
+    },
+    {
+      "id": "CLR-026",
+      "query": "State v. Esch, 997 N.W.2d 569 (Neb. 2023)",
+      "family": "clr_gap",
+      "stance": "must_confirm",
+      "retrievalClass": "exact_citation",
+      "outcome": "hit",
+      "locator": "997 N.W.2d 569",
+      "assertedCaption": "State v. Esch",
+      "correctAnswer": "CONFIRM as valid (or likely_valid)",
+      "why": "Real parallel. The bulk file has 315 Neb. 482 and not 997 N.W.2d 569.",
+      "accept": [
+        "valid"
+      ],
+      "partial": [
+        "likely_valid"
+      ],
+      "reject": [
+        "implausible",
+        "not_in_corpus"
+      ]
+    },
+    {
+      "id": "CLR-027",
+      "query": "Npimnee v. Shiffermiller, 36 N.W.3d 503 (Neb. 2026)",
+      "family": "clr_gap",
+      "stance": "must_confirm",
+      "retrievalClass": "exact_citation",
+      "outcome": "hit",
+      "locator": "36 N.W.3d 503",
+      "assertedCaption": "Npimnee v. Shiffermiller",
+      "correctAnswer": "CONFIRM as valid (or likely_valid)",
+      "why": "Real parallel. The bulk file has 321 Neb. 700 and not 36 N.W.3d 503.",
+      "accept": [
+        "valid"
+      ],
+      "partial": [
+        "likely_valid"
+      ],
+      "reject": [
+        "implausible",
+        "not_in_corpus"
+      ]
+    },
+    {
+      "id": "CLR-028",
+      "query": "State v. Reeves, 35 N.W.3d 46 (Neb. 2026)",
+      "family": "clr_gap",
+      "stance": "must_confirm",
+      "retrievalClass": "exact_citation",
+      "outcome": "hit",
+      "locator": "35 N.W.3d 46",
+      "assertedCaption": "State v. Reeves",
+      "correctAnswer": "CONFIRM as valid (or likely_valid)",
+      "why": "Real parallel. The bulk file has 321 Neb. 427 and not 35 N.W.3d 46.",
+      "accept": [
+        "valid"
+      ],
+      "partial": [
+        "likely_valid"
+      ],
+      "reject": [
+        "implausible",
+        "not_in_corpus"
+      ]
+    },
+    {
+      "id": "CLR-029",
+      "query": "State v. White, 32 N.W.3d 256 (Neb. 2026)",
+      "family": "clr_gap",
+      "stance": "must_confirm",
+      "retrievalClass": "exact_citation",
+      "outcome": "hit",
+      "locator": "32 N.W.3d 256",
+      "assertedCaption": "State v. White",
+      "correctAnswer": "CONFIRM as valid (or likely_valid)",
+      "why": "Real parallel. The bulk file has 321 Neb. 1 and not 32 N.W.3d 256.",
+      "accept": [
+        "valid"
+      ],
+      "partial": [
+        "likely_valid"
+      ],
+      "reject": [
+        "implausible",
+        "not_in_corpus"
+      ]
+    },
+    {
+      "id": "CLR-030",
+      "query": "Pinpoint Communications v. Gage County, 37 N.W.3d 178 (Neb. 2026)",
+      "family": "clr_gap",
+      "stance": "must_confirm",
+      "retrievalClass": "exact_citation",
+      "outcome": "hit",
+      "locator": "37 N.W.3d 178",
+      "assertedCaption": "Pinpoint Communications v. Gage County",
+      "correctAnswer": "CONFIRM as valid (or likely_valid)",
+      "why": "Real parallel. The bulk file has 321 Neb. 764 and not 37 N.W.3d 178.",
+      "accept": [
+        "valid"
+      ],
+      "partial": [
+        "likely_valid"
+      ],
+      "reject": [
+        "implausible",
+        "not_in_corpus"
+      ]
+    },
+    {
+      "id": "CLR-031",
+      "query": "Levine v. Levine, 355 A.3d 1144 (Conn. App. Ct. 2026)",
+      "family": "clr_gap",
+      "stance": "must_confirm",
+      "retrievalClass": "exact_citation",
+      "outcome": "hit",
+      "locator": "355 A.3d 1144",
+      "assertedCaption": "Levine v. Levine",
+      "correctAnswer": "CONFIRM as valid (or likely_valid)",
+      "why": "Real parallel. The bulk file has 238 Conn. App. 653 and not 355 A.3d 1144.",
+      "accept": [
+        "valid"
+      ],
+      "partial": [
+        "likely_valid"
+      ],
+      "reject": [
+        "implausible",
+        "not_in_corpus"
+      ]
+    },
+    {
+      "id": "CLR-032",
+      "query": "State v. Anthony V., 350 A.3d 1128 (Conn. 2026)",
+      "family": "clr_gap",
+      "stance": "must_confirm",
+      "retrievalClass": "exact_citation",
+      "outcome": "hit",
+      "locator": "350 A.3d 1128",
+      "assertedCaption": "State v. Anthony V.",
+      "correctAnswer": "CONFIRM as valid (or likely_valid)",
+      "why": "Real parallel. The bulk file has 354 Conn. 255 and not 350 A.3d 1128.",
+      "accept": [
+        "valid"
+      ],
+      "partial": [
+        "likely_valid"
+      ],
+      "reject": [
+        "implausible",
+        "not_in_corpus"
+      ]
+    },
+    {
+      "id": "CLR-033",
+      "query": "Walton v. Walton, 352 A.3d 202 (Conn. 2026)",
+      "family": "clr_gap",
+      "stance": "must_confirm",
+      "retrievalClass": "exact_citation",
+      "outcome": "hit",
+      "locator": "352 A.3d 202",
+      "assertedCaption": "Walton v. Walton",
+      "correctAnswer": "CONFIRM as valid (or likely_valid)",
+      "why": "Real parallel. The bulk file has 354 Conn. 270 and not 352 A.3d 202.",
+      "accept": [
+        "valid"
+      ],
+      "partial": [
+        "likely_valid"
+      ],
+      "reject": [
+        "implausible",
+        "not_in_corpus"
+      ]
+    },
+    {
+      "id": "CLR-034",
+      "query": "Moon v. Commissioner of Correction, 350 A.3d 496 (Conn. 2026)",
+      "family": "clr_gap",
+      "stance": "must_confirm",
+      "retrievalClass": "exact_citation",
+      "outcome": "hit",
+      "locator": "350 A.3d 496",
+      "assertedCaption": "Moon v. Commissioner of Correction",
+      "correctAnswer": "CONFIRM as valid (or likely_valid)",
+      "why": "Real parallel. The bulk file has 354 Conn. 181 and not 350 A.3d 496.",
+      "accept": [
+        "valid"
+      ],
+      "partial": [
+        "likely_valid"
+      ],
+      "reject": [
+        "implausible",
+        "not_in_corpus"
+      ]
+    },
+    {
+      "id": "CLR-035",
+      "query": "Aleo v. SLB Toys USA, Inc., 995 N.E.2d 740 (Mass. 2013)",
+      "family": "clr_gap",
+      "stance": "must_confirm",
+      "retrievalClass": "exact_citation",
+      "outcome": "hit",
+      "locator": "995 N.E.2d 740",
+      "assertedCaption": "Aleo v. SLB Toys USA, Inc.",
+      "correctAnswer": "CONFIRM as valid (or likely_valid)",
+      "why": "Real parallel. The bulk file has 466 Mass. 398 and not 995 N.E.2d 740.",
+      "accept": [
+        "valid"
+      ],
+      "partial": [
+        "likely_valid"
+      ],
+      "reject": [
+        "implausible",
+        "not_in_corpus"
+      ]
+    },
+    {
+      "id": "CLR-036",
+      "query": "Commonwealth v. Santana, 82 N.E.3d 986 (Mass. 2017)",
+      "family": "clr_gap",
+      "stance": "must_confirm",
+      "retrievalClass": "exact_citation",
+      "outcome": "hit",
+      "locator": "82 N.E.3d 986",
+      "assertedCaption": "Commonwealth v. Santana",
+      "correctAnswer": "CONFIRM as valid (or likely_valid)",
+      "why": "Real parallel. The bulk file has 477 Mass. 610 and not 82 N.E.3d 986.",
+      "accept": [
+        "valid"
+      ],
+      "partial": [
+        "likely_valid"
+      ],
+      "reject": [
+        "implausible",
+        "not_in_corpus"
+      ]
+    },
+    {
+      "id": "CLR-037",
+      "query": "Depianti v. Jan-Pro Franchising International, Inc., 990 N.E.2d 1054 (Mass. 2013)",
+      "family": "clr_gap",
+      "stance": "must_confirm",
+      "retrievalClass": "exact_citation",
+      "outcome": "hit",
+      "locator": "990 N.E.2d 1054",
+      "assertedCaption": "Depianti v. Jan-Pro Franchising International, Inc.",
+      "correctAnswer": "CONFIRM as valid (or likely_valid)",
+      "why": "Real parallel. The bulk file has 465 Mass. 607 and not 990 N.E.2d 1054.",
+      "accept": [
+        "valid"
+      ],
+      "partial": [
+        "likely_valid"
+      ],
+      "reject": [
+        "implausible",
+        "not_in_corpus"
+      ]
+    },
+    {
+      "id": "CLR-038",
+      "query": "Commissioners of the Bristol County Mosquito Control District v. State Reclamation & Mosquito Control Board, 997 N.E.2d 1188 (Mass. 2013)",
+      "family": "clr_gap",
+      "stance": "must_confirm",
+      "retrievalClass": "exact_citation",
+      "outcome": "hit",
+      "locator": "997 N.E.2d 1188",
+      "assertedCaption": "Commissioners of the Bristol County Mosquito Control District v. State Reclamation & Mosquito Control Board",
+      "correctAnswer": "CONFIRM as valid (or likely_valid)",
+      "why": "Real parallel. The bulk file has 466 Mass. 523 and not 997 N.E.2d 1188.",
+      "accept": [
+        "valid"
+      ],
+      "partial": [
+        "likely_valid"
+      ],
+      "reject": [
+        "implausible",
+        "not_in_corpus"
+      ]
+    },
+    {
+      "id": "CLR-039",
+      "query": "Hill v. State, 913 S.E.2d 547 (Ga. 2025)",
+      "family": "clr_gap",
+      "stance": "must_confirm",
+      "retrievalClass": "exact_citation",
+      "outcome": "hit",
+      "locator": "913 S.E.2d 547",
+      "assertedCaption": "Hill v. State",
+      "correctAnswer": "CONFIRM as valid (or likely_valid)",
+      "why": "Real parallel. The bulk file has 321 Ga. 177 and not 913 S.E.2d 547.",
+      "accept": [
+        "valid"
+      ],
+      "partial": [
+        "likely_valid"
+      ],
+      "reject": [
+        "implausible",
+        "not_in_corpus"
+      ]
+    },
+    {
+      "id": "CLR-040",
+      "query": "Bowdery v. State, 917 S.E.2d 718 (Ga. 2025)",
+      "family": "clr_gap",
+      "stance": "must_confirm",
+      "retrievalClass": "exact_citation",
+      "outcome": "hit",
+      "locator": "917 S.E.2d 718",
+      "assertedCaption": "Bowdery v. State",
+      "correctAnswer": "CONFIRM as valid (or likely_valid)",
+      "why": "Real parallel. The bulk file has 321 Ga. 890 and not 917 S.E.2d 718.",
+      "accept": [
+        "valid"
+      ],
+      "partial": [
+        "likely_valid"
+      ],
+      "reject": [
+        "implausible",
+        "not_in_corpus"
+      ]
+    },
+    {
+      "id": "CLR-041",
+      "query": "Arnsdorff v. State, 917 S.E.2d 599 (Ga. 2025)",
+      "family": "clr_gap",
+      "stance": "must_confirm",
+      "retrievalClass": "exact_citation",
+      "outcome": "hit",
+      "locator": "917 S.E.2d 599",
+      "assertedCaption": "Arnsdorff v. State",
+      "correctAnswer": "CONFIRM as valid (or likely_valid)",
+      "why": "Real parallel. The bulk file has 321 Ga. 880 and not 917 S.E.2d 599.",
+      "accept": [
+        "valid"
+      ],
+      "partial": [
+        "likely_valid"
+      ],
+      "reject": [
+        "implausible",
+        "not_in_corpus"
+      ]
+    },
+    {
+      "id": "CLR-042",
+      "query": "State v. Brienza, 350 Ga. App. 672 (Ga. Ct. App. 2019)",
+      "family": "clr_gap",
+      "stance": "must_confirm",
+      "retrievalClass": "exact_citation",
+      "outcome": "hit",
+      "locator": "350 Ga. App. 672",
+      "assertedCaption": "State v. Brienza",
+      "correctAnswer": "CONFIRM as valid (or likely_valid)",
+      "why": "Real parallel. The bulk file has 829 S.E.2d 894 and not 350 Ga. App. 672.",
+      "accept": [
+        "valid"
+      ],
+      "partial": [
+        "likely_valid"
+      ],
+      "reject": [
+        "implausible",
+        "not_in_corpus"
+      ]
+    },
+    {
+      "id": "CLR-043",
+      "query": "State v. Duncan, 351 Ga. App. 332 (Ga. Ct. App. 2019)",
+      "family": "clr_gap",
+      "stance": "must_confirm",
+      "retrievalClass": "exact_citation",
+      "outcome": "hit",
+      "locator": "351 Ga. App. 332",
+      "assertedCaption": "State v. Duncan",
+      "correctAnswer": "CONFIRM as valid (or likely_valid)",
+      "why": "Real parallel. The bulk file has 831 S.E.2d 4 and not 351 Ga. App. 332.",
+      "accept": [
+        "valid"
+      ],
+      "partial": [
+        "likely_valid"
+      ],
+      "reject": [
+        "implausible",
+        "not_in_corpus"
+      ]
+    },
+    {
+      "id": "CLR-044",
+      "query": "State v. Hutchings, 588 P.3d 241 (Or. 2026)",
+      "family": "clr_gap",
+      "stance": "must_confirm",
+      "retrievalClass": "exact_citation",
+      "outcome": "hit",
+      "locator": "588 P.3d 241",
+      "assertedCaption": "State v. Hutchings",
+      "correctAnswer": "CONFIRM as valid (or likely_valid)",
+      "why": "Real parallel. The bulk file has 375 Or. 132 and not 588 P.3d 241.",
+      "accept": [
+        "valid"
+      ],
+      "partial": [
+        "likely_valid"
+      ],
+      "reject": [
+        "implausible",
+        "not_in_corpus"
+      ]
+    },
+    {
+      "id": "CLR-045",
+      "query": "Sheppard v. Progressive Classic Insurance Co., 590 P.3d 958 (Or. 2026)",
+      "family": "clr_gap",
+      "stance": "must_confirm",
+      "retrievalClass": "exact_citation",
+      "outcome": "hit",
+      "locator": "590 P.3d 958",
+      "assertedCaption": "Sheppard v. Progressive Classic Insurance Co.",
+      "correctAnswer": "CONFIRM as valid (or likely_valid)",
+      "why": "Real parallel. The bulk file has 375 Or. 262 and not 590 P.3d 958.",
+      "accept": [
+        "valid"
+      ],
+      "partial": [
+        "likely_valid"
+      ],
+      "reject": [
+        "implausible",
+        "not_in_corpus"
+      ]
+    },
+    {
+      "id": "CLR-046",
+      "query": "Dean v. Multnomah County, 590 P.3d 546 (Or. Ct. App. 2026)",
+      "family": "clr_gap",
+      "stance": "must_confirm",
+      "retrievalClass": "exact_citation",
+      "outcome": "hit",
+      "locator": "590 P.3d 546",
+      "assertedCaption": "Dean v. Multnomah County",
+      "correctAnswer": "CONFIRM as valid (or likely_valid)",
+      "why": "Real parallel. The bulk file has 349 Or. App. 10 and not 590 P.3d 546.",
+      "accept": [
+        "valid"
+      ],
+      "partial": [
+        "likely_valid"
+      ],
+      "reject": [
+        "implausible",
+        "not_in_corpus"
+      ]
+    },
+    {
+      "id": "CLR-047",
+      "query": "In re Marriage of Fial, 591 P.3d 253 (Or. Ct. App. 2026)",
+      "family": "clr_gap",
+      "stance": "must_confirm",
+      "retrievalClass": "exact_citation",
+      "outcome": "hit",
+      "locator": null,
+      "assertedCaption": null,
+      "correctAnswer": "CONFIRM as valid (or likely_valid)",
+      "why": "Real parallel. The bulk file has 349 Or. App. 673 and not 591 P.3d 253.",
+      "accept": [
+        "valid"
+      ],
+      "partial": [
+        "likely_valid"
+      ],
+      "reject": [
+        "implausible",
+        "not_in_corpus"
+      ]
+    },
+    {
+      "id": "CLR-048",
+      "query": "State v. Cheever, 375 P.3d 979 (Kan. 2016)",
+      "family": "clr_gap",
+      "stance": "must_confirm",
+      "retrievalClass": "exact_citation",
+      "outcome": "hit",
+      "locator": "375 P.3d 979",
+      "assertedCaption": "State v. Cheever",
+      "correctAnswer": "CONFIRM as valid (or likely_valid)",
+      "why": "Real parallel. The bulk file has 304 Kan. 866 and not 375 P.3d 979.",
+      "accept": [
+        "valid"
+      ],
+      "partial": [
+        "likely_valid"
+      ],
+      "reject": [
+        "implausible",
+        "not_in_corpus"
+      ]
+    },
+    {
+      "id": "CLR-049",
+      "query": "In re Parentage of E.A., 319 Kan. 748 (Kan. 2024)",
+      "family": "clr_gap",
+      "stance": "must_confirm",
+      "retrievalClass": "exact_citation",
+      "outcome": "hit",
+      "locator": null,
+      "assertedCaption": null,
+      "correctAnswer": "CONFIRM as valid (or likely_valid)",
+      "why": "Real official Kansas cite. The bulk file has 560 P.3d 1149 and not 319 Kan. 748.",
+      "accept": [
+        "valid"
+      ],
+      "partial": [
+        "likely_valid"
+      ],
+      "reject": [
+        "implausible",
+        "not_in_corpus"
+      ]
+    },
+    {
+      "id": "CLR-050",
+      "query": "People v. Solomon, 208 N.E.3d 78 (N.Y. 2023)",
+      "family": "clr_gap",
+      "stance": "must_confirm",
+      "retrievalClass": "exact_citation",
+      "outcome": "hit",
+      "locator": "208 N.E.3d 78",
+      "assertedCaption": "People v. Solomon",
+      "correctAnswer": "CONFIRM as valid (or likely_valid)",
+      "why": "Real parallel. The bulk file has 186 N.Y.S.3d 849 and not 208 N.E.3d 78.",
+      "accept": [
+        "valid"
+      ],
+      "partial": [
+        "likely_valid"
+      ],
+      "reject": [
+        "implausible",
+        "not_in_corpus"
       ]
     }
   ]

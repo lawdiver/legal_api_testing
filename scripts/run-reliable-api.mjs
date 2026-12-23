@@ -25,6 +25,14 @@ import {
 } from 'node:fs';
 import { dirname, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
+import {
+  gradableLocators,
+  isTimeout,
+  primaryResult,
+  scoreCite,
+  scoreRetrieve,
+  scoreSearch,
+} from './lib/scoring.mjs';
 
 const HERE = dirname(fileURLToPath(import.meta.url));
 const ROOT = resolve(HERE, '..');
@@ -59,7 +67,9 @@ if (!KEY) {
 
 mkdirSync(OUT, { recursive: true });
 const MISS_JSONL = resolve(OUT, 'misses.jsonl');
+const RESULTS_JSONL = resolve(OUT, 'results.jsonl');
 const DONE_IDS = resolve(OUT, 'completed-ids.json');
+const BANDS = ['accept', 'partial', 'reject', 'outside', 'coverage', 'ungraded', 'error'];
 const RESUME = args.includes('--resume') || process.env.API_TEST_RESUME === '1';
 
 function loadKeyFromCasediverEnv() {
@@ -86,6 +96,7 @@ async function api(method, path, body) {
   for (let attempt = 1; attempt <= RETRIES; attempt++) {
     const ctrl = new AbortController();
     const timer = setTimeout(() => ctrl.abort(), 120_000);
+    const t0 = Date.now();
     try {
       const res = await fetch(`${BASE}${path}`, {
         method,
@@ -109,7 +120,7 @@ async function api(method, path, body) {
         await sleep(1000 * attempt * attempt);
         continue;
       }
-      return { status: res.status, json };
+      return { status: res.status, json, ms: Date.now() - t0 };
     } catch (e) {
       lastErr = e;
       await sleep(1000 * attempt * attempt);
@@ -117,7 +128,25 @@ async function api(method, path, body) {
       clearTimeout(timer);
     }
   }
-  return { status: 0, json: { error: String(lastErr?.message || lastErr) } };
+  return { status: 0, json: { error: String(lastErr?.message || lastErr) }, ms: null };
+}
+
+/**
+ * Retrieve one case. A `lookup_timeout` is an answer that tells the caller to
+ * retry, so it is retried once after the delay the API asks for. Both attempts
+ * are reported.
+ */
+async function retrieve(query) {
+  const first = await api('POST', '/api/v1/cases/retrieve', { query });
+  if (!isTimeout(first.json)) return { ...first, firstTryTimeout: false };
+  await sleep(Math.min(Number(first.json.retryAfterMs) || 2000, 15_000));
+  const second = await api('POST', '/api/v1/cases/retrieve', { query });
+  return { ...second, ms: first.ms, firstTryTimeout: true };
+}
+
+function pct(sorted, p) {
+  if (sorted.length === 0) return null;
+  return sorted[Math.min(sorted.length - 1, Math.ceil(p * sorted.length) - 1)];
 }
 
 function normCite(s) {
@@ -127,67 +156,23 @@ function normCite(s) {
     .trim();
 }
 
-/** Collapse Bluebook spacing so "945 So.2d 1246" matches "945 So. 2d 1246". */
-function compactLocator(s) {
-  return normCite(s)
-    .replace(/,/g, '')
-    .replace(/\s*\.\s*/g, '.')
-    .replace(/\s+/g, ' ')
-    .replace(/(\d)\s+([a-z])/gi, '$1$2')
-    .replace(/([a-z])\s+(\d)/gi, '$1$2')
-    .replace(/\s+/g, '');
-}
-
-function locatorInText(locator, ...texts) {
-  if (!locator) return false;
-  const want = compactLocator(locator);
-  if (!want) return false;
-  return texts.some((t) => compactLocator(t).includes(want));
-}
-
-function scoreBand(verdict, row) {
-  const v = String(verdict || '').toLowerCase();
-  if ((row.accept || []).map((x) => x.toLowerCase()).includes(v)) return 'accept';
-  if ((row.partial || []).map((x) => x.toLowerCase()).includes(v)) return 'partial';
-  if ((row.reject || []).map((x) => x.toLowerCase()).includes(v)) return 'reject';
-  return 'outside';
-}
-
-function treatmentFlagged(result) {
-  const cands = result?.candidates || [];
-  for (const c of cands) {
-    const gl = c.goodLaw || {};
-    if (gl.negative === true) return true;
-    const badge = String(gl.badge || gl.status || '').toLowerCase();
-    if (
-      /overrul|revers|vacat|abrogat|supersed|questioned|limited|negative/.test(badge) &&
-      !/no negative/.test(badge)
-    ) {
-      return true;
-    }
-  }
-  const expl = String(result?.explanation || '').toLowerCase();
-  return /overrul|negative treatment|no longer good law|bad law/.test(expl);
-}
-
-function primaryVerdict(results, inputIndex) {
-  const units = (results || []).filter((r) => r.inputIndex === inputIndex);
-  const primary = units.find((u) => u.role === 'primary') || units[0];
-  return primary || null;
-}
-
 // ─── state ───────────────────────────────────────────────────────────
 const completedIds = new Set(
   RESUME && existsSync(DONE_IDS) ? JSON.parse(readFileSync(DONE_IDS, 'utf8')) : [],
 );
-if (!RESUME && existsSync(MISS_JSONL)) {
+if (!RESUME) {
   writeFileSync(MISS_JSONL, '', 'utf8');
+  writeFileSync(RESULTS_JSONL, '', 'utf8');
 }
 
 const PROGRESS_PATH = resolve(OUT, 'progress.json');
 
 function emptyTotals() {
-  return { done: 0, total: 0, accept: 0, partial: 0, reject: 0, outside: 0, error: 0 };
+  return { done: 0, total: 0, ...emptyBands() };
+}
+
+function emptyBands() {
+  return Object.fromEntries(BANDS.map((b) => [b, 0]));
 }
 
 /** Restore suite counters from a prior progress.json so --resume keeps scores. */
@@ -204,17 +189,16 @@ function loadResumedSuites() {
         id,
         total: s.total || 0,
         done: s.done || 0,
-        accept: s.accept || 0,
-        partial: s.partial || 0,
-        reject: s.reject || 0,
-        outside: s.outside || 0,
-        error: s.error || 0,
+        ...Object.fromEntries(BANDS.map((b) => [b, s[b] || 0])),
+        firstTryTimeouts: s.firstTryTimeouts || 0,
+        timeoutsAfterRetry: s.timeoutsAfterRetry || 0,
+        latencies: s.latencies || [],
         byFamily: s.byFamily || {},
         samples: Array.isArray(s.samples) ? s.samples.slice(0, 80) : [],
       };
       totals.total += suites[id].total;
       totals.done += suites[id].done;
-      for (const band of ['accept', 'partial', 'reject', 'outside', 'error']) {
+      for (const band of BANDS) {
         totals[band] += suites[id][band];
       }
     }
@@ -252,11 +236,10 @@ function ensureSuite(id, total) {
       id,
       total,
       done: 0,
-      accept: 0,
-      partial: 0,
-      reject: 0,
-      outside: 0,
-      error: 0,
+      ...emptyBands(),
+      firstTryTimeouts: 0,
+      timeoutsAfterRetry: 0,
+      latencies: [],
       byFamily: {},
       samples: [],
     };
@@ -274,7 +257,7 @@ function qualityDenom(s) {
   return s.accept + s.partial + s.reject + s.outside;
 }
 
-function recordScore(suiteId, band, sample) {
+function recordScore(suiteId, band, sample, meta = {}) {
   const s = state.suites[suiteId];
   // Unique-id scoring: never double-count a row across resume / retries.
   const idKey = `${suiteId}:${sample?.id ?? `${s.done + 1}`}`;
@@ -289,22 +272,22 @@ function recordScore(suiteId, band, sample) {
   state.totals[band] = (state.totals[band] || 0) + 1;
   const family = sample?.family || 'unknown';
   if (!s.byFamily[family]) {
-    s.byFamily[family] = { accept: 0, partial: 0, reject: 0, outside: 0, error: 0 };
+    s.byFamily[family] = emptyBands();
   }
   s.byFamily[family][band] = (s.byFamily[family][band] || 0) + 1;
 
-  if (band !== 'accept' && band !== 'partial') {
-    appendFileSync(
-      MISS_JSONL,
-      JSON.stringify({
-        at: new Date().toISOString(),
-        suite: suiteId,
-        band,
-        ...sample,
-      }) + '\n',
-      'utf8',
-    );
-  }
+  if (meta.firstTryTimeout) s.firstTryTimeouts += 1;
+  if (isTimeout(meta.response)) s.timeoutsAfterRetry += 1;
+  if (Number.isFinite(meta.ms)) s.latencies.push(meta.ms);
+
+  const line = { at: new Date().toISOString(), suite: suiteId, ...sample, band };
+  if (band !== 'accept') appendFileSync(MISS_JSONL, JSON.stringify(line) + '\n', 'utf8');
+  // The full response is kept so a later answer-key change can be rescored offline.
+  appendFileSync(
+    RESULTS_JSONL,
+    JSON.stringify({ ...line, ms: meta.ms, firstTryTimeout: meta.firstTryTimeout, response: meta.response }) + '\n',
+    'utf8',
+  );
   if (sample && s.samples.length < 80 && (band === 'reject' || band === 'outside' || band === 'error')) {
     s.samples.push(sample);
   }
@@ -328,17 +311,17 @@ function suiteScoreView(s) {
       ...f,
       acceptPct: Math.round((1000 * f.accept) / fd) / 10,
       acceptOrPartialPct: Math.round((1000 * (f.accept + f.partial)) / fd) / 10,
-      errorRatePct: Math.round((1000 * f.error) / Math.max(1, f.accept + f.partial + f.reject + f.outside + f.error)) / 10,
+      errorRatePct: Math.round((1000 * f.error) / Math.max(1, BANDS.reduce((n, b) => n + (f[b] || 0), 0))) / 10,
     };
   }
+  const ms = [...(s.latencies || [])].sort((a, b) => a - b);
   return {
     done: s.done,
     total: s.total,
-    accept: s.accept,
-    partial: s.partial,
-    reject: s.reject,
-    outside: s.outside,
-    error: s.error,
+    ...Object.fromEntries(BANDS.map((b) => [b, s[b] || 0])),
+    firstTryTimeouts: s.firstTryTimeouts || 0,
+    timeoutsAfterRetry: s.timeoutsAfterRetry || 0,
+    latencyMs: { median: pct(ms, 0.5), p95: pct(ms, 0.95), n: ms.length },
     qualityDenom: scored,
     // Transport errors excluded from accept % (quality denominator).
     acceptPct: Math.round((1000 * s.accept) / denom) / 10,
@@ -367,13 +350,18 @@ function formatReport(snap) {
   lines.push(`Reliable API run — ${snap.updatedAt}`);
   lines.push(`Elapsed: ${snap.elapsedSec}s | Done ${snap.totals.done}/${snap.totals.total}`);
   lines.push(
-    `Overall: accept=${snap.totals.accept} partial=${snap.totals.partial} reject=${snap.totals.reject} outside=${snap.totals.outside} error=${snap.totals.error}`,
+    `Overall: accept=${snap.totals.accept} partial=${snap.totals.partial} reject=${snap.totals.reject} outside=${snap.totals.outside} error=${snap.totals.error} | coverage=${snap.totals.coverage} ungraded=${snap.totals.ungraded}`,
   );
-  lines.push('(Accept % excludes transport errors from the denominator.)');
+  lines.push(
+    '(Accept % excludes transport errors, sources tagged as not held, and rows with no gradable answer.)',
+  );
   lines.push('');
   for (const [id, s] of Object.entries(snap.suiteScores)) {
     lines.push(
-      `${id}: ${s.done}/${s.total}  accept ${s.acceptPct}%  accept∪partial ${s.acceptOrPartialPct}%  err ${s.errorRatePct}%  (A ${s.accept} P ${s.partial} R ${s.reject} O ${s.outside} E ${s.error})`,
+      `${id}: ${s.done}/${s.total}  accept ${s.acceptPct}%  accept∪partial ${s.acceptOrPartialPct}%  err ${s.errorRatePct}%  (A ${s.accept} P ${s.partial} R ${s.reject} O ${s.outside} E ${s.error} | not held ${s.coverage}, ungraded ${s.ungraded})`,
+    );
+    lines.push(
+      `  latency median ${s.latencyMs.median} ms, p95 ${s.latencyMs.p95} ms; timeouts first try ${s.firstTryTimeouts}, after one retry ${s.timeoutsAfterRetry}`,
     );
     if (id === 'citecheck-5350' && s.byFamily) {
       const top = Object.entries(s.byFamily)
@@ -418,50 +406,31 @@ async function mapPool(items, limit, fn) {
 
 // ─── Suite: cite check 5300 ──────────────────────────────────────────
 async function runCiteCheck() {
+  const SUITE = 'citecheck-5350';
   const key = readJson(resolve(ROOT, 'datasets/citechecker/5300/answer-key.json'));
-  const cases = key.cases.filter((c) => !alreadyDone('citecheck-5350', c.id));
-  ensureSuite('citecheck-5350', key.cases.length);
+  const cases = key.cases.filter((c) => !alreadyDone(SUITE, c.id));
+  ensureSuite(SUITE, key.cases.length);
   const batches = [];
-  for (let i = 0; i < cases.length; i += CITE_BATCH) {
-    batches.push(cases.slice(i, i + CITE_BATCH));
-  }
+  for (let i = 0; i < cases.length; i += CITE_BATCH) batches.push(cases.slice(i, i + CITE_BATCH));
   await mapPool(batches, CONCURRENCY, async (batch) => {
-    const { status, json } = await api('POST', '/api/v1/citecheck/cite', {
+    const { status, json, ms } = await api('POST', '/api/v1/citecheck/cite', {
       citations: batch.map((c) => c.cite),
     });
-    for (let j = 0; j < batch.length; j++) {
-      const row = batch[j];
+    batch.forEach((row, j) => {
+      const base = { id: row.id, family: row.family, cite: row.cite };
       if (status === 0 || status >= 400) {
-        recordScore('citecheck-5350', 'error', {
-          id: row.id,
-          family: row.family,
-          status,
-          err: json?.error || json,
-        });
-        continue;
+        recordScore(SUITE, 'error', { ...base, status, err: json?.error || json });
+        return;
       }
-      const unit = primaryVerdict(json.results, j);
-      const verdict = unit?.verdict || unit?.lookupStatus || 'error';
-      let band = scoreBand(verdict, row);
-      // Overruled / bad_law: accept on valid only if treatment is surfaced
-      if (
-        band === 'accept' &&
-        (row.family === 'overruled' ||
-          String(row.correctAnswer || '').toLowerCase().includes('overruled') ||
-          String(row.correctAnswer || '').toLowerCase().includes('negative treatment'))
-      ) {
-        if (!treatmentFlagged(unit)) {
-          band = 'reject';
-        }
-      }
-      recordScore('citecheck-5350', band, {
-        id: row.id,
-        family: row.family,
-        verdict,
-        band,
-        cite: row.cite,
-      });
-    }
+      const unit = primaryResult(json.results, j);
+      recordScore(
+        SUITE,
+        scoreCite(row, unit),
+        { ...base, verdict: unit?.verdict || unit?.lookupStatus || 'error' },
+        // One latency per request, not per row in the batch.
+        { response: unit, ms: j === 0 ? ms : undefined },
+      );
+    });
     maybeReport();
   });
 }
@@ -481,52 +450,39 @@ async function runCaseNameRetrieval() {
       golden: true,
     })),
   ];
-  // Dedup by query+expectLocator
+  // Dedup by query + expected locators.
   const seen = new Set();
-  const unique = [];
-  for (const r of rows) {
-    const k = `${normCite(r.query)}|${normCite(r.expectLocator || '')}`;
-    if (seen.has(k)) continue;
+  const unique = rows.filter((r) => {
+    const k = `${normCite(r.query)}|${normCite(gradableLocators(r).join('|') || r.expectLocator || '')}`;
+    if (seen.has(k)) return false;
     seen.add(k);
-    unique.push(r);
-  }
-  ensureSuite('case-name-retrieval', unique.length);
-  const todo = unique.filter((r) => !alreadyDone('case-name-retrieval', r.id));
+    return true;
+  });
+  await runRetrieveRows('case-name-retrieval', unique.map((r) => ({ ...r, family: r.family || 'name' })));
+}
+
+/** Shared by the name, citation and CLR retrieval suites. */
+async function runRetrieveRows(suite, rows, total = rows.length) {
+  ensureSuite(suite, total);
+  const todo = rows.filter((r) => !alreadyDone(suite, r.id));
   await mapPool(todo, CONCURRENCY, async (row) => {
-    const { status, json } = await api('POST', '/api/v1/cases/retrieve', { query: row.query });
-    if (status === 0 || (status >= 400 && status !== 404)) {
-      recordScore('case-name-retrieval', 'error', { id: row.id, status, err: json?.error });
-      maybeReport();
-      return;
-    }
-    const hitCase = json.case;
-    const candidates = json.candidates || [];
-    const texts = [];
-    if (hitCase) {
-      texts.push(hitCase.citation, hitCase.bluebookCitation, ...(hitCase.parallelCitations || []));
-    }
-    for (const c of candidates) {
-      texts.push(c.citation, c.bluebookCitation, ...(c.parallelCitations || []));
-    }
-    const locatorOk = row.expectLocator ? locatorInText(row.expectLocator, ...texts) : false;
-    const hasHit = Boolean(hitCase) || candidates.length > 0;
-    let band = 'reject';
-    if (row.outcome === 'hit' || row.outcome === 'hit_as_written' || row.golden) {
-      band = locatorOk ? 'accept' : hasHit ? 'reject' : 'reject';
-    } else if (row.outcome === 'hit_and_flag_negative_treatment') {
-      const neg =
-        hitCase?.goodLaw?.negative === true ||
-        /overrul|revers|vacat|abrogat|negative/.test(String(hitCase?.goodLaw?.badge || '').toLowerCase());
-      band = locatorOk && neg ? 'accept' : locatorOk ? 'partial' : 'reject';
-    }
-    recordScore('case-name-retrieval', band, {
+    const r = await retrieve(row.query);
+    const base = {
       id: row.id,
-      family: row.family || 'name',
+      family: row.family,
       query: row.query,
-      expect: row.expectLocator,
-      got: hitCase?.citation || candidates[0]?.citation || json.status,
-      band,
-    });
+      expect: gradableLocators(row).join('; ') || row.expectLocator || row.mustCite || row.expectCaseId || null,
+    };
+    if (r.status === 0 || (r.status >= 400 && r.status !== 404)) {
+      recordScore(suite, 'error', { ...base, status: r.status, err: r.json?.error });
+    } else {
+      recordScore(
+        suite,
+        scoreRetrieve(row, r.json),
+        { ...base, got: r.json.case?.citation || r.json.candidates?.[0]?.citation || r.json.status },
+        { response: r.json, ms: r.ms, firstTryTimeout: r.firstTryTimeout },
+      );
+    }
     maybeReport();
   });
 }
@@ -534,29 +490,15 @@ async function runCaseNameRetrieval() {
 // ─── Suite: citation retrieval golden only ───────────────────────────
 async function runCitationGolden() {
   const golden = readJson(resolve(ROOT, 'datasets/citation-retrieval/golden-answer-key.json'));
-  ensureSuite('citation-retrieval-golden', golden.rows.length);
-  const todo = golden.rows.filter((r) => !alreadyDone('citation-retrieval-golden', r.id));
-  await mapPool(todo, CONCURRENCY, async (row) => {
-    const want = row.labels?.[0]?.citation || row.query;
-    const { status, json } = await api('POST', '/api/v1/cases/retrieve', { query: row.query });
-    if (status === 0 || status >= 400) {
-      recordScore('citation-retrieval-golden', 'error', { id: row.id, family: 'golden', status });
-      return;
-    }
-    const hitCase = json.case;
-    const candidates = json.candidates || [];
-    const texts = [];
-    if (hitCase) texts.push(hitCase.citation, hitCase.bluebookCitation, ...(hitCase.parallelCitations || []));
-    for (const c of candidates) texts.push(c.citation, c.bluebookCitation, ...(c.parallelCitations || []));
-    const ok = locatorInText(want, ...texts, row.query);
-    recordScore('citation-retrieval-golden', ok ? 'accept' : 'reject', {
-      id: row.id,
+  await runRetrieveRows(
+    'citation-retrieval-golden',
+    golden.rows.map((r) => ({
+      id: r.id,
+      query: r.query,
       family: 'golden',
-      query: row.query,
-      got: hitCase?.citation || json.status,
-    });
-    maybeReport();
-  });
+      expectLocator: r.labels?.[0]?.citation || r.query,
+    })),
+  );
 }
 
 // ─── Suite: search golden ────────────────────────────────────────────
@@ -584,36 +526,36 @@ async function runSearchGolden() {
       limit: 10,
       jurisdiction: scopeToJurisdiction(row.scope),
     };
-    const { status, json } = await api('POST', '/api/v1/search', body);
+    const { status, json, ms } = await api('POST', '/api/v1/search', body);
     if (status === 0 || status >= 400) {
       recordScore('search-golden', 'error', { id: row.id, status, err: json?.error });
       maybeReport();
       return;
     }
     const results = json.results || json.cases || [];
-    const pageText = results
-      .map((r) => [r.citation, r.bluebookCitation, r.caseName, ...(r.parallelCitations || [])].join(' '))
-      .join(' || ');
-    const must = (row.labels || []).filter((l) => l.grade === 3);
-    let band = 'accept';
-    if (must.length === 0) {
-      // no grade-3 requirement — pass if any results when labels empty? treat as accept if results or labels all soft
-      band = results.length > 0 || (row.labels || []).length === 0 ? 'accept' : 'partial';
-    } else {
-      const missing = must.filter((l) => !locatorInText(l.citation, pageText));
-      if (missing.length === 0) band = 'accept';
-      else if (must.some((l) => locatorInText(l.citation, pageText))) band = 'partial';
-      else band = 'reject';
-    }
-    recordScore('search-golden', band, {
-      id: row.id,
-      family: row.kind || 'search',
-      query: row.query,
-      band,
-      top: results[0]?.citation || results[0]?.caseName,
-    });
+    recordScore(
+      'search-golden',
+      scoreSearch(row, results),
+      {
+        id: row.id,
+        family: row.kind || 'search',
+        query: row.query,
+        top: results[0]?.citation || results[0]?.caseName,
+      },
+      { response: slimSearch(results), ms },
+    );
     maybeReport();
   });
+}
+
+function slimSearch(results) {
+  return results.map((r) => ({
+    caseId: r.caseId,
+    caseName: r.caseName,
+    citation: r.citation,
+    bluebookCitation: r.bluebookCitation,
+    parallelCitations: r.parallelCitations,
+  }));
 }
 
 // ─── Suite: CLR bulk repair ──────────────────────────────────────────
@@ -625,12 +567,6 @@ async function runClrBulkRepair() {
   const queries = readJson(resolve(ROOT, 'datasets/clr-bulk-repair/queries.json'));
   const queryKey = readJson(resolve(ROOT, 'datasets/clr-bulk-repair/queries-answer-key.json'));
 
-  const citeRows = (cites.rows || cites).map((r, i) => ({
-    id: r.id || citeKey.rows[i]?.id,
-    query: r.query || r.cite || r,
-    mustCite: citeKey.rows.find((k) => k.id === (r.id || citeKey.rows[i]?.id))?.mustCite,
-    mode: 'retrieve',
-  }));
   // normalize if structure is {rows:[{query}]} vs array of strings
   const normList = (file, keyFile, mode) => {
     const raw = file.rows || file;
@@ -639,7 +575,7 @@ async function runClrBulkRepair() {
       const id = typeof r === 'string' ? keys[i]?.id : r.id || keys[i]?.id;
       const query = typeof r === 'string' ? r : r.query || r.cite || r.name;
       const k = keys.find((x) => x.id === id) || keys[i];
-      return { id, query, mustCite: k?.mustCite, mode };
+      return { ...k, id: `${id}:${mode}`, query, mustCite: k?.mustCite, family: mode, mode };
     });
   };
 
@@ -650,7 +586,7 @@ async function runClrBulkRepair() {
     ...normList(queries, queryKey, 'search'),
   ];
   ensureSuite('clr-bulk-repair', all.length);
-  const todo = all.filter((r) => !alreadyDone('clr-bulk-repair', `${r.id}:${r.mode}`));
+  const todo = all.filter((r) => r.mode === 'search' && !alreadyDone('clr-bulk-repair', r.id));
 
   /** Scope CLR search to the row's court family so FL/NY are not drowned by federal NL rank. */
   function clrSearchJurisdiction(row) {
@@ -662,52 +598,21 @@ async function runClrBulkRepair() {
     return { type: 'all_states_and_federal' };
   }
 
+  await runRetrieveRows('clr-bulk-repair', all.filter((r) => r.mode !== 'search'), all.length);
   await mapPool(todo, CONCURRENCY, async (row) => {
-    const rowId = `${row.id}:${row.mode}`;
-    let json;
-    let status;
-    if (row.mode === 'search') {
-      ({ status, json } = await api('POST', '/api/v1/search', {
-        query: row.query,
-        searchType: 'auto',
-        limit: 10,
-        jurisdiction: clrSearchJurisdiction(row),
-      }));
-      const results = json?.results || json?.cases || [];
-      const blob = results
-        .map((r) => [r.citation, r.bluebookCitation, ...(r.parallelCitations || [])].join(' '))
-        .join(' ');
-      const ok = locatorInText(row.mustCite, blob);
-      if (status === 0 || status >= 400) {
-        recordScore('clr-bulk-repair', 'error', { id: rowId, family: row.mode, mode: row.mode, status });
-      } else {
-        recordScore('clr-bulk-repair', ok ? 'accept' : 'reject', {
-          id: rowId,
-          family: row.mode,
-          mode: row.mode,
-          mustCite: row.mustCite,
-          ok,
-        });
-      }
+    const { status, json, ms } = await api('POST', '/api/v1/search', {
+      query: row.query,
+      searchType: 'auto',
+      limit: 10,
+      jurisdiction: clrSearchJurisdiction(row),
+    });
+    const base = { id: row.id, family: row.mode, query: row.query, expect: row.mustCite };
+    if (status === 0 || status >= 400) {
+      recordScore('clr-bulk-repair', 'error', { ...base, status });
     } else {
-      ({ status, json } = await api('POST', '/api/v1/cases/retrieve', { query: row.query }));
-      const hitCase = json?.case;
-      const candidates = json?.candidates || [];
-      const texts = [];
-      if (hitCase) texts.push(hitCase.citation, hitCase.bluebookCitation, ...(hitCase.parallelCitations || []));
-      for (const c of candidates) texts.push(c.citation, c.bluebookCitation, ...(c.parallelCitations || []));
-      const ok = locatorInText(row.mustCite, ...texts);
-      if (status === 0 || status >= 400) {
-        recordScore('clr-bulk-repair', 'error', { id: rowId, family: row.mode, mode: row.mode, status });
-      } else {
-        recordScore('clr-bulk-repair', ok ? 'accept' : 'reject', {
-          id: rowId,
-          family: row.mode,
-          mode: row.mode,
-          mustCite: row.mustCite,
-          got: hitCase?.citation || candidates[0]?.citation || json?.status,
-        });
-      }
+      const results = json?.results || json?.cases || [];
+      const labels = [{ grade: 3, citation: row.mustCite }];
+      recordScore('clr-bulk-repair', scoreSearch({ labels }, results), base, { response: slimSearch(results), ms });
     }
     maybeReport();
   });

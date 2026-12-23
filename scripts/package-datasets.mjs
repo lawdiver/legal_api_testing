@@ -40,11 +40,20 @@ copy('docs/overruled-100-citechecktest.md', 'datasets/citechecker/overruled-100/
 copy('docs/overruled-100-citechecktest-ANSWER-KEY.md', 'datasets/citechecker/overruled-100/answer-key.md');
 copy('docs/citecheck-test-bank.json', 'datasets/citechecker/state-1006/bank.json');
 copy('docs/citecheck-test-bank.md', 'datasets/citechecker/state-1006/bank.md');
+copy('docs/clr-gap-50-citechecktest.json', 'datasets/citechecker/clr-gap-50/inputs.json');
+copy('docs/clr-gap-50-citechecktest-ANSWER-KEY.json', 'datasets/citechecker/clr-gap-50/answer-key.json');
+copy('docs/clr-gap-50-citechecktest.md', 'datasets/citechecker/clr-gap-50/inputs.md');
+copy('docs/clr-gap-50-citechecktest-ANSWER-KEY.md', 'datasets/citechecker/clr-gap-50/answer-key.md');
+copy(
+  'scripts/anatomy-caselaw-api/data/anatomy-caselaw-api.json',
+  'datasets/citechecker/anatomy-480/bank.json',
+);
 copy('docs/search_samples/phrase-1000/queries.json', 'datasets/search/phrase-1000/queries.json');
 copy('docs/search_samples/realworld-1000/queries.json', 'datasets/search/realworld-1000/queries.json');
 copy('docs/search_samples/everyman-1000/queries.json', 'datasets/search/everyman-1000/queries.json');
 copy('packages/server/src/services/caselawSearch/eval/goldenSet.json', 'datasets/search/golden-set/queries.json');
 copy('packages/server/src/services/caselawSearch/eval/heldOutRealworld.json', 'datasets/search/held-out-realworld/queries.json');
+copy('eval/cases.json', 'datasets/api-smoke/cases.json');
 
 const landmarkMod = await import(
   pathToFileURL(resolve(SRC, 'packages/server/src/scripts/caselawSearch/phraseEval/landmarkExpectations.ts')).href
@@ -124,6 +133,8 @@ const RETRIEVAL = {
   tax_authority: ['non_case', 'not_an_opinion'],
   immigration_authority: ['non_case', 'not_an_opinion'],
   ip_authority: ['non_case', 'not_an_opinion'],
+  // Real cites missing from the raw CourtListener bulk dump; a repaired corpus must hit.
+  clr_gap: ['exact_citation', 'hit'],
 };
 
 const NAME_OK = new Set([
@@ -140,9 +151,10 @@ const NAME_OK = new Set([
 function parseCaptionCite(cite) {
   const m = String(cite).match(/^(.*?)\s+(v\.|vs\.|versus)\s+(.+?),\s+(\d+)\s+(.+)$/i);
   if (!m) return null;
-  let tail = m[5];
-  const paren = tail.indexOf('(');
-  let locBody = (paren >= 0 ? tail.slice(0, paren) : tail).trim();
+  const tail = m[5];
+  // A parenthesis before the page is part of the reporter ("119 A.F.T.R.2d (RIA)
+  // 1001", "32 Ohio C.C. (n.s.) 369"). The court and year parenthetical ends it.
+  let locBody = tail.match(/^(?:[^(]|\([A-Za-z][A-Za-z.&\s]*\)(?=\s*(?:\d|[A-Z]\S*\s+\d)))*/)[0].trim();
   locBody = locBody.replace(/,\s*\d+\s*$/, '').trim();
   if (!locBody || locBody.length > 80) return null;
   const caption = `${m[1].trim()} ${m[2]} ${m[3].trim()}`.replace(/\s+/g, ' ');
@@ -150,6 +162,13 @@ function parseCaptionCite(cite) {
   if (caption.length < 5 || caption.length > 240) return null;
   return { caption, locator, connector: m[2].toLowerCase() };
 }
+
+/**
+ * Case ids for captions whose only printed cite is Westlaw or Lexis, which the
+ * API strips from its output. Each id was found in the corpus by that exact
+ * vendor cite, not by asking the API.
+ */
+const EXPECTED_IDS = readJson(resolve(ROOT, 'datasets/case-name-retrieval/expected-ids.json')).rows;
 
 const citeRows = [];
 const nameCandidates = [];
@@ -173,8 +192,10 @@ for (const row of citeKey.cases) {
     accept: row.accept,
     partial: row.partial,
     reject: row.reject,
+    coverage: row.coverage,
   });
-  if (parsed && NAME_OK.has(row.family)) {
+  // A row keyed "must decline" names no real case to retrieve.
+  if (parsed && NAME_OK.has(row.family) && row.stance !== 'must_decline') {
     nameCandidates.push({
       id: row.id,
       query: parsed.caption,
@@ -184,6 +205,9 @@ for (const row of citeKey.cases) {
       stance: row.stance,
       why: row.why,
       sourceCite: row.cite,
+      coverage: row.coverage,
+      expectLocators: row.expectLocators,
+      expectCaseId: row.expectCaseId ?? EXPECTED_IDS[row.id]?.caseId,
     });
   }
 }
@@ -241,6 +265,9 @@ writeJson(resolve(ROOT, 'datasets/case-name-retrieval/answer-key.json'), {
     family: r.family,
     connector: r.connector,
     expectLocator: r.locator,
+    expectLocators: r.expectLocators,
+    expectCaseId: r.expectCaseId,
+    coverage: r.coverage,
     why: r.why,
     sourceCite: r.sourceCite,
   })),
@@ -279,13 +306,64 @@ writeJson(resolve(ROOT, 'datasets/citechecker/state-1006/inputs.json'), {
   rows: stateInputs.map((r) => ({ id: r.id, query: r.query })),
 });
 
+const anatomy = readJson(resolve(ROOT, 'datasets/citechecker/anatomy-480/bank.json'));
+const anatomyInputs = anatomy.cases.map((c) => ({ id: c.id, query: c.input }));
+const anatomyKeyRows = anatomy.cases.map((c) => ({
+  id: c.id,
+  query: c.input,
+  block: c.block,
+  blockName: c.blockName,
+  note: c.note,
+  expectConfirm: c.expectConfirm,
+  expectDecline: c.expectDecline,
+  expectImplausible: c.expectImplausible,
+  expectNegativeTreatment: c.expectNegativeTreatment,
+  control: c.control,
+  explanation: c.explanation,
+  excluded: c.excluded,
+  baselineVerdict: c.baselineVerdict,
+  grade: c.grade,
+}));
+writeJson(resolve(ROOT, 'datasets/citechecker/anatomy-480/inputs.json'), {
+  suite: 'citechecker-anatomy-480',
+  note: 'Predecessor surface-coverage bank. Prefer the 5300 suite for scoring; keep this for block-labeled regression.',
+  requestShape: { citation: '<row.query>' },
+  count: anatomyInputs.length,
+  rows: anatomyInputs,
+});
+writeJson(resolve(ROOT, 'datasets/citechecker/anatomy-480/answer-key.json'), {
+  suite: 'citechecker-anatomy-480',
+  note: 'Expect fields are the graded key. baselineVerdict/grade are a frozen product run, not independent ground truth.',
+  count: anatomyKeyRows.length,
+  rows: anatomyKeyRows,
+});
+
+const clrGap = readJson(resolve(ROOT, 'datasets/citechecker/clr-gap-50/answer-key.json'));
+const clrGapCases = Array.isArray(clrGap.cases) ? clrGap.cases : Array.isArray(clrGap.rows) ? clrGap.rows : [];
+writeJson(resolve(ROOT, 'datasets/citechecker/clr-gap-50/inputs-derived.json'), {
+  suite: 'citechecker-clr-gap-50',
+  note: 'Derived from answer-key for runners that want {id,query} only. Prefer inputs.json when present.',
+  count: clrGapCases.length,
+  rows: clrGapCases.map((c) => ({ id: c.id, query: c.cite ?? c.query ?? c.input })),
+});
+
+const smoke = readJson(resolve(ROOT, 'datasets/api-smoke/cases.json'));
+writeJson(resolve(ROOT, 'datasets/api-smoke/manifest-local.json'), {
+  suite: 'api-smoke',
+  note: 'Small endpoint smoke cases with inline expect objects. Not a accuracy benchmark.',
+  count: Array.isArray(smoke) ? smoke.length : smoke.cases?.length ?? 0,
+});
+
 const classCounts = {};
 for (const row of citeRows) classCounts[row.retrievalClass] = (classCounts[row.retrievalClass] || 0) + 1;
 
 const manifest = {
   packagedAt: new Date().toISOString(),
   sourceRepo: 'dumpsticks/casediver',
+  catalog: 'CATALOG.md',
   citechecker5300: citeKey.count,
+  citecheckerClrGap50: clrGapCases.length || 50,
+  citecheckerAnatomy480: anatomy.cases.length,
   citecheckerFamilies: familyCounts,
   citationRetrievalClasses: classCounts,
   caseNameRetrieval: nameRows.length,
@@ -295,6 +373,7 @@ const manifest = {
     realworld: realworldMod.REALWORLD_EXPECTATIONS.length,
   },
   golden: { citation: goldenCites.length, name: goldenNames.length, total: golden.queries.length },
+  apiSmoke: Array.isArray(smoke) ? smoke.length : smoke.cases?.length ?? 0,
 };
 writeJson(resolve(ROOT, 'datasets/manifest.json'), manifest);
 console.log(JSON.stringify(manifest, null, 2));

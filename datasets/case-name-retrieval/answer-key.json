@@ -1,6 +1,6 @@
 {
   "suite": "case-name-retrieval",
-  "count": 1461,
+  "count": 1462,
   "rows": [
     {
       "id": "ANAT-A001",
@@ -2729,6 +2729,7 @@
       "family": "secondary_form",
       "connector": "v.",
       "expectLocator": "1985 Alas. LEXIS 269",
+      "expectCaseId": "102198500000085",
       "why": "1985 Alas. LEXIS 269 is a secondary locator for Zeman v. Lufthansa German Airlines; Bluebook form is 699 P.2d 1274. (Vendor/advance-sheet locator for a case that has an official print cite.)",
       "sourceCite": "Zeman v. Lufthansa German Airlines, 1985 Alas. LEXIS 269"
     },
@@ -2749,6 +2750,7 @@
       "family": "secondary_form",
       "connector": "v.",
       "expectLocator": "1989 Ala. LEXIS 446",
+      "expectCaseId": "101198900000611",
       "why": "1989 Ala. LEXIS 446 is a secondary locator for West v. Founders Life Assur. Co. of Florida; Bluebook form is 547 So. 2d 870. (Vendor/advance-sheet locator for a case that has an official print cite.)",
       "sourceCite": "West v. Founders Life Assur. Co. of Florida, 1989 Ala. LEXIS 446"
     },
@@ -2779,6 +2781,7 @@
       "family": "secondary_form",
       "connector": "v.",
       "expectLocator": "1990 Ark. LEXIS 491",
+      "expectCaseId": "104199000000187",
       "why": "1990 Ark. LEXIS 491 is a secondary locator for Finn v. McCuen; Bluebook form is 303 Ark. 418. (Vendor/advance-sheet locator for a case that has an official print cite.)",
       "sourceCite": "Finn v. McCuen, 1990 Ark. LEXIS 491"
     },
@@ -2829,6 +2832,7 @@
       "family": "secondary_form",
       "connector": "v.",
       "expectLocator": "2006 Cal. LEXIS 13945",
+      "expectCaseId": "105200600000846",
       "why": "2006 Cal. LEXIS 13945 is a secondary locator for People v. Kelly; Bluebook form is 51 Cal. Rptr. 3d 98. (Vendor/advance-sheet locator for a case that has an official print cite.)",
       "sourceCite": "People v. Kelly, 2006 Cal. LEXIS 13945"
     },
@@ -2859,6 +2863,7 @@
       "family": "secondary_form",
       "connector": "v.",
       "expectLocator": "1986 Colo. LEXIS 501",
+      "expectCaseId": "106198600000430",
       "why": "1986 Colo. LEXIS 501 is a secondary locator for People v. District Court, Second Judicial District; Bluebook form is 713 P.2d 918. (Vendor/advance-sheet locator for a case that has an official print cite.)",
       "sourceCite": "People v. District Court, Second Judicial District, 1986 Colo. LEXIS 501"
     },
@@ -2889,6 +2894,7 @@
       "family": "secondary_form",
       "connector": "v.",
       "expectLocator": "1989 Conn. LEXIS 213",
+      "expectCaseId": "107198900000072",
       "why": "1989 Conn. LEXIS 213 is a secondary locator for Ferryman v. City of Groton; Bluebook form is 212 Conn. 138. (Vendor/advance-sheet locator for a case that has an official print cite.)",
       "sourceCite": "Ferryman v. City of Groton, 1989 Conn. LEXIS 213"
     },
@@ -2899,6 +2905,7 @@
       "family": "secondary_form",
       "connector": "v.",
       "expectLocator": "2000 Del. LEXIS 51",
+      "expectCaseId": "108200000000081",
       "why": "2000 Del. LEXIS 51 is a secondary locator for Brehm v. Eisner; Bluebook form is 746 A.2d 244. (Vendor/advance-sheet locator for a case that has an official print cite.)",
       "sourceCite": "Brehm v. Eisner, 2000 Del. LEXIS 51"
     },
@@ -2959,6 +2966,7 @@
       "family": "secondary_form",
       "connector": "v.",
       "expectLocator": "1991 Ga. LEXIS 321",
+      "expectCaseId": "110199100000146",
       "why": "1991 Ga. LEXIS 321 is a secondary locator for Lau's Corp., Inc. v. Haskins; Bluebook form is 261 Ga. 491. (Vendor/advance-sheet locator for a case that has an official print cite.)",
       "sourceCite": "Lau's Corp., Inc. v. Haskins, 1991 Ga. LEXIS 321"
     },
@@ -2989,6 +2997,7 @@
       "family": "secondary_form",
       "connector": "v.",
       "expectLocator": "1999 Haw. LEXIS 283",
+      "expectCaseId": "111199900000073",
       "why": "1999 Haw. LEXIS 283 is a secondary locator for Kema v. Gaddis; Bluebook form is 91 Haw. 200. (Vendor/advance-sheet locator for a case that has an official print cite.)",
       "sourceCite": "Kema v. Gaddis, 1999 Haw. LEXIS 283"
     },
@@ -3019,6 +3028,7 @@
       "family": "secondary_form",
       "connector": "v.",
       "expectLocator": "2007 Ida. LEXIS 192",
+      "expectCaseId": "112200700000178",
       "why": "2007 Ida. LEXIS 192 is a secondary locator for State v. Oliver; Bluebook form is 144 Idaho 722. (Vendor/advance-sheet locator for a case that has an official print cite.)",
       "sourceCite": "State v. Oliver, 2007 Ida. LEXIS 192"
     },
@@ -3049,6 +3059,7 @@
       "family": "secondary_form",
       "connector": "v.",
       "expectLocator": "1988 Ill. LEXIS 41",
+      "expectCaseId": "113198800001090",
       "why": "1988 Ill. LEXIS 41 is a secondary locator for People v. Enoch; Bluebook form is 122 Ill. 2d 176. (Vendor/advance-sheet locator for a case that has an official print cite.)",
       "sourceCite": "People v. Enoch, 1988 Ill. LEXIS 41"
     },
@@ -3069,6 +3080,7 @@
       "family": "secondary_form",
       "connector": "v.",
       "expectLocator": "2008 Ind. LEXIS 1049",
+      "expectCaseId": "114200800000017",
       "why": "2008 Ind. LEXIS 1049 is a secondary locator for Cardwell v. State; Bluebook form is 895 N.E.2d 1219. (Vendor/advance-sheet locator for a case that has an official print cite.)",
       "sourceCite": "Cardwell v. State, 2008 Ind. LEXIS 1049"
     },
@@ -3099,6 +3111,7 @@
       "family": "secondary_form",
       "connector": "v.",
       "expectLocator": "2011 Kan. LEXIS 249",
+      "expectCaseId": "116201100000781",
       "why": "2011 Kan. LEXIS 249 is a secondary locator for State v. Ward; Bluebook form is 292 Kan. 541. (Vendor/advance-sheet locator for a case that has an official print cite.)",
       "sourceCite": "State v. Ward, 2011 Kan. LEXIS 249"
     },
@@ -3109,6 +3122,7 @@
       "family": "secondary_form",
       "connector": "v.",
       "expectLocator": "1999 Ky. LEXIS 65",
+      "expectCaseId": "117199900000046",
       "why": "1999 Ky. LEXIS 65 is a secondary locator for Commonwealth v. English; Bluebook form is 993 S.W.2d 941. (Vendor/advance-sheet locator for a case that has an official print cite.)",
       "sourceCite": "Commonwealth v. English, 1999 Ky. LEXIS 65"
     },
@@ -3129,6 +3143,7 @@
       "family": "secondary_form",
       "connector": "v.",
       "expectLocator": "1995 WL 520198",
+      "expectCaseId": "118199500001444",
       "why": "1995 WL 520198 is a secondary locator for State Ex Rel. Glover v. State; Bluebook form is 660 So. 2d 1189. (Vendor/advance-sheet locator for a case that has an official print cite.)",
       "sourceCite": "State Ex Rel. Glover v. State, 1995 WL 520198"
     },
@@ -3159,6 +3174,7 @@
       "family": "secondary_form",
       "connector": "v.",
       "expectLocator": "1991 Mass. LEXIS 392",
+      "expectCaseId": "121199100000150",
       "why": "1991 Mass. LEXIS 392 is a secondary locator for Kourouvacilis v. General Motors Corp.; Bluebook form is 410 Mass. 706. (Vendor/advance-sheet locator for a case that has an official print cite.)",
       "sourceCite": "Kourouvacilis v. General Motors Corp., 1991 Mass. LEXIS 392"
     },
@@ -3189,6 +3205,7 @@
       "family": "secondary_form",
       "connector": "v.",
       "expectLocator": "1987 Md. LEXIS 231",
+      "expectCaseId": "120198700000249",
       "why": "1987 Md. LEXIS 231 is a secondary locator for Kaczorowski v. Mayor of Baltimore; Bluebook form is 309 Md. 505. (Vendor/advance-sheet locator for a case that has an official print cite.)",
       "sourceCite": "Kaczorowski v. Mayor of Baltimore, 1987 Md. LEXIS 231"
     },
@@ -3219,6 +3236,7 @@
       "family": "secondary_form",
       "connector": "v.",
       "expectLocator": "2001 Me. LEXIS 161",
+      "expectCaseId": "119200100000332",
       "why": "2001 Me. LEXIS 161 is a secondary locator for Curtis v. Porter; Bluebook form is 784 A.2d 18. (Vendor/advance-sheet locator for a case that has an official print cite.)",
       "sourceCite": "Curtis v. Porter, 2001 Me. LEXIS 161"
     },
@@ -3259,6 +3277,7 @@
       "family": "secondary_form",
       "connector": "v.",
       "expectLocator": "1988 Minn. LEXIS 138",
+      "expectCaseId": "123198800000184",
       "why": "1988 Minn. LEXIS 138 is a secondary locator for Thiele v. Stich; Bluebook form is 425 N.W.2d 580. (Vendor/advance-sheet locator for a case that has an official print cite.)",
       "sourceCite": "Thiele v. Stich, 1988 Minn. LEXIS 138"
     },
@@ -3279,6 +3298,7 @@
       "family": "secondary_form",
       "connector": "v.",
       "expectLocator": "1993 Mo. LEXIS 45",
+      "expectCaseId": "125199300000135",
       "why": "1993 Mo. LEXIS 45 is a secondary locator for ITT Commercial Finance Corp. v. Mid-America Marine Supply Corp.; Bluebook form is 854 S.W.2d 371. (Vendor/advance-sheet locator for a case that has an official print cite.)",
       "sourceCite": "ITT Commercial Finance Corp. v. Mid-America Marine Supply Corp., 1993 Mo. LEXIS 45"
     },
@@ -3299,6 +3319,7 @@
       "family": "secondary_form",
       "connector": "v.",
       "expectLocator": "2005 WL 312039",
+      "expectCaseId": "124200500000281",
       "why": "2005 WL 312039 is a secondary locator for Bush v. State; Bluebook form is 895 So. 2d 836. (Vendor/advance-sheet locator for a case that has an official print cite.)",
       "sourceCite": "Bush v. State, 2005 WL 312039"
     },
@@ -3339,6 +3360,7 @@
       "family": "secondary_form",
       "connector": "v.",
       "expectLocator": "1995 Mont. LEXIS 124",
+      "expectCaseId": "126199500000224",
       "why": "1995 Mont. LEXIS 124 is a secondary locator for Carbon County v. Union Reserve Coal Co., Inc.; Bluebook form is 271 Mont. 459. (Vendor/advance-sheet locator for a case that has an official print cite.)",
       "sourceCite": "Carbon County v. Union Reserve Coal Co., Inc., 1995 Mont. LEXIS 124"
     },
@@ -3369,6 +3391,7 @@
       "family": "secondary_form",
       "connector": "v.",
       "expectLocator": "2012 N.C. LEXIS 265",
+      "expectCaseId": "133201200000095",
       "why": "2012 N.C. LEXIS 265 is a secondary locator for State v. Lawrence; Bluebook form is 365 N.C. 506. (Vendor/advance-sheet locator for a case that has an official print cite.)",
       "sourceCite": "State v. Lawrence, 2012 N.C. LEXIS 265"
     },
@@ -3389,6 +3412,7 @@
       "family": "secondary_form",
       "connector": "v.",
       "expectLocator": "1985 N.D. LEXIS 354",
+      "expectCaseId": "134198500000186",
       "why": "1985 N.D. LEXIS 354 is a secondary locator for County of Stutsman v. State Historical Society of North Dakota; Bluebook form is 371 N.W.2d 321. (Vendor/advance-sheet locator for a case that has an official print cite.)",
       "sourceCite": "County of Stutsman v. State Historical Society of North Dakota, 1985 N.D. LEXIS 354"
     },
@@ -3439,6 +3463,7 @@
       "family": "secondary_form",
       "connector": "v.",
       "expectLocator": "1993 N.H. LEXIS 77",
+      "expectCaseId": "129199300000037",
       "why": "1993 N.H. LEXIS 77 is a secondary locator for Vogel v. Vogel; Bluebook form is 137 N.H. 321. (Vendor/advance-sheet locator for a case that has an official print cite.)",
       "sourceCite": "Vogel v. Vogel, 1993 N.H. LEXIS 77"
     },
@@ -3449,6 +3474,7 @@
       "family": "secondary_form",
       "connector": "v.",
       "expectLocator": "1995 N.J. LEXIS 1040",
+      "expectCaseId": "130199500000354",
       "why": "1995 N.J. LEXIS 1040 is a secondary locator for Brill v. Guardian Life Insurance Co. of America; Bluebook form is 142 N.J. 520. (Vendor/advance-sheet locator for a case that has an official print cite.)",
       "sourceCite": "Brill v. Guardian Life Insurance Co. of America, 1995 N.J. LEXIS 1040"
     },
@@ -3579,6 +3605,7 @@
       "family": "secondary_form",
       "connector": "v.",
       "expectLocator": "1996 Okla. LEXIS 55",
+      "expectCaseId": "136199600000042",
       "why": "1996 Okla. LEXIS 55 is a secondary locator for Carmichael v. Beller; Bluebook form is 914 P.2d 1051. (Vendor/advance-sheet locator for a case that has an official print cite.)",
       "sourceCite": "Carmichael v. Beller, 1996 Okla. LEXIS 55"
     },
@@ -3609,6 +3636,7 @@
       "family": "secondary_form",
       "connector": "v.",
       "expectLocator": "1993 Ore. LEXIS 152",
+      "expectCaseId": "137199300000400",
       "why": "1993 Ore. LEXIS 152 is a secondary locator for Portland General Electric Co. v. Bureau of Labor & Industries; Bluebook form is 317 Or. 606. (Vendor/advance-sheet locator for a case that has an official print cite.)",
       "sourceCite": "Portland General Electric Co. v. Bureau of Labor & Industries, 1993 Ore. LEXIS 152"
     },
@@ -3639,6 +3667,7 @@
       "family": "secondary_form",
       "connector": "v.",
       "expectLocator": "1988 Pa. LEXIS 212",
+      "expectCaseId": "138198800000690",
       "why": "1988 Pa. LEXIS 212 is a secondary locator for Commonwealth v. Turner; Bluebook form is 518 Pa. 491. (Vendor/advance-sheet locator for a case that has an official print cite.)",
       "sourceCite": "Commonwealth v. Turner, 1988 Pa. LEXIS 212"
     },
@@ -3669,6 +3698,7 @@
       "family": "secondary_form",
       "connector": "v.",
       "expectLocator": "1996 R.I. LEXIS 130",
+      "expectCaseId": "139199600000063",
       "why": "1996 R.I. LEXIS 130 is a secondary locator for Accent Store Design, Inc. v. Marathon House, Inc.; Bluebook form is 674 A.2d 1223. (Vendor/advance-sheet locator for a case that has an official print cite.)",
       "sourceCite": "Accent Store Design, Inc. v. Marathon House, Inc., 1996 R.I. LEXIS 130"
     },
@@ -3699,6 +3729,7 @@
       "family": "secondary_form",
       "connector": "v.",
       "expectLocator": "1991 S.C. LEXIS 172",
+      "expectCaseId": "140199100000175",
       "why": "1991 S.C. LEXIS 172 is a secondary locator for State v. Williams; Bluebook form is 305 S.C. 116. (Vendor/advance-sheet locator for a case that has an official print cite.)",
       "sourceCite": "State v. Williams, 1991 S.C. LEXIS 172"
     },
@@ -3739,6 +3770,7 @@
       "family": "secondary_form",
       "connector": "v.",
       "expectLocator": "1987 S.D. LEXIS 317",
+      "expectCaseId": "141198700000157",
       "why": "1987 S.D. LEXIS 317 is a secondary locator for Permann v. South Dakota Department of Labor, Unemployment Insurance Division; Bluebook form is 411 N.W.2d 113. (Vendor/advance-sheet locator for a case that has an official print cite.)",
       "sourceCite": "Permann v. South Dakota Department of Labor, Unemployment Insurance Division, 1987 S.D. LEXIS 317"
     },
@@ -3759,6 +3791,7 @@
       "family": "secondary_form",
       "connector": "v.",
       "expectLocator": "1997 Tenn. LEXIS 587",
+      "expectCaseId": "142199700000027",
       "why": "1997 Tenn. LEXIS 587 is a secondary locator for State v. Bland; Bluebook form is 958 S.W.2d 651. (Vendor/advance-sheet locator for a case that has an official print cite.)",
       "sourceCite": "State v. Bland, 1997 Tenn. LEXIS 587"
     },
@@ -3829,6 +3862,7 @@
       "family": "secondary_form",
       "connector": "v.",
       "expectLocator": "2003 Va. LEXIS 49",
+      "expectCaseId": "146200300000072",
       "why": "2003 Va. LEXIS 49 is a secondary locator for Commonwealth v. Hudson; Bluebook form is 265 Va. 505. (Vendor/advance-sheet locator for a case that has an official print cite.)",
       "sourceCite": "Commonwealth v. Hudson, 2003 Va. LEXIS 49"
     },
@@ -3869,6 +3903,7 @@
       "family": "secondary_form",
       "connector": "v.",
       "expectLocator": "2004 Vt. LEXIS 13",
+      "expectCaseId": "145200400000030",
       "why": "2004 Vt. LEXIS 13 is a secondary locator for Robertson v. Mylan Laboratories, Inc.; Bluebook form is 176 Vt. 356. (Vendor/advance-sheet locator for a case that has an official print cite.)",
       "sourceCite": "Robertson v. Mylan Laboratories, Inc., 2004 Vt. LEXIS 13"
     },
@@ -3899,6 +3934,7 @@
       "family": "secondary_form",
       "connector": "v.",
       "expectLocator": "1992 Wash. LEXIS 97",
+      "expectCaseId": "147199200000095",
       "why": "1992 Wash. LEXIS 97 is a secondary locator for Cowiche Canyon Conservancy v. Bosley; Bluebook form is 118 Wash. 2d 801. (Vendor/advance-sheet locator for a case that has an official print cite.)",
       "sourceCite": "Cowiche Canyon Conservancy v. Bosley, 1992 Wash. LEXIS 97"
     },
@@ -3919,6 +3955,7 @@
       "family": "secondary_form",
       "connector": "v.",
       "expectLocator": "2004 Wisc. LEXIS 421",
+      "expectCaseId": "149200400000532",
       "why": "2004 Wisc. LEXIS 421 is a secondary locator for State Ex Rel. Kalal v. Circuit Court for Dane County; Bluebook form is 271 Wis. 2d 633. (Vendor/advance-sheet locator for a case that has an official print cite.)",
       "sourceCite": "State Ex Rel. Kalal v. Circuit Court for Dane County, 2004 Wisc. LEXIS 421"
     },
@@ -3949,6 +3986,7 @@
       "family": "secondary_form",
       "connector": "v.",
       "expectLocator": "1998 Wyo. LEXIS 97",
+      "expectCaseId": "150199800000017",
       "why": "1998 Wyo. LEXIS 97 is a secondary locator for Vaughn v. State; Bluebook form is 962 P.2d 149. (Vendor/advance-sheet locator for a case that has an official print cite.)",
       "sourceCite": "Vaughn v. State, 1998 Wyo. LEXIS 97"
     },
@@ -5524,13 +5562,13 @@
     },
     {
       "id": "JUR-0767-P",
-      "query": "ASSOCIATED RADIO SERVICE COMPANY and Associated Radio Company v. PA…",
+      "query": "Associated Radio Service Co. v. Page Airways, Inc.",
       "outcome": "hit",
       "family": "perfect",
       "connector": "v.",
       "expectLocator": "73 F.R.D. 633",
       "why": "Real case 73 F.R.D. 633. (Fully correct caption + locator + court/year.)",
-      "sourceCite": "ASSOCIATED RADIO SERVICE COMPANY and Associated Radio Company v. PA…, 73 F.R.D. 633 (4-43-5-1)"
+      "sourceCite": "Associated Radio Service Co. v. Page Airways, Inc., 73 F.R.D. 633 (4-43-5-1)"
     },
     {
       "id": "JUR-0775-P",
@@ -5811,6 +5849,16 @@
       "expectLocator": "1 N.C. 671",
       "why": "Real case 1 N.C. 671. (Fully correct caption + locator + court/year.)",
       "sourceCite": "Hale v. Huggins. &8212 Pasch. 1 Car., 1 N.C. 671 (7-25019)"
+    },
+    {
+      "id": "JUR-1405-P",
+      "query": "Anadarko Production Co. v. New Mexico",
+      "outcome": "hit",
+      "family": "perfect",
+      "connector": "v.",
+      "expectLocator": "956 F.2d 282",
+      "why": "Real case 956 F.2d 282. (Fully correct caption + locator + court/year.)",
+      "sourceCite": "Anadarko Production Co. v. New Mexico, 956 F.2d 282 (7-2561)"
     },
     {
       "id": "JUR-1413-P",
@@ -6234,13 +6282,13 @@
     },
     {
       "id": "JUR-1713-P",
-      "query": "DOWNTOWN DEVELOPMENT DISTRICT OF the CITY OF NEW ORLEANS v. The CIT…",
+      "query": "Downtown Development District v. City of New Orleans",
       "outcome": "hit",
       "family": "perfect",
       "connector": "v.",
       "expectLocator": "272 So. 3d 917",
       "why": "Real case 272 So. 3d 917. (Fully correct caption + locator + court/year.)",
-      "sourceCite": "DOWNTOWN DEVELOPMENT DISTRICT OF the CITY OF NEW ORLEANS v. The CIT…, 272 So. 3d 917 (1-18-29741)"
+      "sourceCite": "Downtown Development District v. City of New Orleans, 272 So. 3d 917 (1-18-29741)"
     },
     {
       "id": "JUR-1719-P",
@@ -6361,6 +6409,16 @@
       "expectLocator": "923 N.W.2d 680",
       "why": "Real case 923 N.W.2d 680. (Fully correct caption + locator + court/year.)",
       "sourceCite": "Sheila OLIVER v. STATE FARM FIRE AND CASUALTY INSURANCE COMPANY, 923 N.W.2d 680 (1-23-2872)"
+    },
+    {
+      "id": "JUR-1807-P",
+      "query": "United States ex rel. Auginaush v. Medure",
+      "outcome": "hit",
+      "family": "perfect",
+      "connector": "v.",
+      "expectLocator": "8 Am. Tribal Law 304",
+      "why": "Real case 8 Am. Tribal Law 304. (Fully correct caption + locator + court/year.)",
+      "sourceCite": "United States ex rel. Auginaush v. Medure, 8 Am. Tribal Law 304 (1-23-19652)"
     },
     {
       "id": "JUR-1808-P",
@@ -7119,6 +7177,7 @@
       "family": "overruled",
       "connector": "v.",
       "expectLocator": "2007 Alas. LEXIS 37",
+      "expectCaseId": "102200700000037",
       "why": "Corpus flags this decision as overruled. Correct cite-check answer: confirm the locator as valid AND report negative treatment / overruled status. Basis: Last word from this state's highest court (2025) overruled this case in full.",
       "sourceCite": "Wetherhorn v. Alaska Psychiatric Institute, 2007 Alas. LEXIS 37 (Alaska 2007)"
     },
@@ -7169,6 +7228,7 @@
       "family": "overruled",
       "connector": "v.",
       "expectLocator": "2010 Colo. App. LEXIS 1172",
+      "expectCaseId": "106201000000140",
       "why": "Corpus flags this decision as overruled. Correct cite-check answer: confirm the locator as valid AND report negative treatment / overruled status. Basis: Last word from this state's highest court (2025) overruled this case in full.",
       "sourceCite": "People v. Strock, 2010 Colo. App. LEXIS 1172 (Colo. Ct. App. 2010)"
     },
@@ -7189,6 +7249,7 @@
       "family": "overruled",
       "connector": "v.",
       "expectLocator": "1979 Del. LEXIS 355",
+      "expectCaseId": "108197900000002",
       "why": "Corpus flags this decision as overruled. Correct cite-check answer: confirm the locator as valid AND report negative treatment / overruled status. Basis: Last word from this state's highest court (2017) overruled this case in full.",
       "sourceCite": "Davis v. State, 1979 Del. LEXIS 355 (Del. 1979)"
     },
@@ -7279,6 +7340,7 @@
       "family": "overruled",
       "connector": "v.",
       "expectLocator": "1981 Ind. LEXIS 913",
+      "expectCaseId": "114198100000516",
       "why": "Corpus flags this decision as overruled. Correct cite-check answer: confirm the locator as valid AND report negative treatment / overruled status. Basis: Overruled in full by 2 citing cases from a court with authority over this one.",
       "sourceCite": "German v. State, 1981 Ind. LEXIS 913 (Ind. 1981)"
     },
@@ -7299,6 +7361,7 @@
       "family": "overruled",
       "connector": "v.",
       "expectLocator": "2004 Iowa Sup. LEXIS 193",
+      "expectCaseId": "115200400000396",
       "why": "Corpus flags this decision as overruled. Correct cite-check answer: confirm the locator as valid AND report negative treatment / overruled status. Basis: Last word from this state's highest court (2022) overruled this case in full.",
       "sourceCite": "Gacke v. Pork Xtra, L.L.C., 2004 Iowa Sup. LEXIS 193 (Iowa 2004)"
     },
@@ -7319,6 +7382,7 @@
       "family": "overruled",
       "connector": "v.",
       "expectLocator": "1997 Ky. LEXIS 57",
+      "expectCaseId": "117199700000009",
       "why": "Corpus flags this decision as overruled. Correct cite-check answer: confirm the locator as valid AND report negative treatment / overruled status. Basis: Last word from this state's highest court (2011) overruled this case in full.",
       "sourceCite": "Bowling v. Commonwealth, 1997 Ky. LEXIS 57 (Ky. 1997)"
     },
@@ -7329,6 +7393,7 @@
       "family": "overruled",
       "connector": "v.",
       "expectLocator": "1983 Me. LEXIS 580",
+      "expectCaseId": "119198300000048",
       "why": "Corpus flags this decision as overruled. Correct cite-check answer: confirm the locator as valid AND report negative treatment / overruled status. Basis: Overruled in full by 2 citing cases from a court with authority over this one.",
       "sourceCite": "Baybutt Construction Corp. v. Commercial Union Insurance, 1983 Me. LEXIS 580 (Me. 1983)"
     },
@@ -7399,6 +7464,7 @@
       "family": "overruled",
       "connector": "v.",
       "expectLocator": "1981 Minn. LEXIS 1452",
+      "expectCaseId": "123198100000265",
       "why": "Corpus flags this decision as overruled. Correct cite-check answer: confirm the locator as valid AND report negative treatment / overruled status. Basis: Overruled in full by 1 citing case from a court with authority over this one.",
       "sourceCite": "Superwood Corp. v. Siempelkamp Corp., 1981 Minn. LEXIS 1452 (Minn. 1981)"
     },
@@ -7409,6 +7475,7 @@
       "family": "overruled",
       "connector": "v.",
       "expectLocator": "2010 Miss. LEXIS 386",
+      "expectCaseId": "124201000000561",
       "why": "Corpus flags this decision as overruled. Correct cite-check answer: confirm the locator as valid AND report negative treatment / overruled status. Basis: Last word from this state's highest court (2023) overruled this case in full.",
       "sourceCite": "Rowland v. State, 2010 Miss. LEXIS 386 (Miss. 2010)"
     },
@@ -7419,6 +7486,7 @@
       "family": "overruled",
       "connector": "v.",
       "expectLocator": "1984 Mo. LEXIS 298",
+      "expectCaseId": "125198400000467",
       "why": "Corpus flags this decision as overruled. Correct cite-check answer: confirm the locator as valid AND report negative treatment / overruled status. Basis: Overruled in full by 1 citing case from a court with authority over this one.",
       "sourceCite": "State v. Johns, 1984 Mo. LEXIS 298 (Mo. 1984)"
     },
@@ -7429,6 +7497,7 @@
       "family": "overruled",
       "connector": "v.",
       "expectLocator": "2009 Mo. App. LEXIS 398",
+      "expectCaseId": "125200900000256",
       "why": "Corpus flags this decision as overruled. Correct cite-check answer: confirm the locator as valid AND report negative treatment / overruled status. Basis: Last word from this state's highest court (2020) overruled this case in full.",
       "sourceCite": "Williams v. Trans States Airlines, Inc., 2009 Mo. App. LEXIS 398 (Mo. Ct. App. 2009)"
     },
@@ -7549,6 +7618,7 @@
       "family": "overruled",
       "connector": "v.",
       "expectLocator": "1990 N.D. LEXIS 143",
+      "expectCaseId": "134199000000137",
       "why": "Corpus flags this decision as overruled. Correct cite-check answer: confirm the locator as valid AND report negative treatment / overruled status. Basis: Last word from this state's highest court (2021) overruled this case in full.",
       "sourceCite": "State v. Gefroh, 1990 N.D. LEXIS 143 (N.D. 1990)"
     },
@@ -7649,6 +7719,7 @@
       "family": "overruled",
       "connector": "v.",
       "expectLocator": "2003 Tenn. LEXIS 1213",
+      "expectCaseId": "142200300000026",
       "why": "Corpus flags this decision as overruled. Correct cite-check answer: confirm the locator as valid AND report negative treatment / overruled status. Basis: Last word from this state's highest court (2020) overruled this case in full.",
       "sourceCite": "Wallace v. State, 2003 Tenn. LEXIS 1213 (Tenn. 2003)"
     },
@@ -7659,6 +7730,7 @@
       "family": "overruled",
       "connector": "v.",
       "expectLocator": "1997 Tenn. Crim. App. LEXIS 192",
+      "expectCaseId": "142199700001473",
       "why": "Corpus flags this decision as overruled. Correct cite-check answer: confirm the locator as valid AND report negative treatment / overruled status. Basis: Overruled in full by 1 citing case from a court with authority over this one.",
       "sourceCite": "State v. Leggs, 1997 Tenn. Crim. App. LEXIS 192 (Tenn. Crim. App. 1997)"
     },
@@ -7669,6 +7741,7 @@
       "family": "overruled",
       "connector": "v.",
       "expectLocator": "1996 Tex. Crim. App. LEXIS 11",
+      "expectCaseId": "143199600001316",
       "why": "Corpus flags this decision as overruled. Correct cite-check answer: confirm the locator as valid AND report negative treatment / overruled status. Basis: Overruled in full by 2 citing cases from a court with authority over this one.",
       "sourceCite": "Clewis v. State, 1996 Tex. Crim. App. LEXIS 11 (Tex. Crim. App. 1996)"
     },
@@ -7779,6 +7852,7 @@
       "family": "overruled",
       "connector": "v.",
       "expectLocator": "1983 Wyo. LEXIS 341",
+      "expectCaseId": "150198300000021",
       "why": "Corpus flags this decision as overruled. Correct cite-check answer: confirm the locator as valid AND report negative treatment / overruled status. Basis: Overruled in full by 1 citing case from a court with authority over this one.",
       "sourceCite": "McClellan v. Tottenhoff, 1983 Wyo. LEXIS 341 (Wyo. 1983)"
     },
@@ -8278,7 +8352,7 @@
       "outcome": "hit",
       "family": "perfect",
       "connector": "v.",
-      "expectLocator": "33 Am. Disabilities Cas.",
+      "expectLocator": "33 Am. Disabilities Cas. (BNA) 1109",
       "why": "At least one real cite in reporter Am. Disabilities Cas. (BNA). (Reporter coverage: Am. Disabilities Cas. (BNA))",
       "sourceCite": "Michelle FRAKES v. PEORIA SCHOOL DISTRICT NO. 150, 33 Am. Disabilities Cas. (BNA) 1109 (2017)"
     },
@@ -8288,7 +8362,7 @@
       "outcome": "hit",
       "family": "perfect",
       "connector": "v.",
-      "expectLocator": "4 Amer. Law J.",
+      "expectLocator": "4 Amer. Law J. (N. S.) 333",
       "why": "At least one real cite in reporter Amer. Law J. (N. S.). (Reporter coverage: Amer. Law J. (N. S.))",
       "sourceCite": "CADMUS v. BEMAN, 4 Amer. Law J. (N. S.) 333 (1851)"
     },
@@ -9148,7 +9222,7 @@
       "outcome": "hit",
       "family": "perfect",
       "connector": "v.",
-      "expectLocator": "2 Disney",
+      "expectLocator": "2 Disney (Ohio) 588",
       "why": "At least one real cite in reporter Disney (Ohio). (Reporter coverage: Disney (Ohio))",
       "sourceCite": "John Shillito v. James Pullan, 2 Disney (Ohio) 588 (1859)"
     },
@@ -9258,7 +9332,7 @@
       "outcome": "hit",
       "family": "perfect",
       "connector": "v.",
-      "expectLocator": "85 ERC",
+      "expectLocator": "85 ERC (BNA) 1289",
       "why": "At least one real cite in reporter ERC (BNA). (Reporter coverage: ERC (BNA))",
       "sourceCite": "United States v. Don MOSS Curtis Dantin Grand Isle Shipyards, 85 ERC (BNA) 1289 (2017)"
     },
@@ -9298,7 +9372,7 @@
       "outcome": "hit",
       "family": "perfect",
       "connector": "v.",
-      "expectLocator": "67 Fair Empl. Prac. Cas.",
+      "expectLocator": "67 Fair Empl. Prac. Cas. (BNA) 1744",
       "why": "At least one real cite in reporter Fair Empl. Prac. Cas. (BNA). (Reporter coverage: Fair Empl. Prac. Cas. (BNA))",
       "sourceCite": "ERICH E. SCHLEIER AND HELEN B. SCHLEIER v. COMMISSIONER OF INTERNAL…, 67 Fair Empl. Prac. Cas. (BNA) 1744 (1993)"
     },
@@ -9888,7 +9962,7 @@
       "outcome": "hit",
       "family": "perfect",
       "connector": "v.",
-      "expectLocator": "36 I.E.R. Cas.",
+      "expectLocator": "36 I.E.R. Cas. (BNA) 409",
       "why": "At least one real cite in reporter I.E.R. Cas. (BNA). (Reporter coverage: I.E.R. Cas. (BNA))",
       "sourceCite": "Schroeder v. RGIS, 36 I.E.R. Cas. (BNA) 409 (2013)"
     },
@@ -10233,22 +10307,12 @@
       "sourceCite": "Lansing v. Goelet, 1 Lans. Ch. 14 (1826)"
     },
     {
-      "id": "REP-0394-P",
-      "query": "LAMB v. PARKMAN",
-      "outcome": "hit",
-      "family": "perfect",
-      "connector": "v.",
-      "expectLocator": "21 Law Rep. 1859",
-      "why": "At least one real cite in reporter Law Rep.. (Reporter coverage: Law Rep.)",
-      "sourceCite": "LAMB v. PARKMAN, 21 Law Rep. 1859 (1875)"
-    },
-    {
       "id": "REP-0395-P",
       "query": "OVERSEERS OF POOR OF DAVIDSON TOWNSHIP v. OVERSEERS OF POOR OF MORE…",
       "outcome": "hit",
       "family": "perfect",
       "connector": "v.",
-      "expectLocator": "1 Law Times",
+      "expectLocator": "1 Law Times (N.S.) 157",
       "why": "At least one real cite in reporter Law Times (N.S.). (Reporter coverage: Law Times (N.S.))",
       "sourceCite": "OVERSEERS OF POOR OF DAVIDSON TOWNSHIP v. OVERSEERS OF POOR OF MORE…, 1 Law Times (N.S.) 157 (1879)"
     },
@@ -10368,7 +10432,7 @@
       "outcome": "hit",
       "family": "perfect",
       "connector": "v.",
-      "expectLocator": "8 Mart.",
+      "expectLocator": "8 Mart. (N.S.) 452",
       "why": "At least one real cite in reporter Mart. (N.S.). (Reporter coverage: Mart. (N.S.))",
       "sourceCite": "SANCHEZ v. FRENCH EVANGELICAL CHURCH SOCIETY, 8 Mart. (N.S.) 452 (1830)"
     },
@@ -11058,7 +11122,7 @@
       "outcome": "hit",
       "family": "perfect",
       "connector": "v.",
-      "expectLocator": "32 Ohio C.C.",
+      "expectLocator": "32 Ohio C.C. (n.s.) 369",
       "why": "At least one real cite in reporter Ohio C.C. (n.s.). (Reporter coverage: Ohio C.C. (n.s.))",
       "sourceCite": "J. B. Colt Company v. John Wasson and Florence Wasson, 32 Ohio C.C. (n.s.) 369 (1922)"
     },
@@ -11158,7 +11222,7 @@
       "outcome": "hit",
       "family": "perfect",
       "connector": "v.",
-      "expectLocator": "32 Ohio N.P.",
+      "expectLocator": "32 Ohio N.P. (n.s.) 478",
       "why": "At least one real cite in reporter Ohio N.P. (n.s.). (Reporter coverage: Ohio N.P. (n.s.))",
       "sourceCite": "James P. Tate v. Jennie R. Eidelman, 32 Ohio N.P. (n.s.) 478 (1934)"
     },
@@ -11188,7 +11252,7 @@
       "outcome": "hit",
       "family": "perfect",
       "connector": "v.",
-      "expectLocator": "176 Ohio St.",
+      "expectLocator": "176 Ohio St. (N.S.) 319",
       "why": "At least one real cite in reporter Ohio St. (N.S.). (Reporter coverage: Ohio St. (N.S.))",
       "sourceCite": "City of Columbus v. Mauk, 176 Ohio St. (N.S.) 319 (1964)"
     },
@@ -11528,7 +11592,7 @@
       "outcome": "hit",
       "family": "perfect",
       "connector": "v.",
-      "expectLocator": "99 P.U.R.",
+      "expectLocator": "99 P.U.R. (N.S.) 26",
       "why": "At least one real cite in reporter P.U.R. (N.S.). (Reporter coverage: P.U.R. (N.S.))",
       "sourceCite": "Mississippi River Fuel Corp. v. Federal Power Commission, 99 P.U.R. (N.S.) 26 (1953)"
     },
@@ -11548,7 +11612,7 @@
       "outcome": "hit",
       "family": "perfect",
       "connector": "v.",
-      "expectLocator": "6 Rec. Co. Ch.",
+      "expectLocator": "6 Rec. Co. Ch. (S.C.) 628",
       "why": "At least one real cite in reporter Rec. Co. Ch. (S.C.). (Reporter coverage: Rec. Co. Ch. (S.C.))",
       "sourceCite": "Hext Prioleau and Margaret his wife v. Robert Williams, 6 Rec. Co. Ch. (S.C.) 628 (1779)"
     },
@@ -11558,7 +11622,7 @@
       "outcome": "hit",
       "family": "perfect",
       "connector": "v.",
-      "expectLocator": "1 Rec. V.A. Ct.",
+      "expectLocator": "1 Rec. V.A. Ct. (R.I.) 553",
       "why": "At least one real cite in reporter Rec. V.A. Ct. (R.I.). (Reporter coverage: Rec. V.A. Ct. (R.I.))",
       "sourceCite": "Libel Timy Obryant v. Wm Grafton, 1 Rec. V.A. Ct. (R.I.) 553 (1752)"
     },
@@ -11888,7 +11952,7 @@
       "outcome": "hit",
       "family": "perfect",
       "connector": "v.",
-      "expectLocator": "2 Super. Ct.",
+      "expectLocator": "2 Super. Ct. (R.I.) 75",
       "why": "At least one real cite in reporter Super. Ct. (R.I.). (Reporter coverage: Super. Ct. (R.I.))",
       "sourceCite": "Elisha J. Cambpell v. Edward P. Metcalf, 2 Super. Ct. (R.I.) 75 (1919)"
     },
@@ -11928,7 +11992,7 @@
       "outcome": "hit",
       "family": "perfect",
       "connector": "v.",
-      "expectLocator": "106 Tax Ct. Mem. Dec.",
+      "expectLocator": "106 Tax Ct. Mem. Dec. (CCH) 621",
       "why": "At least one real cite in reporter Tax Ct. Mem. Dec. (CCH). (Reporter coverage: Tax Ct. Mem. Dec. (CCH))",
       "sourceCite": "MICHAEL H. DUDEK AND BRENDA M. DUDEK v. COMMISSIONER OF INTERNAL RE…, 106 Tax Ct. Mem. Dec. (CCH) 621 (2013)"
     },
@@ -11968,7 +12032,7 @@
       "outcome": "hit",
       "family": "perfect",
       "connector": "v.",
-      "expectLocator": "85 T.C.M.",
+      "expectLocator": "85 T.C.M. (RIA) 1265",
       "why": "At least one real cite in reporter T.C.M. (RIA). (Reporter coverage: T.C.M. (RIA))",
       "sourceCite": "RUDOLPH H. BEAVER v. COMMISSIONER OF INTERNAL REVENUE, 85 T.C.M. (RIA) 1265 (2003)"
     },
@@ -12118,7 +12182,7 @@
       "outcome": "hit",
       "family": "perfect",
       "connector": "v.",
-      "expectLocator": "52 U.C.C. Rep. Serv. 2d",
+      "expectLocator": "52 U.C.C. Rep. Serv. 2d (West) 739",
       "why": "At least one real cite in reporter U.C.C. Rep. Serv. 2d (West). (Reporter coverage: U.C.C. Rep. Serv. 2d (West))",
       "sourceCite": "LOUIS FUSARO v. COMMISSIONER OF INTERNAL REVENUE, 52 U.C.C. Rep. Serv. 2d (West) 739 (2003)"
     },
@@ -12158,7 +12222,7 @@
       "outcome": "hit",
       "family": "perfect",
       "connector": "v.",
-      "expectLocator": "2020 U.S.P.Q.2d",
+      "expectLocator": "2020 U.S.P.Q.2d (BNA) 10419",
       "why": "At least one real cite in reporter U.S.P.Q.2d (BNA). (Reporter coverage: U.S.P.Q.2d (BNA))",
       "sourceCite": "Georgia v. Public Resource.Org, 2020 U.S.P.Q.2d (BNA) 10419 (2020)"
     },
@@ -12288,7 +12352,7 @@
       "outcome": "hit",
       "family": "perfect",
       "connector": "v.",
-      "expectLocator": "27 Wage & Hour Cas.2d",
+      "expectLocator": "27 Wage & Hour Cas.2d (BNA) 408",
       "why": "At least one real cite in reporter Wage & Hour Cas.2d (BNA). (Reporter coverage: Wage & Hour Cas.2d (BNA))",
       "sourceCite": "YOOSUN HAN v. EMORY UNIVERSITY., 27 Wage & Hour Cas.2d (BNA) 408 (2017)"
     },
@@ -12298,7 +12362,7 @@
       "outcome": "hit",
       "family": "perfect",
       "connector": "v.",
-      "expectLocator": "27 Wage & Hour Cas.",
+      "expectLocator": "27 Wage & Hour Cas. (BNA) 681",
       "why": "At least one real cite in reporter Wage & Hour Cas. (BNA). (Reporter coverage: Wage & Hour Cas. (BNA))",
       "sourceCite": "MILWAUKEE POLICE ASSOCIATION v. Edward A. FLYNN, 27 Wage & Hour Cas. (BNA) 681 (2017)"
     },
@@ -12308,7 +12372,7 @@
       "outcome": "hit",
       "family": "perfect",
       "connector": "v.",
-      "expectLocator": "27 Wage Hour & Leave Rep.",
+      "expectLocator": "27 Wage Hour & Leave Rep. (BNA) 614",
       "why": "At least one real cite in reporter Wage Hour & Leave Rep. (BNA). (Reporter coverage: Wage Hour & Leave Rep. (BNA))",
       "sourceCite": "Jose Arnulfo ARIAS v. Anthony RAIMONDO, 27 Wage Hour & Leave Rep. (BNA) 614 (2017)"
     },
@@ -12620,7 +12684,7 @@
       "connector": "v.",
       "expectLocator": "699 P.2d 1287",
       "why": "Real case 699 P.2d 1287. (Fully correct caption + locator + court/year.)",
-      "sourceCite": "Loughran v. SUPERIOR COURT OF MARICOPA, 699 P.2d 1287 (Alaska 1985)"
+      "sourceCite": "Loughran v. SUPERIOR COURT OF MARICOPA, 699 P.2d 1287 (Ariz. 1985)"
     },
     {
       "id": "SEED-AK-P",
@@ -12890,7 +12954,7 @@
       "connector": "v.",
       "expectLocator": "746 A.2d 236",
       "why": "Real case 746 A.2d 236. (Fully correct caption + locator + court/year.)",
-      "sourceCite": "Ives v. Nmtc, 746 A.2d 236 (Del. 1999)"
+      "sourceCite": "Ives v. Nmtc, 746 A.2d 236 (Conn. Super. Ct. 1999)"
     },
     {
       "id": "SEED-DE-N1-P",
@@ -12900,7 +12964,7 @@
       "connector": "v.",
       "expectLocator": "746 A.2d 228",
       "why": "Real case 746 A.2d 228. (Fully correct caption + locator + court/year.)",
-      "sourceCite": "Beach v. Jean, 746 A.2d 228 (Del. 1999)"
+      "sourceCite": "Beach v. Jean, 746 A.2d 228 (Conn. Super. Ct. 1999)"
     },
     {
       "id": "SEED-DE-P",
@@ -12990,7 +13054,7 @@
       "connector": "v.",
       "expectLocator": "91 Haw. 212",
       "why": "Real case 91 Haw. 212. (Fully correct caption + locator + court/year.)",
-      "sourceCite": "Desmond v. Administrative Director of the Courts, 91 Haw. 212 (Haw. 1998)"
+      "sourceCite": "Desmond v. Administrative Director of the Courts, 91 Haw. 212 (Haw. Ct. App. 1998)"
     },
     {
       "id": "SEED-HI-P",
@@ -13180,7 +13244,7 @@
       "connector": "v.",
       "expectLocator": "660 So. 2d 1187",
       "why": "Real case 660 So. 2d 1187. (Fully correct caption + locator + court/year.)",
-      "sourceCite": "Adams v. State, 660 So. 2d 1187 (La. 1995)"
+      "sourceCite": "Adams v. State, 660 So. 2d 1187 (Fla. 5th DCA 1995)"
     },
     {
       "id": "SEED-LA-N1-P",
@@ -13190,7 +13254,7 @@
       "connector": "v.",
       "expectLocator": "660 So. 2d 1187",
       "why": "Real case 660 So. 2d 1187. (Fully correct caption + locator + court/year.)",
-      "sourceCite": "Hyland v. State, 660 So. 2d 1187 (La. 1995)"
+      "sourceCite": "Hyland v. State, 660 So. 2d 1187 (Fla. 1st DCA 1995)"
     },
     {
       "id": "SEED-LA-P",
@@ -13300,7 +13364,7 @@
       "connector": "v.",
       "expectLocator": "784 A.2d 31",
       "why": "Real case 784 A.2d 31. (Fully correct caption + locator + court/year.)",
-      "sourceCite": "Hickman v. Carven, 784 A.2d 31 (Me. 2001)"
+      "sourceCite": "Hickman v. Carven, 784 A.2d 31 (Md. 2001)"
     },
     {
       "id": "SEED-ME-P",
@@ -13390,7 +13454,7 @@
       "connector": "v.",
       "expectLocator": "854 S.W.2d 370",
       "why": "Real case 854 S.W.2d 370. (Fully correct caption + locator + court/year.)",
-      "sourceCite": "Williams v. State, 854 S.W.2d 370 (Mo. 1993)"
+      "sourceCite": "Williams v. State, 854 S.W.2d 370 (Ark. Ct. App. 1993)"
     },
     {
       "id": "SEED-MO-N1-P",
@@ -13400,7 +13464,7 @@
       "connector": "v.",
       "expectLocator": "854 S.W.2d 368",
       "why": "Real case 854 S.W.2d 368. (Fully correct caption + locator + court/year.)",
-      "sourceCite": "General Agents Insurance Co. of America v. People's Bank & Trust Co., 854 S.W.2d 368 (Mo. 1993)"
+      "sourceCite": "General Agents Insurance Co. of America v. People's Bank & Trust Co., 854 S.W.2d 368 (Ark. Ct. App. 1993)"
     },
     {
       "id": "SEED-MO-V1",
@@ -13520,7 +13584,7 @@
       "connector": "v.",
       "expectLocator": "371 N.W.2d 317",
       "why": "Real case 371 N.W.2d 317. (Fully correct caption + locator + court/year.)",
-      "sourceCite": "State v. Knight, 371 N.W.2d 317 (N.D. 1985)"
+      "sourceCite": "State v. Knight, 371 N.W.2d 317 (Neb. 1985)"
     },
     {
       "id": "SEED-ND-N1-P",
@@ -13530,7 +13594,7 @@
       "connector": "v.",
       "expectLocator": "371 N.W.2d 313",
       "why": "Real case 371 N.W.2d 313. (Fully correct caption + locator + court/year.)",
-      "sourceCite": "State v. Battershaw, 371 N.W.2d 313 (N.D. 1985)"
+      "sourceCite": "State v. Battershaw, 371 N.W.2d 313 (Neb. 1985)"
     },
     {
       "id": "SEED-ND-P",
@@ -13620,7 +13684,7 @@
       "connector": "v.",
       "expectLocator": "142 N.J. Eq. 523",
       "why": "Real case 142 N.J. Eq. 523. (Fully correct caption + locator + court/year.)",
-      "sourceCite": "Tompkins v. Pryor, 142 N.J. Eq. 523 (N.J. 1948)"
+      "sourceCite": "Tompkins v. Pryor, 142 N.J. Eq. 523 (N.J. Ch. 1948)"
     },
     {
       "id": "SEED-NJ-N1-P",
@@ -13630,7 +13694,7 @@
       "connector": "v.",
       "expectLocator": "142 N.J. Super. 516",
       "why": "Real case 142 N.J. Super. 516. (Fully correct caption + locator + court/year.)",
-      "sourceCite": "Polshek v. Bergen Cty. Iron Works, 142 N.J. Super. 516 (N.J. 1976)"
+      "sourceCite": "Polshek v. Bergen Cty. Iron Works, 142 N.J. Super. 516 (N.J. Super. Ct. Ch. Div. 1976)"
     },
     {
       "id": "SEED-NJ-P",
@@ -13670,7 +13734,7 @@
       "connector": "v.",
       "expectLocator": "126 N.M. 426",
       "why": "Real case 126 N.M. 426. (Fully correct caption + locator + court/year.)",
-      "sourceCite": "State v. Ingram, 126 N.M. 426 (N.M. 1998)"
+      "sourceCite": "State v. Ingram, 126 N.M. 426 (N.M. Ct. App. 1998)"
     },
     {
       "id": "SEED-NM-P",
@@ -13820,7 +13884,7 @@
       "connector": "v.",
       "expectLocator": "914 P.2d 1060",
       "why": "Real case 914 P.2d 1060. (Fully correct caption + locator + court/year.)",
-      "sourceCite": "Warner v. Hillcrest Medical Center, 914 P.2d 1060 (Okla. 1995)"
+      "sourceCite": "Warner v. Hillcrest Medical Center, 914 P.2d 1060 (Okla. Civ. App. 1995)"
     },
     {
       "id": "SEED-OK-P",
@@ -14090,7 +14154,7 @@
       "connector": "v.",
       "expectLocator": "232 Utah Adv. Rep. 9",
       "why": "Real case 232 Utah Adv. Rep. 9. (Fully correct caption + locator + court/year.)",
-      "sourceCite": "City of Orem v. Henrie, 232 Utah Adv. Rep. 9 (Utah 1994)"
+      "sourceCite": "City of Orem v. Henrie, 232 Utah Adv. Rep. 9 (Utah Ct. App. 1994)"
     },
     {
       "id": "SEED-UT-N1-P",
@@ -14100,7 +14164,7 @@
       "connector": "v.",
       "expectLocator": "232 Utah Adv. Rep. 16",
       "why": "Real case 232 Utah Adv. Rep. 16. (Fully correct caption + locator + court/year.)",
-      "sourceCite": "Hill v. Hill, 232 Utah Adv. Rep. 16 (Utah 1994)"
+      "sourceCite": "Hill v. Hill, 232 Utah Adv. Rep. 16 (Utah Ct. App. 1994)"
     },
     {
       "id": "SEED-UT-P",
@@ -14348,9 +14412,9 @@
       "outcome": "hit_as_written",
       "family": "caption_trap",
       "connector": "v.",
-      "expectLocator": "11 Cal. App. 5th 614",
+      "expectLocator": "11 Cal. 4th 376",
       "why": "Toyota Motor Sales, U.S.A., Inc. must keep U.S.A. as brand. (U.S.A. in a corporate name is not the United States.)",
-      "sourceCite": "Penna v. Toyota Motor Sales, U.S.A., Inc., 11 Cal. App. 5th 614 (Cal. Ct. App. 2017)"
+      "sourceCite": "Penna v. Toyota Motor Sales, U.S.A., Inc., 11 Cal. 4th 376 (Cal. 1995)"
     },
     {
       "id": "TRICK-003",

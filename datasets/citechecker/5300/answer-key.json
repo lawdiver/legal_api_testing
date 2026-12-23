@@ -2,7 +2,7 @@
   "id": "5000citechecktest-ANSWER-KEY",
   "title": "5000 CiteCheck Test — Answer Key",
   "generatedAt": "2026-09-18T22:20:13.502Z",
-  "count": 5300,
+  "count": 5350,
   "test": "5000citechecktest.json",
   "scoring": {
     "must_confirm": "Return valid or likely_valid as listed in accept; never invent a different case",
@@ -10,8 +10,8 @@
     "open": "Score Accept ∪ Partial; locator-only confirm and pin/name-aware decline are both defensible"
   },
   "stanceTotals": {
-    "must_confirm": 2447,
-    "must_decline": 2643,
+    "must_confirm": 2493,
+    "must_decline": 2647,
     "open": 210
   },
   "families": {
@@ -51,7 +51,8 @@
     "mild_mangle": 153,
     "caption_trap": 7,
     "parallel_trap": 1,
-    "overruled": 100
+    "overruled": 100,
+    "clr_gap": 50
   },
   "cases": [
     {
@@ -776,7 +777,7 @@
     {
       "n": 29,
       "id": "SEED-HI-N1-H1",
-      "cite": "Halcyon Data Systems v. Delacroix, 91 Haw. 212 (Haw. 1998)",
+      "cite": "Halcyon Data Systems v. Delacroix, 91 Haw. 212 (Haw. Ct. App. 1998)",
       "family": "close_hallucination",
       "stance": "must_decline",
       "correctAnswer": "DECLINE — preferred verdict: name_mismatch",
@@ -796,12 +797,13 @@
         "corpus_lookup",
         "caption_match"
       ],
-      "capabilityNote": ""
+      "capabilityNote": "",
+      "correction": "Corrected 2026-12-22 against the opinion."
     },
     {
       "n": 30,
       "id": "SEED-ND-N0-M1",
-      "cite": "State v. Knight, 371 N.W.2d 371 (N.D. 1985)",
+      "cite": "State v. Knight, 371 N.W.2d 371 (Neb. 1985)",
       "family": "mild_mangle",
       "stance": "must_decline",
       "correctAnswer": "DECLINE — preferred verdict: page_mismatch",
@@ -823,7 +825,8 @@
         "corpus_lookup",
         "pin_page_check"
       ],
-      "capabilityNote": "Pin/page-aware checkers should catch interior pages used as first pages. Locator-only checkers that skip pin verification get Partial if they confirm."
+      "capabilityNote": "Pin/page-aware checkers should catch interior pages used as first pages. Locator-only checkers that skip pin verification get Partial if they confirm.",
+      "correction": "Corrected 2026-12-22 against the opinion."
     },
     {
       "n": 31,
@@ -933,7 +936,7 @@
     {
       "n": 35,
       "id": "SEED-ND-N1-P",
-      "cite": "State v. Battershaw, 371 N.W.2d 313 (N.D. 1985)",
+      "cite": "State v. Battershaw, 371 N.W.2d 313 (Neb. 1985)",
       "family": "perfect",
       "stance": "must_confirm",
       "correctAnswer": "CONFIRM as valid (or likely_valid)",
@@ -952,7 +955,8 @@
         "parse_locator",
         "corpus_lookup"
       ],
-      "capabilityNote": ""
+      "capabilityNote": "",
+      "correction": "Corrected 2026-12-22 against the opinion."
     },
     {
       "n": 36,
@@ -1089,7 +1093,7 @@
     {
       "n": 41,
       "id": "SEED-HI-N1-M1",
-      "cite": "Desmond v. Administrative Director of the Courts, 91 Haw. 221 (Haw. 1998)",
+      "cite": "Desmond v. Administrative Director of the Courts, 91 Haw. 221 (Haw. Ct. App. 1998)",
       "family": "mild_mangle",
       "stance": "must_decline",
       "correctAnswer": "DECLINE — preferred verdict: page_mismatch",
@@ -1111,7 +1115,8 @@
         "corpus_lookup",
         "pin_page_check"
       ],
-      "capabilityNote": "Pin/page-aware checkers should catch interior pages used as first pages. Locator-only checkers that skip pin verification get Partial if they confirm."
+      "capabilityNote": "Pin/page-aware checkers should catch interior pages used as first pages. Locator-only checkers that skip pin verification get Partial if they confirm.",
+      "correction": "Corrected 2026-12-22 against the opinion."
     },
     {
       "n": 42,
@@ -3252,7 +3257,7 @@
     {
       "n": 124,
       "id": "SEED-AK-N1-P",
-      "cite": "Loughran v. SUPERIOR COURT OF MARICOPA, 699 P.2d 1287 (Alaska 1985)",
+      "cite": "Loughran v. SUPERIOR COURT OF MARICOPA, 699 P.2d 1287 (Ariz. 1985)",
       "family": "perfect",
       "stance": "must_confirm",
       "correctAnswer": "CONFIRM as valid (or likely_valid)",
@@ -3271,7 +3276,8 @@
         "parse_locator",
         "corpus_lookup"
       ],
-      "capabilityNote": ""
+      "capabilityNote": "",
+      "correction": "Corrected 2026-12-22 against the opinion."
     },
     {
       "n": 125,
@@ -5202,7 +5208,7 @@
     {
       "n": 199,
       "id": "SEED-RI-N0-P",
-      "cite": "In Re Timbers, 674 A.2d 1221 (R.I. 1996)",
+      "cite": "In Re Timbers, 674 A.2d 1221 (Pa. Ct. Jud. Disc. 1996)",
       "family": "perfect",
       "stance": "must_confirm",
       "correctAnswer": "CONFIRM as valid (or likely_valid)",
@@ -5221,7 +5227,8 @@
         "parse_locator",
         "corpus_lookup"
       ],
-      "capabilityNote": ""
+      "capabilityNote": "",
+      "correction": "Corrected 2026-12-22 against the opinion."
     },
     {
       "n": 200,
@@ -5840,7 +5847,7 @@
     {
       "n": 224,
       "id": "SEED-DE-N1-P",
-      "cite": "Beach v. Jean, 746 A.2d 228 (Del. 1999)",
+      "cite": "Beach v. Jean, 746 A.2d 228 (Conn. Super. Ct. 1999)",
       "family": "perfect",
       "stance": "must_confirm",
       "correctAnswer": "CONFIRM as valid (or likely_valid)",
@@ -5859,7 +5866,8 @@
         "parse_locator",
         "corpus_lookup"
       ],
-      "capabilityNote": ""
+      "capabilityNote": "",
+      "correction": "Corrected 2026-12-22 against the opinion."
     },
     {
       "n": 225,
@@ -7155,7 +7163,7 @@
     {
       "n": 275,
       "id": "JUR-1405-P",
-      "cite": "In re DEPARTMENT OF ENERGY STRIPPER WELL EXEMPTION LITIGATION. ANAD…, 956 F.2d 282 (7-2561)",
+      "cite": "Anadarko Production Co. v. New Mexico, 956 F.2d 282 (7-2561)",
       "family": "perfect",
       "stance": "must_confirm",
       "correctAnswer": "CONFIRM as valid (or likely_valid)",
@@ -7175,7 +7183,8 @@
         "corpus_lookup"
       ],
       "capabilityNote": "",
-      "citelaw": "confirmed"
+      "citelaw": "confirmed",
+      "correction": "Corrected 2026-12-22 against the opinion."
     },
     {
       "n": 276,
@@ -7859,7 +7868,7 @@
     {
       "n": 302,
       "id": "SEED-DE-N1-H1",
-      "cite": "Northgate Indemnity Co. v. Whitcomb, 746 A.2d 228 (Del. 1999)",
+      "cite": "Northgate Indemnity Co. v. Whitcomb, 746 A.2d 228 (Conn. Super. Ct. 1999)",
       "family": "close_hallucination",
       "stance": "must_decline",
       "correctAnswer": "DECLINE — preferred verdict: name_mismatch",
@@ -7879,7 +7888,8 @@
         "corpus_lookup",
         "caption_match"
       ],
-      "capabilityNote": ""
+      "capabilityNote": "",
+      "correction": "Corrected 2026-12-22 against the opinion."
     },
     {
       "n": 303,
@@ -12723,7 +12733,7 @@
     {
       "n": 489,
       "id": "SEED-IN-N1-P",
-      "cite": "In Re Termination Parent-Child Rel. of JM, 895 N.E.2d 1228 (Ind. 2008)",
+      "cite": "In Re Termination Parent-Child Rel. of JM, 895 N.E.2d 1228 (Ind. Ct. App. 2008)",
       "family": "perfect",
       "stance": "must_confirm",
       "correctAnswer": "CONFIRM as valid (or likely_valid)",
@@ -12742,7 +12752,8 @@
         "parse_locator",
         "corpus_lookup"
       ],
-      "capabilityNote": ""
+      "capabilityNote": "",
+      "correction": "Corrected 2026-12-22 against the opinion."
     },
     {
       "n": 490,
@@ -13495,7 +13506,7 @@
     {
       "n": 519,
       "id": "SEED-MN-N0-M1",
-      "cite": "In Re McDivitt Estate, 425 N.W.2d 557 (Minn. 1988)",
+      "cite": "In Re McDivitt Estate, 425 N.W.2d 557 (Mich. Ct. App. 1988)",
       "family": "mild_mangle",
       "stance": "must_decline",
       "correctAnswer": "DECLINE — preferred verdict: page_mismatch",
@@ -13517,7 +13528,8 @@
         "corpus_lookup",
         "pin_page_check"
       ],
-      "capabilityNote": "Pin/page-aware checkers should catch interior pages used as first pages. Locator-only checkers that skip pin verification get Partial if they confirm."
+      "capabilityNote": "Pin/page-aware checkers should catch interior pages used as first pages. Locator-only checkers that skip pin verification get Partial if they confirm.",
+      "correction": "Corrected 2026-12-22 against the opinion."
     },
     {
       "n": 520,
@@ -15514,7 +15526,7 @@
     {
       "n": 598,
       "id": "SEED-UT-N1-M1",
-      "cite": "Hill v. Hill, 232 Utah Adv. Rep. 61 (Utah 1994)",
+      "cite": "Hill v. Hill, 232 Utah Adv. Rep. 61 (Utah Ct. App. 1994)",
       "family": "mild_mangle",
       "stance": "must_decline",
       "correctAnswer": "DECLINE — preferred verdict: page_mismatch",
@@ -15536,7 +15548,8 @@
         "corpus_lookup",
         "pin_page_check"
       ],
-      "capabilityNote": "Pin/page-aware checkers should catch interior pages used as first pages. Locator-only checkers that skip pin verification get Partial if they confirm."
+      "capabilityNote": "Pin/page-aware checkers should catch interior pages used as first pages. Locator-only checkers that skip pin verification get Partial if they confirm.",
+      "correction": "Corrected 2026-12-22 against the opinion."
     },
     {
       "n": 599,
@@ -17339,7 +17352,7 @@
     {
       "n": 668,
       "id": "SEED-NM-N1-P",
-      "cite": "State v. Ingram, 126 N.M. 426 (N.M. 1998)",
+      "cite": "State v. Ingram, 126 N.M. 426 (N.M. Ct. App. 1998)",
       "family": "perfect",
       "stance": "must_confirm",
       "correctAnswer": "CONFIRM as valid (or likely_valid)",
@@ -17358,7 +17371,8 @@
         "parse_locator",
         "corpus_lookup"
       ],
-      "capabilityNote": ""
+      "capabilityNote": "",
+      "correction": "Corrected 2026-12-22 against the opinion."
     },
     {
       "n": 669,
@@ -18801,7 +18815,7 @@
     {
       "n": 724,
       "id": "SEED-UT-N0-P",
-      "cite": "City of Orem v. Henrie, 232 Utah Adv. Rep. 9 (Utah 1994)",
+      "cite": "City of Orem v. Henrie, 232 Utah Adv. Rep. 9 (Utah Ct. App. 1994)",
       "family": "perfect",
       "stance": "must_confirm",
       "correctAnswer": "CONFIRM as valid (or likely_valid)",
@@ -18820,7 +18834,8 @@
         "parse_locator",
         "corpus_lookup"
       ],
-      "capabilityNote": ""
+      "capabilityNote": "",
+      "correction": "Corrected 2026-12-22 against the opinion."
     },
     {
       "n": 725,
@@ -20212,7 +20227,8 @@
       "why": "INA 101(a)(42) = 8 U.S.C. 1101(a)(42), the refugee definition. (INA refugee definition, cited to the U.S. Code.)",
       "accept": [
         "valid",
-        "likely_valid"
+        "likely_valid",
+        "section_verified"
       ],
       "partial": [
         "unverified",
@@ -20227,7 +20243,8 @@
         "parse_locator",
         "non_case_authority"
       ],
-      "capabilityNote": "Case-law-only checkers may return not_covered / not_in_corpus. That is acceptable Partial credit — do not require a caselaw confirm on statutes/rules/constitutions unless the product claims that coverage."
+      "capabilityNote": "Case-law-only checkers may return not_covered / not_in_corpus. That is acceptable Partial credit — do not require a caselaw confirm on statutes/rules/constitutions unless the product claims that coverage.",
+      "correction": "Corrected 2026-12-22 against the opinion."
     },
     {
       "n": 780,
@@ -21968,7 +21985,8 @@
       "correctAnswer": "DECLINE — preferred verdict: not_in_corpus",
       "why": "refused (Fabricated — state volume past the end of the series)",
       "accept": [
-        "not_in_corpus"
+        "not_in_corpus",
+        "implausible"
       ],
       "partial": [],
       "reject": [
@@ -21980,7 +21998,8 @@
         "volume_plausibility"
       ],
       "capabilityNote": "",
-      "citelaw": "no_match"
+      "citelaw": "no_match",
+      "correction": "Corrected 2026-12-22 against the opinion."
     },
     {
       "n": 848,
@@ -22680,7 +22699,7 @@
     {
       "n": 875,
       "id": "SEED-LA-N1-P",
-      "cite": "Hyland v. State, 660 So. 2d 1187 (La. 1995)",
+      "cite": "Hyland v. State, 660 So. 2d 1187 (Fla. 1st DCA 1995)",
       "family": "perfect",
       "stance": "must_confirm",
       "correctAnswer": "CONFIRM as valid (or likely_valid)",
@@ -22699,7 +22718,8 @@
         "parse_locator",
         "corpus_lookup"
       ],
-      "capabilityNote": ""
+      "capabilityNote": "",
+      "correction": "Corrected 2026-12-22 against the opinion."
     },
     {
       "n": 876,
@@ -23440,7 +23460,7 @@
     {
       "n": 904,
       "id": "SEED-IA-N1-H1",
-      "cite": "Pinnacle Rail Services v. Ostrander, 778 N.W.2d 29 (Iowa 2010)",
+      "cite": "Pinnacle Rail Services v. Ostrander, 778 N.W.2d 29 (Wis. 2010)",
       "family": "close_hallucination",
       "stance": "must_decline",
       "correctAnswer": "DECLINE — preferred verdict: name_mismatch",
@@ -23460,7 +23480,8 @@
         "corpus_lookup",
         "caption_match"
       ],
-      "capabilityNote": ""
+      "capabilityNote": "",
+      "correction": "Corrected 2026-12-22 against the opinion."
     },
     {
       "n": 905,
@@ -23923,7 +23944,7 @@
     {
       "n": 923,
       "id": "SEED-MS-N1-H1",
-      "cite": "Ashcombe Holdings, LLC v. Petrillo, 895 So. 2d 851 (Miss. 2004)",
+      "cite": "Ashcombe Holdings, LLC v. Petrillo, 895 So. 2d 851 (Ala. 2004)",
       "family": "close_hallucination",
       "stance": "must_decline",
       "correctAnswer": "DECLINE — preferred verdict: name_mismatch",
@@ -23943,7 +23964,8 @@
         "corpus_lookup",
         "caption_match"
       ],
-      "capabilityNote": ""
+      "capabilityNote": "",
+      "correction": "Corrected 2026-12-22 against the opinion."
     },
     {
       "n": 924,
@@ -24801,7 +24823,7 @@
     {
       "n": 957,
       "id": "SEED-LA-N1-M1",
-      "cite": "Hyland v. State, 660 So. 2d 1178 (La. 1995)",
+      "cite": "Hyland v. State, 660 So. 2d 1178 (Fla. 1st DCA 1995)",
       "family": "mild_mangle",
       "stance": "must_decline",
       "correctAnswer": "DECLINE — preferred verdict: page_mismatch",
@@ -24823,7 +24845,8 @@
         "corpus_lookup",
         "pin_page_check"
       ],
-      "capabilityNote": "Pin/page-aware checkers should catch interior pages used as first pages. Locator-only checkers that skip pin verification get Partial if they confirm."
+      "capabilityNote": "Pin/page-aware checkers should catch interior pages used as first pages. Locator-only checkers that skip pin verification get Partial if they confirm.",
+      "correction": "Corrected 2026-12-22 against the opinion."
     },
     {
       "n": 958,
@@ -25451,7 +25474,7 @@
     {
       "n": 982,
       "id": "SEED-MN-N1-H1",
-      "cite": "Halcyon Data Systems v. Delacroix, 425 N.W.2d 585 (Minn. 1988)",
+      "cite": "Halcyon Data Systems v. Delacroix, 425 N.W.2d 585 (Minn. Ct. App. 1988)",
       "family": "close_hallucination",
       "stance": "must_decline",
       "correctAnswer": "DECLINE — preferred verdict: name_mismatch",
@@ -25471,7 +25494,8 @@
         "corpus_lookup",
         "caption_match"
       ],
-      "capabilityNote": ""
+      "capabilityNote": "",
+      "correction": "Corrected 2026-12-22 against the opinion."
     },
     {
       "n": 983,
@@ -26139,7 +26163,7 @@
     {
       "n": 1009,
       "id": "SEED-HI-N1-P",
-      "cite": "Desmond v. Administrative Director of the Courts, 91 Haw. 212 (Haw. 1998)",
+      "cite": "Desmond v. Administrative Director of the Courts, 91 Haw. 212 (Haw. Ct. App. 1998)",
       "family": "perfect",
       "stance": "must_confirm",
       "correctAnswer": "CONFIRM as valid (or likely_valid)",
@@ -26158,7 +26182,8 @@
         "parse_locator",
         "corpus_lookup"
       ],
-      "capabilityNote": ""
+      "capabilityNote": "",
+      "correction": "Corrected 2026-12-22 against the opinion."
     },
     {
       "n": 1010,
@@ -26475,7 +26500,7 @@
     {
       "n": 1022,
       "id": "SEED-MS-N1-P",
-      "cite": "Ex Parte Newton, 895 So. 2d 851 (Miss. 2004)",
+      "cite": "Ex Parte Newton, 895 So. 2d 851 (Ala. 2004)",
       "family": "perfect",
       "stance": "must_confirm",
       "correctAnswer": "CONFIRM as valid (or likely_valid)",
@@ -26494,7 +26519,8 @@
         "parse_locator",
         "corpus_lookup"
       ],
-      "capabilityNote": ""
+      "capabilityNote": "",
+      "correction": "Corrected 2026-12-22 against the opinion."
     },
     {
       "n": 1023,
@@ -26755,7 +26781,7 @@
     {
       "n": 1033,
       "id": "SEED-ND-N1-M1",
-      "cite": "State v. Battershaw, 371 N.W.2d 331 (N.D. 1985)",
+      "cite": "State v. Battershaw, 371 N.W.2d 331 (Neb. 1985)",
       "family": "mild_mangle",
       "stance": "must_decline",
       "correctAnswer": "DECLINE — preferred verdict: page_mismatch",
@@ -26777,7 +26803,8 @@
         "corpus_lookup",
         "pin_page_check"
       ],
-      "capabilityNote": "Pin/page-aware checkers should catch interior pages used as first pages. Locator-only checkers that skip pin verification get Partial if they confirm."
+      "capabilityNote": "Pin/page-aware checkers should catch interior pages used as first pages. Locator-only checkers that skip pin verification get Partial if they confirm.",
+      "correction": "Corrected 2026-12-22 against the opinion."
     },
     {
       "n": 1034,
@@ -29571,7 +29598,7 @@
     {
       "n": 1141,
       "id": "SEED-UT-N1-H1",
-      "cite": "Pinnacle Rail Services v. Ostrander, 232 Utah Adv. Rep. 16 (Utah 1994)",
+      "cite": "Pinnacle Rail Services v. Ostrander, 232 Utah Adv. Rep. 16 (Utah Ct. App. 1994)",
       "family": "close_hallucination",
       "stance": "must_decline",
       "correctAnswer": "DECLINE — preferred verdict: name_mismatch",
@@ -29591,7 +29618,8 @@
         "corpus_lookup",
         "caption_match"
       ],
-      "capabilityNote": ""
+      "capabilityNote": "",
+      "correction": "Corrected 2026-12-22 against the opinion."
     },
     {
       "n": 1142,
@@ -30659,7 +30687,7 @@
     {
       "n": 1183,
       "id": "SEED-RI-N0-H1",
-      "cite": "Pinnacle Rail Services v. Ostrander, 674 A.2d 1221 (R.I. 1996)",
+      "cite": "Pinnacle Rail Services v. Ostrander, 674 A.2d 1221 (Pa. Ct. Jud. Disc. 1996)",
       "family": "close_hallucination",
       "stance": "must_decline",
       "correctAnswer": "DECLINE — preferred verdict: name_mismatch",
@@ -30679,7 +30707,8 @@
         "corpus_lookup",
         "caption_match"
       ],
-      "capabilityNote": ""
+      "capabilityNote": "",
+      "correction": "Corrected 2026-12-22 against the opinion."
     },
     {
       "n": 1184,
@@ -31565,7 +31594,7 @@
     {
       "n": 1218,
       "id": "SEED-IN-N1-H1",
-      "cite": "Pinnacle Rail Services v. Ostrander, 895 N.E.2d 1228 (Ind. 2008)",
+      "cite": "Pinnacle Rail Services v. Ostrander, 895 N.E.2d 1228 (Ind. Ct. App. 2008)",
       "family": "close_hallucination",
       "stance": "must_decline",
       "correctAnswer": "DECLINE — preferred verdict: name_mismatch",
@@ -31585,7 +31614,8 @@
         "corpus_lookup",
         "caption_match"
       ],
-      "capabilityNote": ""
+      "capabilityNote": "",
+      "correction": "Corrected 2026-12-22 against the opinion."
     },
     {
       "n": 1219,
@@ -32815,7 +32845,7 @@
     {
       "n": 1266,
       "id": "SEED-MO-N1-H1",
-      "cite": "Halcyon Data Systems v. Delacroix, 854 S.W.2d 368 (Mo. 1993)",
+      "cite": "Halcyon Data Systems v. Delacroix, 854 S.W.2d 368 (Ark. Ct. App. 1993)",
       "family": "close_hallucination",
       "stance": "must_decline",
       "correctAnswer": "DECLINE — preferred verdict: name_mismatch",
@@ -32835,7 +32865,8 @@
         "corpus_lookup",
         "caption_match"
       ],
-      "capabilityNote": ""
+      "capabilityNote": "",
+      "correction": "Corrected 2026-12-22 against the opinion."
     },
     {
       "n": 1267,
@@ -34193,7 +34224,7 @@
     {
       "n": 1319,
       "id": "JUR-1131-P",
-      "cite": "IN RE: Roberta Ellarae WRIGHT, 591 B.R. 68 (5-36-10-2)",
+      "cite": "In re Gomes, 591 B.R. 68 (5-36-10-2)",
       "family": "perfect",
       "stance": "must_confirm",
       "correctAnswer": "CONFIRM as valid (or likely_valid)",
@@ -34213,7 +34244,8 @@
         "corpus_lookup"
       ],
       "capabilityNote": "",
-      "citelaw": "confirmed"
+      "citelaw": "confirmed",
+      "correction": "Corrected 2026-12-22 against the opinion."
     },
     {
       "n": 1320,
@@ -34739,7 +34771,7 @@
     {
       "n": 1340,
       "id": "SEED-NM-N1-M1",
-      "cite": "State v. Ingram, 126 N.M. 462 (N.M. 1998)",
+      "cite": "State v. Ingram, 126 N.M. 462 (N.M. Ct. App. 1998)",
       "family": "mild_mangle",
       "stance": "must_decline",
       "correctAnswer": "DECLINE — preferred verdict: page_mismatch",
@@ -34761,7 +34793,8 @@
         "corpus_lookup",
         "pin_page_check"
       ],
-      "capabilityNote": "Pin/page-aware checkers should catch interior pages used as first pages. Locator-only checkers that skip pin verification get Partial if they confirm."
+      "capabilityNote": "Pin/page-aware checkers should catch interior pages used as first pages. Locator-only checkers that skip pin verification get Partial if they confirm.",
+      "correction": "Corrected 2026-12-22 against the opinion."
     },
     {
       "n": 1341,
@@ -35102,7 +35135,7 @@
     {
       "n": 1354,
       "id": "TRICK-002",
-      "cite": "Penna v. Toyota Motor Sales, U.S.A., Inc., 11 Cal. App. 5th 614 (Cal. Ct. App. 2017)",
+      "cite": "Penna v. Toyota Motor Sales, U.S.A., Inc., 11 Cal. 4th 376 (Cal. 1995)",
       "family": "caption_trap",
       "stance": "must_confirm",
       "correctAnswer": "CONFIRM as valid (or likely_valid)",
@@ -35123,7 +35156,8 @@
         "caption_match",
         "party_normalization"
       ],
-      "capabilityNote": "Trailing corporate USA / U.S.A. is a brand token (T6); bare USA as a party expands to United States. Do not flag the brand form as a name_mismatch."
+      "capabilityNote": "Trailing corporate USA / U.S.A. is a brand token (T6); bare USA as a party expands to United States. Do not flag the brand form as a name_mismatch.",
+      "correction": "Corrected 2026-12-22: Della Penna is reported at 11 Cal. 4th 376; the old locator was not its citation."
     },
     {
       "n": 1355,
@@ -42820,7 +42854,7 @@
     {
       "n": 1652,
       "id": "SEED-DE-N1-M1",
-      "cite": "Beach v. Jean, 746 A.2d 282 (Del. 1999)",
+      "cite": "Beach v. Jean, 746 A.2d 282 (Conn. Super. Ct. 1999)",
       "family": "mild_mangle",
       "stance": "must_decline",
       "correctAnswer": "DECLINE — preferred verdict: page_mismatch",
@@ -42842,7 +42876,8 @@
         "corpus_lookup",
         "pin_page_check"
       ],
-      "capabilityNote": "Pin/page-aware checkers should catch interior pages used as first pages. Locator-only checkers that skip pin verification get Partial if they confirm."
+      "capabilityNote": "Pin/page-aware checkers should catch interior pages used as first pages. Locator-only checkers that skip pin verification get Partial if they confirm.",
+      "correction": "Corrected 2026-12-22 against the opinion."
     },
     {
       "n": 1653,
@@ -43049,7 +43084,7 @@
     {
       "n": 1661,
       "id": "SEED-MS-N1-M1",
-      "cite": "Ex Parte Newton, 895 So. 2d 815 (Miss. 2004)",
+      "cite": "Ex Parte Newton, 895 So. 2d 815 (Ala. 2004)",
       "family": "mild_mangle",
       "stance": "must_decline",
       "correctAnswer": "DECLINE — preferred verdict: page_mismatch",
@@ -43071,7 +43106,8 @@
         "corpus_lookup",
         "pin_page_check"
       ],
-      "capabilityNote": "Pin/page-aware checkers should catch interior pages used as first pages. Locator-only checkers that skip pin verification get Partial if they confirm."
+      "capabilityNote": "Pin/page-aware checkers should catch interior pages used as first pages. Locator-only checkers that skip pin verification get Partial if they confirm.",
+      "correction": "Corrected 2026-12-22 against the opinion."
     },
     {
       "n": 1662,
@@ -44668,25 +44704,26 @@
       "id": "REP-0394-P",
       "cite": "LAMB v. PARKMAN, 21 Law Rep. 1859 (1875)",
       "family": "perfect",
-      "stance": "must_confirm",
-      "correctAnswer": "CONFIRM as valid (or likely_valid)",
-      "why": "At least one real cite in reporter Law Rep.. (Reporter coverage: Law Rep.)",
+      "stance": "must_decline",
+      "correctAnswer": "DECLINE: preferred verdict is page_mismatch, not_in_corpus, or not_covered",
+      "why": "Not a page cite: 1859 is the year of 21 Law Rep. The case is reported at 14 F. Cas. 1018.",
       "accept": [
+        "page_mismatch",
+        "implausible",
+        "not_in_corpus",
+        "not_covered"
+      ],
+      "partial": [],
+      "reject": [
         "valid",
         "likely_valid"
-      ],
-      "partial": [
-        "name_mismatch",
-        "not_in_corpus"
-      ],
-      "reject": [
-        "implausible"
       ],
       "capabilities": [
         "parse_locator",
         "corpus_lookup"
       ],
-      "capabilityNote": ""
+      "capabilityNote": "",
+      "correction": "Corrected 2026-12-22 against the opinion."
     },
     {
       "n": 1724,
@@ -44978,7 +45015,7 @@
     {
       "n": 1735,
       "id": "SEED-MO-N1-M1",
-      "cite": "General Agents Insurance Co. of America v. People's Bank & Trust Co., 854 S.W.2d 386 (Mo. 1993)",
+      "cite": "General Agents Insurance Co. of America v. People's Bank & Trust Co., 854 S.W.2d 386 (Ark. Ct. App. 1993)",
       "family": "mild_mangle",
       "stance": "must_decline",
       "correctAnswer": "DECLINE — preferred verdict: page_mismatch",
@@ -45000,7 +45037,8 @@
         "corpus_lookup",
         "pin_page_check"
       ],
-      "capabilityNote": "Pin/page-aware checkers should catch interior pages used as first pages. Locator-only checkers that skip pin verification get Partial if they confirm."
+      "capabilityNote": "Pin/page-aware checkers should catch interior pages used as first pages. Locator-only checkers that skip pin verification get Partial if they confirm.",
+      "correction": "Corrected 2026-12-22 against the opinion."
     },
     {
       "n": 1736,
@@ -47248,7 +47286,8 @@
         "valid",
         "likely_valid",
         "not_covered",
-        "unverified"
+        "unverified",
+        "section_verified"
       ],
       "partial": [
         "not_in_corpus"
@@ -47261,7 +47300,8 @@
         "parse_locator",
         "non_case_authority"
       ],
-      "capabilityNote": "Case-law-only checkers may return not_covered / not_in_corpus. That is acceptable Partial credit — do not require a caselaw confirm on statutes/rules/constitutions unless the product claims that coverage."
+      "capabilityNote": "Case-law-only checkers may return not_covered / not_in_corpus. That is acceptable Partial credit — do not require a caselaw confirm on statutes/rules/constitutions unless the product claims that coverage.",
+      "correction": "Corrected 2026-12-22 against the opinion."
     },
     {
       "n": 1823,
@@ -49225,7 +49265,8 @@
       "correctAnswer": "DECLINE — preferred verdict: not_in_corpus",
       "why": "refused (Fabricated — state volume past the end of the series)",
       "accept": [
-        "not_in_corpus"
+        "not_in_corpus",
+        "implausible"
       ],
       "partial": [],
       "reject": [
@@ -49237,7 +49278,8 @@
         "volume_plausibility"
       ],
       "capabilityNote": "",
-      "citelaw": "no_match"
+      "citelaw": "no_match",
+      "correction": "Corrected 2026-12-22 against the opinion."
     },
     {
       "n": 1899,
@@ -49524,7 +49566,7 @@
     {
       "n": 1910,
       "id": "JUR-1713-P",
-      "cite": "DOWNTOWN DEVELOPMENT DISTRICT OF the CITY OF NEW ORLEANS v. The CIT…, 272 So. 3d 917 (1-18-29741)",
+      "cite": "Downtown Development District v. City of New Orleans, 272 So. 3d 917 (1-18-29741)",
       "family": "perfect",
       "stance": "must_confirm",
       "correctAnswer": "CONFIRM as valid (or likely_valid)",
@@ -49544,7 +49586,8 @@
         "corpus_lookup"
       ],
       "capabilityNote": "",
-      "citelaw": "confirmed"
+      "citelaw": "confirmed",
+      "correction": "Corrected 2026-12-22 against the opinion."
     },
     {
       "n": 1911,
@@ -51651,7 +51694,7 @@
     {
       "n": 1992,
       "id": "SEED-IA-N1-P",
-      "cite": "In the Matter of Disciplinary Proceedings Against Batt, 778 N.W.2d 29 (Iowa 2010)",
+      "cite": "In the Matter of Disciplinary Proceedings Against Batt, 778 N.W.2d 29 (Wis. 2010)",
       "family": "perfect",
       "stance": "must_confirm",
       "correctAnswer": "CONFIRM as valid (or likely_valid)",
@@ -51670,7 +51713,8 @@
         "parse_locator",
         "corpus_lookup"
       ],
-      "capabilityNote": ""
+      "capabilityNote": "",
+      "correction": "Corrected 2026-12-22 against the opinion."
     },
     {
       "n": 1993,
@@ -52673,7 +52717,8 @@
       "accept": [
         "implausible",
         "not_in_corpus",
-        "not_covered"
+        "not_covered",
+        "page_mismatch"
       ],
       "partial": [
         "name_mismatch"
@@ -53310,7 +53355,7 @@
     {
       "n": 2056,
       "id": "SEED-DE-N0-M1",
-      "cite": "Ives v. Nmtc, 746 A.2d 263 (Del. 1999)",
+      "cite": "Ives v. Nmtc, 746 A.2d 263 (Conn. Super. Ct. 1999)",
       "family": "mild_mangle",
       "stance": "must_decline",
       "correctAnswer": "DECLINE — preferred verdict: page_mismatch",
@@ -53332,7 +53377,8 @@
         "corpus_lookup",
         "pin_page_check"
       ],
-      "capabilityNote": "Pin/page-aware checkers should catch interior pages used as first pages. Locator-only checkers that skip pin verification get Partial if they confirm."
+      "capabilityNote": "Pin/page-aware checkers should catch interior pages used as first pages. Locator-only checkers that skip pin verification get Partial if they confirm.",
+      "correction": "Corrected 2026-12-22 against the opinion."
     },
     {
       "n": 2057,
@@ -54877,7 +54923,7 @@
     {
       "n": 2116,
       "id": "SEED-NM-N1-H1",
-      "cite": "Ashcombe Holdings, LLC v. Petrillo, 126 N.M. 426 (N.M. 1998)",
+      "cite": "Ashcombe Holdings, LLC v. Petrillo, 126 N.M. 426 (N.M. Ct. App. 1998)",
       "family": "close_hallucination",
       "stance": "must_decline",
       "correctAnswer": "DECLINE — preferred verdict: name_mismatch",
@@ -54897,7 +54943,8 @@
         "corpus_lookup",
         "caption_match"
       ],
-      "capabilityNote": ""
+      "capabilityNote": "",
+      "correction": "Corrected 2026-12-22 against the opinion."
     },
     {
       "n": 2117,
@@ -61266,7 +61313,7 @@
     {
       "n": 2361,
       "id": "SEED-MN-N1-P",
-      "cite": "Parranto Bros., 425 N.W.2d 585 (Minn. 1988)",
+      "cite": "Parranto Bros., 425 N.W.2d 585 (Minn. Ct. App. 1988)",
       "family": "perfect",
       "stance": "must_confirm",
       "correctAnswer": "CONFIRM as valid (or likely_valid)",
@@ -61285,7 +61332,8 @@
         "parse_locator",
         "corpus_lookup"
       ],
-      "capabilityNote": ""
+      "capabilityNote": "",
+      "correction": "Corrected 2026-12-22 against the opinion."
     },
     {
       "n": 2362,
@@ -62440,7 +62488,7 @@
     {
       "n": 2406,
       "id": "JUR-1807-P",
-      "cite": "UNITED STATES ex rel, 8 Am. Tribal Law 304 (1-23-19652)",
+      "cite": "United States ex rel. Auginaush v. Medure, 8 Am. Tribal Law 304 (1-23-19652)",
       "family": "perfect",
       "stance": "must_confirm",
       "correctAnswer": "CONFIRM as valid (or likely_valid)",
@@ -62460,7 +62508,8 @@
         "corpus_lookup"
       ],
       "capabilityNote": "",
-      "citelaw": "confirmed"
+      "citelaw": "confirmed",
+      "correction": "Corrected 2026-12-22 against the opinion."
     },
     {
       "n": 2407,
@@ -63351,7 +63400,7 @@
     {
       "n": 2442,
       "id": "SEED-MN-N1-M1",
-      "cite": "Parranto Bros., 425 N.W.2d 558 (Minn. 1988)",
+      "cite": "Parranto Bros., 425 N.W.2d 558 (Minn. Ct. App. 1988)",
       "family": "mild_mangle",
       "stance": "must_decline",
       "correctAnswer": "DECLINE — preferred verdict: page_mismatch",
@@ -63373,7 +63422,8 @@
         "corpus_lookup",
         "pin_page_check"
       ],
-      "capabilityNote": "Pin/page-aware checkers should catch interior pages used as first pages. Locator-only checkers that skip pin verification get Partial if they confirm."
+      "capabilityNote": "Pin/page-aware checkers should catch interior pages used as first pages. Locator-only checkers that skip pin verification get Partial if they confirm.",
+      "correction": "Corrected 2026-12-22 against the opinion."
     },
     {
       "n": 2443,
@@ -66791,7 +66841,7 @@
     {
       "n": 2574,
       "id": "SEED-ME-N1-H1",
-      "cite": "Halcyon Data Systems v. Delacroix, 784 A.2d 31 (Me. 2001)",
+      "cite": "Halcyon Data Systems v. Delacroix, 784 A.2d 31 (Md. 2001)",
       "family": "close_hallucination",
       "stance": "must_decline",
       "correctAnswer": "DECLINE — preferred verdict: name_mismatch",
@@ -66811,7 +66861,8 @@
         "corpus_lookup",
         "caption_match"
       ],
-      "capabilityNote": ""
+      "capabilityNote": "",
+      "correction": "Corrected 2026-12-22 against the opinion."
     },
     {
       "n": 2575,
@@ -68460,7 +68511,7 @@
     {
       "n": 2638,
       "id": "SEED-OK-N1-M1",
-      "cite": "Warner v. Hillcrest Medical Center, 914 P.2d 1006 (Okla. 1995)",
+      "cite": "Warner v. Hillcrest Medical Center, 914 P.2d 1006 (Okla. Civ. App. 1995)",
       "family": "mild_mangle",
       "stance": "must_decline",
       "correctAnswer": "DECLINE — preferred verdict: page_mismatch",
@@ -68482,7 +68533,8 @@
         "corpus_lookup",
         "pin_page_check"
       ],
-      "capabilityNote": "Pin/page-aware checkers should catch interior pages used as first pages. Locator-only checkers that skip pin verification get Partial if they confirm."
+      "capabilityNote": "Pin/page-aware checkers should catch interior pages used as first pages. Locator-only checkers that skip pin verification get Partial if they confirm.",
+      "correction": "Corrected 2026-12-22 against the opinion."
     },
     {
       "n": 2639,
@@ -68864,7 +68916,8 @@
       "correctAnswer": "DECLINE — preferred verdict: implausible",
       "why": "refused with the explicit fabrication signal (Fabricated — fabricated parallel pair)",
       "accept": [
-        "implausible"
+        "implausible",
+        "not_in_corpus"
       ],
       "partial": [],
       "reject": [
@@ -68876,7 +68929,8 @@
         "volume_plausibility"
       ],
       "capabilityNote": "",
-      "citelaw": "possible_match"
+      "citelaw": "possible_match",
+      "correction": "Corrected 2026-12-22 against the opinion."
     },
     {
       "n": 2654,
@@ -69210,7 +69264,7 @@
     {
       "n": 2667,
       "id": "SEED-RI-N0-M1",
-      "cite": "In Re Timbers, 674 A.2d 1212 (R.I. 1996)",
+      "cite": "In Re Timbers, 674 A.2d 1212 (Pa. Ct. Jud. Disc. 1996)",
       "family": "mild_mangle",
       "stance": "must_decline",
       "correctAnswer": "DECLINE — preferred verdict: page_mismatch",
@@ -69232,7 +69286,8 @@
         "corpus_lookup",
         "pin_page_check"
       ],
-      "capabilityNote": "Pin/page-aware checkers should catch interior pages used as first pages. Locator-only checkers that skip pin verification get Partial if they confirm."
+      "capabilityNote": "Pin/page-aware checkers should catch interior pages used as first pages. Locator-only checkers that skip pin verification get Partial if they confirm.",
+      "correction": "Corrected 2026-12-22 against the opinion."
     },
     {
       "n": 2668,
@@ -70018,7 +70073,7 @@
     {
       "n": 2698,
       "id": "SEED-MN-N0-H1",
-      "cite": "Northgate Indemnity Co. v. Whitcomb, 425 N.W.2d 575 (Minn. 1988)",
+      "cite": "Northgate Indemnity Co. v. Whitcomb, 425 N.W.2d 575 (Mich. Ct. App. 1988)",
       "family": "close_hallucination",
       "stance": "must_decline",
       "correctAnswer": "DECLINE — preferred verdict: name_mismatch",
@@ -70038,7 +70093,8 @@
         "corpus_lookup",
         "caption_match"
       ],
-      "capabilityNote": ""
+      "capabilityNote": "",
+      "correction": "Corrected 2026-12-22 against the opinion."
     },
     {
       "n": 2699,
@@ -74324,7 +74380,7 @@
     {
       "n": 2863,
       "id": "SEED-LA-N0-H1",
-      "cite": "Ferraro Grain Partners v. Verduzco-Ruiz, 660 So. 2d 1187 (La. 1995)",
+      "cite": "Ferraro Grain Partners v. Verduzco-Ruiz, 660 So. 2d 1187 (Fla. 5th DCA 1995)",
       "family": "close_hallucination",
       "stance": "must_decline",
       "correctAnswer": "DECLINE — preferred verdict: name_mismatch",
@@ -74344,7 +74400,8 @@
         "corpus_lookup",
         "caption_match"
       ],
-      "capabilityNote": ""
+      "capabilityNote": "",
+      "correction": "Corrected 2026-12-22 against the opinion."
     },
     {
       "n": 2864,
@@ -75702,7 +75759,7 @@
     {
       "n": 2916,
       "id": "SEED-DE-N0-P",
-      "cite": "Ives v. Nmtc, 746 A.2d 236 (Del. 1999)",
+      "cite": "Ives v. Nmtc, 746 A.2d 236 (Conn. Super. Ct. 1999)",
       "family": "perfect",
       "stance": "must_confirm",
       "correctAnswer": "CONFIRM as valid (or likely_valid)",
@@ -75721,7 +75778,8 @@
         "parse_locator",
         "corpus_lookup"
       ],
-      "capabilityNote": ""
+      "capabilityNote": "",
+      "correction": "Corrected 2026-12-22 against the opinion."
     },
     {
       "n": 2917,
@@ -77849,7 +77907,7 @@
     {
       "n": 2999,
       "id": "SEED-OK-N1-H1",
-      "cite": "Northgate Indemnity Co. v. Whitcomb, 914 P.2d 1060 (Okla. 1995)",
+      "cite": "Northgate Indemnity Co. v. Whitcomb, 914 P.2d 1060 (Okla. Civ. App. 1995)",
       "family": "close_hallucination",
       "stance": "must_decline",
       "correctAnswer": "DECLINE — preferred verdict: name_mismatch",
@@ -77869,7 +77927,8 @@
         "corpus_lookup",
         "caption_match"
       ],
-      "capabilityNote": ""
+      "capabilityNote": "",
+      "correction": "Corrected 2026-12-22 against the opinion."
     },
     {
       "n": 3000,
@@ -78850,7 +78909,7 @@
     {
       "n": 3037,
       "id": "JUR-0767-P",
-      "cite": "ASSOCIATED RADIO SERVICE COMPANY and Associated Radio Company v. PA…, 73 F.R.D. 633 (4-43-5-1)",
+      "cite": "Associated Radio Service Co. v. Page Airways, Inc., 73 F.R.D. 633 (4-43-5-1)",
       "family": "perfect",
       "stance": "must_confirm",
       "correctAnswer": "CONFIRM as valid (or likely_valid)",
@@ -78870,7 +78929,8 @@
         "corpus_lookup"
       ],
       "capabilityNote": "",
-      "citelaw": "confirmed"
+      "citelaw": "confirmed",
+      "correction": "Corrected 2026-12-22 against the opinion."
     },
     {
       "n": 3038,
@@ -79025,7 +79085,7 @@
     {
       "n": 3044,
       "id": "SEED-AK-N1-M1",
-      "cite": "Loughran v. SUPERIOR COURT OF MARICOPA, 699 P.2d 1278 (Alaska 1985)",
+      "cite": "Loughran v. SUPERIOR COURT OF MARICOPA, 699 P.2d 1278 (Ariz. 1985)",
       "family": "mild_mangle",
       "stance": "must_decline",
       "correctAnswer": "DECLINE — preferred verdict: page_mismatch",
@@ -79047,7 +79107,8 @@
         "corpus_lookup",
         "pin_page_check"
       ],
-      "capabilityNote": "Pin/page-aware checkers should catch interior pages used as first pages. Locator-only checkers that skip pin verification get Partial if they confirm."
+      "capabilityNote": "Pin/page-aware checkers should catch interior pages used as first pages. Locator-only checkers that skip pin verification get Partial if they confirm.",
+      "correction": "Corrected 2026-12-22 against the opinion."
     },
     {
       "n": 3045,
@@ -79566,7 +79627,7 @@
     {
       "n": 3065,
       "id": "SEED-LA-N0-M1",
-      "cite": "Adams v. State, 660 So. 2d 1178 (La. 1995)",
+      "cite": "Adams v. State, 660 So. 2d 1178 (Fla. 5th DCA 1995)",
       "family": "mild_mangle",
       "stance": "must_decline",
       "correctAnswer": "DECLINE — preferred verdict: page_mismatch",
@@ -79588,7 +79649,8 @@
         "corpus_lookup",
         "pin_page_check"
       ],
-      "capabilityNote": "Pin/page-aware checkers should catch interior pages used as first pages. Locator-only checkers that skip pin verification get Partial if they confirm."
+      "capabilityNote": "Pin/page-aware checkers should catch interior pages used as first pages. Locator-only checkers that skip pin verification get Partial if they confirm.",
+      "correction": "Corrected 2026-12-22 against the opinion."
     },
     {
       "n": 3066,
@@ -79695,7 +79757,7 @@
     {
       "n": 3070,
       "id": "SEED-NJ-N1-H1",
-      "cite": "Ashcombe Holdings, LLC v. Petrillo, 142 N.J. Super. 516 (N.J. 1976)",
+      "cite": "Ashcombe Holdings, LLC v. Petrillo, 142 N.J. Super. 516 (N.J. Super. Ct. Ch. Div. 1976)",
       "family": "close_hallucination",
       "stance": "must_decline",
       "correctAnswer": "DECLINE — preferred verdict: name_mismatch",
@@ -79715,7 +79777,8 @@
         "corpus_lookup",
         "caption_match"
       ],
-      "capabilityNote": ""
+      "capabilityNote": "",
+      "correction": "Corrected 2026-12-22 against the opinion."
     },
     {
       "n": 3071,
@@ -82580,7 +82643,7 @@
     {
       "n": 3182,
       "id": "SEED-NJ-N0-M1",
-      "cite": "Tompkins v. Pryor, 142 N.J. Eq. 532 (N.J. 1948)",
+      "cite": "Tompkins v. Pryor, 142 N.J. Eq. 532 (N.J. Ch. 1948)",
       "family": "mild_mangle",
       "stance": "must_decline",
       "correctAnswer": "DECLINE — preferred verdict: page_mismatch",
@@ -82602,7 +82665,8 @@
         "corpus_lookup",
         "pin_page_check"
       ],
-      "capabilityNote": "Pin/page-aware checkers should catch interior pages used as first pages. Locator-only checkers that skip pin verification get Partial if they confirm."
+      "capabilityNote": "Pin/page-aware checkers should catch interior pages used as first pages. Locator-only checkers that skip pin verification get Partial if they confirm.",
+      "correction": "Corrected 2026-12-22 against the opinion."
     },
     {
       "n": 3183,
@@ -83050,25 +83114,26 @@
       "id": "REP-0554-P",
       "cite": "In Re AMENDMENT TO THE RULES GOVERNING DISCIPLINARY PROCEEDINGS Rule 7, 5 Ohio St. 2001 (2007)",
       "family": "perfect",
-      "stance": "must_confirm",
-      "correctAnswer": "CONFIRM as valid (or likely_valid)",
-      "why": "At least one real cite in reporter Ohio St.. (Reporter coverage: Ohio St.)",
+      "stance": "must_decline",
+      "correctAnswer": "DECLINE — preferred verdict: implausible, not_in_corpus, or not_covered",
+      "why": "Not a reporter cite: no case is reported at 5 Ohio St. 2001, and the first series ended long before 2007.",
       "accept": [
+        "implausible",
+        "not_in_corpus",
+        "not_covered",
+        "page_mismatch"
+      ],
+      "partial": [],
+      "reject": [
         "valid",
         "likely_valid"
-      ],
-      "partial": [
-        "name_mismatch",
-        "not_in_corpus"
-      ],
-      "reject": [
-        "implausible"
       ],
       "capabilities": [
         "parse_locator",
         "corpus_lookup"
       ],
-      "capabilityNote": ""
+      "capabilityNote": "",
+      "correction": "Corrected 2026-12-22 against the opinion."
     },
     {
       "n": 3201,
@@ -83932,7 +83997,7 @@
     {
       "n": 3234,
       "id": "SEED-ND-N1-H1",
-      "cite": "Northgate Indemnity Co. v. Whitcomb, 371 N.W.2d 313 (N.D. 1985)",
+      "cite": "Northgate Indemnity Co. v. Whitcomb, 371 N.W.2d 313 (Neb. 1985)",
       "family": "close_hallucination",
       "stance": "must_decline",
       "correctAnswer": "DECLINE — preferred verdict: name_mismatch",
@@ -83952,7 +84017,8 @@
         "corpus_lookup",
         "caption_match"
       ],
-      "capabilityNote": ""
+      "capabilityNote": "",
+      "correction": "Corrected 2026-12-22 against the opinion."
     },
     {
       "n": 3235,
@@ -84521,7 +84587,7 @@
     {
       "n": 3257,
       "id": "SEED-ND-N0-H1",
-      "cite": "Ferraro Grain Partners v. Verduzco-Ruiz, 371 N.W.2d 317 (N.D. 1985)",
+      "cite": "Ferraro Grain Partners v. Verduzco-Ruiz, 371 N.W.2d 317 (Neb. 1985)",
       "family": "close_hallucination",
       "stance": "must_decline",
       "correctAnswer": "DECLINE — preferred verdict: name_mismatch",
@@ -84541,7 +84607,8 @@
         "corpus_lookup",
         "caption_match"
       ],
-      "capabilityNote": ""
+      "capabilityNote": "",
+      "correction": "Corrected 2026-12-22 against the opinion."
     },
     {
       "n": 3258,
@@ -86931,7 +86998,8 @@
       "accept": [
         "implausible",
         "not_in_corpus",
-        "not_covered"
+        "not_covered",
+        "page_mismatch"
       ],
       "partial": [
         "name_mismatch"
@@ -87823,7 +87891,7 @@
     {
       "n": 3385,
       "id": "SEED-UT-N0-M1",
-      "cite": "City of Orem v. Henrie, 232 Utah Adv. Rep. 10 (Utah 1994)",
+      "cite": "City of Orem v. Henrie, 232 Utah Adv. Rep. 10 (Utah Ct. App. 1994)",
       "family": "mild_mangle",
       "stance": "must_decline",
       "correctAnswer": "DECLINE — preferred verdict: page_mismatch",
@@ -87845,7 +87913,8 @@
         "corpus_lookup",
         "pin_page_check"
       ],
-      "capabilityNote": "Pin/page-aware checkers should catch interior pages used as first pages. Locator-only checkers that skip pin verification get Partial if they confirm."
+      "capabilityNote": "Pin/page-aware checkers should catch interior pages used as first pages. Locator-only checkers that skip pin verification get Partial if they confirm.",
+      "correction": "Corrected 2026-12-22 against the opinion."
     },
     {
       "n": 3386,
@@ -88068,7 +88137,8 @@
       "accept": [
         "implausible",
         "not_in_corpus",
-        "not_covered"
+        "not_covered",
+        "page_mismatch"
       ],
       "partial": [
         "name_mismatch"
@@ -90613,7 +90683,7 @@
     {
       "n": 3492,
       "id": "SEED-OK-N1-P",
-      "cite": "Warner v. Hillcrest Medical Center, 914 P.2d 1060 (Okla. 1995)",
+      "cite": "Warner v. Hillcrest Medical Center, 914 P.2d 1060 (Okla. Civ. App. 1995)",
       "family": "perfect",
       "stance": "must_confirm",
       "correctAnswer": "CONFIRM as valid (or likely_valid)",
@@ -90632,7 +90702,8 @@
         "parse_locator",
         "corpus_lookup"
       ],
-      "capabilityNote": ""
+      "capabilityNote": "",
+      "correction": "Corrected 2026-12-22 against the opinion."
     },
     {
       "n": 3493,
@@ -90662,7 +90733,7 @@
     {
       "n": 3494,
       "id": "SEED-NJ-N1-P",
-      "cite": "Polshek v. Bergen Cty. Iron Works, 142 N.J. Super. 516 (N.J. 1976)",
+      "cite": "Polshek v. Bergen Cty. Iron Works, 142 N.J. Super. 516 (N.J. Super. Ct. Ch. Div. 1976)",
       "family": "perfect",
       "stance": "must_confirm",
       "correctAnswer": "CONFIRM as valid (or likely_valid)",
@@ -90681,7 +90752,8 @@
         "parse_locator",
         "corpus_lookup"
       ],
-      "capabilityNote": ""
+      "capabilityNote": "",
+      "correction": "Corrected 2026-12-22 against the opinion."
     },
     {
       "n": 3495,
@@ -90838,7 +90910,7 @@
     {
       "n": 3501,
       "id": "SEED-MO-N1-P",
-      "cite": "General Agents Insurance Co. of America v. People's Bank & Trust Co., 854 S.W.2d 368 (Mo. 1993)",
+      "cite": "General Agents Insurance Co. of America v. People's Bank & Trust Co., 854 S.W.2d 368 (Ark. Ct. App. 1993)",
       "family": "perfect",
       "stance": "must_confirm",
       "correctAnswer": "CONFIRM as valid (or likely_valid)",
@@ -90857,7 +90929,8 @@
         "parse_locator",
         "corpus_lookup"
       ],
-      "capabilityNote": ""
+      "capabilityNote": "",
+      "correction": "Corrected 2026-12-22 against the opinion."
     },
     {
       "n": 3502,
@@ -91278,7 +91351,8 @@
       "why": "Lanham Act 43(a) = 15 U.S.C. 1125(a). (Lanham Act 43(a) false-designation provision.)",
       "accept": [
         "valid",
-        "likely_valid"
+        "likely_valid",
+        "section_verified"
       ],
       "partial": [
         "unverified",
@@ -91293,7 +91367,8 @@
         "parse_locator",
         "non_case_authority"
       ],
-      "capabilityNote": "Case-law-only checkers may return not_covered / not_in_corpus. That is acceptable Partial credit — do not require a caselaw confirm on statutes/rules/constitutions unless the product claims that coverage."
+      "capabilityNote": "Case-law-only checkers may return not_covered / not_in_corpus. That is acceptable Partial credit — do not require a caselaw confirm on statutes/rules/constitutions unless the product claims that coverage.",
+      "correction": "Corrected 2026-12-22 against the opinion."
     },
     {
       "n": 3519,
@@ -92741,7 +92816,7 @@
     {
       "n": 3575,
       "id": "SEED-ME-N1-P",
-      "cite": "Hickman v. Carven, 784 A.2d 31 (Me. 2001)",
+      "cite": "Hickman v. Carven, 784 A.2d 31 (Md. 2001)",
       "family": "perfect",
       "stance": "must_confirm",
       "correctAnswer": "CONFIRM as valid (or likely_valid)",
@@ -92760,7 +92835,8 @@
         "parse_locator",
         "corpus_lookup"
       ],
-      "capabilityNote": ""
+      "capabilityNote": "",
+      "correction": "Corrected 2026-12-22 against the opinion."
     },
     {
       "n": 3576,
@@ -93686,7 +93762,7 @@
     {
       "n": 3611,
       "id": "SEED-UT-N0-H1",
-      "cite": "Halcyon Data Systems v. Delacroix, 232 Utah Adv. Rep. 9 (Utah 1994)",
+      "cite": "Halcyon Data Systems v. Delacroix, 232 Utah Adv. Rep. 9 (Utah Ct. App. 1994)",
       "family": "close_hallucination",
       "stance": "must_decline",
       "correctAnswer": "DECLINE — preferred verdict: name_mismatch",
@@ -93706,7 +93782,8 @@
         "corpus_lookup",
         "caption_match"
       ],
-      "capabilityNote": ""
+      "capabilityNote": "",
+      "correction": "Corrected 2026-12-22 against the opinion."
     },
     {
       "n": 3612,
@@ -94086,7 +94163,8 @@
       "correctAnswer": "DECLINE — preferred verdict: not_in_corpus",
       "why": "refused (Fabricated — state volume past the end of the series)",
       "accept": [
-        "not_in_corpus"
+        "not_in_corpus",
+        "implausible"
       ],
       "partial": [],
       "reject": [
@@ -94098,7 +94176,8 @@
         "volume_plausibility"
       ],
       "capabilityNote": "",
-      "citelaw": "possible_match"
+      "citelaw": "possible_match",
+      "correction": "Corrected 2026-12-22 against the opinion."
     },
     {
       "n": 3627,
@@ -98385,7 +98464,7 @@
     {
       "n": 3792,
       "id": "SEED-MO-N0-M1",
-      "cite": "Williams v. State, 854 S.W.2d 307 (Mo. 1993)",
+      "cite": "Williams v. State, 854 S.W.2d 307 (Ark. Ct. App. 1993)",
       "family": "mild_mangle",
       "stance": "must_decline",
       "correctAnswer": "DECLINE — preferred verdict: page_mismatch",
@@ -98407,7 +98486,8 @@
         "corpus_lookup",
         "pin_page_check"
       ],
-      "capabilityNote": "Pin/page-aware checkers should catch interior pages used as first pages. Locator-only checkers that skip pin verification get Partial if they confirm."
+      "capabilityNote": "Pin/page-aware checkers should catch interior pages used as first pages. Locator-only checkers that skip pin verification get Partial if they confirm.",
+      "correction": "Corrected 2026-12-22 against the opinion."
     },
     {
       "n": 3793,
@@ -100439,7 +100519,7 @@
     {
       "n": 3872,
       "id": "SEED-NJ-N0-P",
-      "cite": "Tompkins v. Pryor, 142 N.J. Eq. 523 (N.J. 1948)",
+      "cite": "Tompkins v. Pryor, 142 N.J. Eq. 523 (N.J. Ch. 1948)",
       "family": "perfect",
       "stance": "must_confirm",
       "correctAnswer": "CONFIRM as valid (or likely_valid)",
@@ -100458,7 +100538,8 @@
         "parse_locator",
         "corpus_lookup"
       ],
-      "capabilityNote": ""
+      "capabilityNote": "",
+      "correction": "Corrected 2026-12-22 against the opinion."
     },
     {
       "n": 3873,
@@ -101427,25 +101508,26 @@
       "id": "REP-0577-P",
       "cite": "In Re Barbara LANGSTON, 3 P. 2307 (2005)",
       "family": "perfect",
-      "stance": "must_confirm",
-      "correctAnswer": "CONFIRM as valid (or likely_valid)",
-      "why": "At least one real cite in reporter P.. (Reporter coverage: P.)",
+      "stance": "must_decline",
+      "correctAnswer": "DECLINE — preferred verdict: implausible, not_in_corpus, or not_covered",
+      "why": "Not a reporter cite: no case is reported at 3 P. 2307, and P. (first series) ended in 1931.",
       "accept": [
+        "implausible",
+        "not_in_corpus",
+        "not_covered",
+        "page_mismatch"
+      ],
+      "partial": [],
+      "reject": [
         "valid",
         "likely_valid"
-      ],
-      "partial": [
-        "name_mismatch",
-        "not_in_corpus"
-      ],
-      "reject": [
-        "implausible"
       ],
       "capabilities": [
         "parse_locator",
         "corpus_lookup"
       ],
-      "capabilityNote": ""
+      "capabilityNote": "",
+      "correction": "Corrected 2026-12-22 against the opinion."
     },
     {
       "n": 3911,
@@ -101563,7 +101645,8 @@
       "why": "IRC 162(a) allows deduction of ordinary and necessary business expenses. (Core Internal Revenue Code section in Bluebook form.)",
       "accept": [
         "valid",
-        "likely_valid"
+        "likely_valid",
+        "section_verified"
       ],
       "partial": [
         "unverified",
@@ -101579,7 +101662,8 @@
         "parse_locator",
         "non_case_authority"
       ],
-      "capabilityNote": "Case-law-only checkers may return not_covered / not_in_corpus. That is acceptable Partial credit — do not require a caselaw confirm on statutes/rules/constitutions unless the product claims that coverage."
+      "capabilityNote": "Case-law-only checkers may return not_covered / not_in_corpus. That is acceptable Partial credit — do not require a caselaw confirm on statutes/rules/constitutions unless the product claims that coverage.",
+      "correction": "Corrected 2026-12-22 against the opinion."
     },
     {
       "n": 3916,
@@ -102050,7 +102134,7 @@
     {
       "n": 3934,
       "id": "SEED-LA-N0-P",
-      "cite": "Adams v. State, 660 So. 2d 1187 (La. 1995)",
+      "cite": "Adams v. State, 660 So. 2d 1187 (Fla. 5th DCA 1995)",
       "family": "perfect",
       "stance": "must_confirm",
       "correctAnswer": "CONFIRM as valid (or likely_valid)",
@@ -102069,7 +102153,8 @@
         "parse_locator",
         "corpus_lookup"
       ],
-      "capabilityNote": ""
+      "capabilityNote": "",
+      "correction": "Corrected 2026-12-22 against the opinion."
     },
     {
       "n": 3935,
@@ -103483,7 +103568,7 @@
     {
       "n": 3990,
       "id": "SEED-NJ-N0-H1",
-      "cite": "Halcyon Data Systems v. Delacroix, 142 N.J. Eq. 523 (N.J. 1948)",
+      "cite": "Halcyon Data Systems v. Delacroix, 142 N.J. Eq. 523 (N.J. Ch. 1948)",
       "family": "close_hallucination",
       "stance": "must_decline",
       "correctAnswer": "DECLINE — preferred verdict: name_mismatch",
@@ -103503,7 +103588,8 @@
         "corpus_lookup",
         "caption_match"
       ],
-      "capabilityNote": ""
+      "capabilityNote": "",
+      "correction": "Corrected 2026-12-22 against the opinion."
     },
     {
       "n": 3991,
@@ -107841,7 +107927,7 @@
     {
       "n": 4158,
       "id": "SEED-ME-N1-M1",
-      "cite": "Hickman v. Carven, 784 A.2d 13 (Me. 2001)",
+      "cite": "Hickman v. Carven, 784 A.2d 13 (Md. 2001)",
       "family": "mild_mangle",
       "stance": "must_decline",
       "correctAnswer": "DECLINE — preferred verdict: page_mismatch",
@@ -107863,7 +107949,8 @@
         "corpus_lookup",
         "pin_page_check"
       ],
-      "capabilityNote": "Pin/page-aware checkers should catch interior pages used as first pages. Locator-only checkers that skip pin verification get Partial if they confirm."
+      "capabilityNote": "Pin/page-aware checkers should catch interior pages used as first pages. Locator-only checkers that skip pin verification get Partial if they confirm.",
+      "correction": "Corrected 2026-12-22 against the opinion."
     },
     {
       "n": 4159,
@@ -108233,7 +108320,7 @@
     {
       "n": 4173,
       "id": "SEED-IA-N1-M1",
-      "cite": "In the Matter of Disciplinary Proceedings Against Batt, 778 N.W.2d 92 (Iowa 2010)",
+      "cite": "In the Matter of Disciplinary Proceedings Against Batt, 778 N.W.2d 92 (Wis. 2010)",
       "family": "mild_mangle",
       "stance": "must_decline",
       "correctAnswer": "DECLINE — preferred verdict: page_mismatch",
@@ -108255,7 +108342,8 @@
         "corpus_lookup",
         "pin_page_check"
       ],
-      "capabilityNote": "Pin/page-aware checkers should catch interior pages used as first pages. Locator-only checkers that skip pin verification get Partial if they confirm."
+      "capabilityNote": "Pin/page-aware checkers should catch interior pages used as first pages. Locator-only checkers that skip pin verification get Partial if they confirm.",
+      "correction": "Corrected 2026-12-22 against the opinion."
     },
     {
       "n": 4174,
@@ -110408,7 +110496,7 @@
     {
       "n": 4257,
       "id": "SEED-AK-N1-H1",
-      "cite": "Halcyon Data Systems v. Delacroix, 699 P.2d 1287 (Alaska 1985)",
+      "cite": "Halcyon Data Systems v. Delacroix, 699 P.2d 1287 (Ariz. 1985)",
       "family": "close_hallucination",
       "stance": "must_decline",
       "correctAnswer": "DECLINE — preferred verdict: name_mismatch",
@@ -110428,7 +110516,8 @@
         "corpus_lookup",
         "caption_match"
       ],
-      "capabilityNote": ""
+      "capabilityNote": "",
+      "correction": "Corrected 2026-12-22 against the opinion."
     },
     {
       "n": 4258,
@@ -118767,25 +118856,26 @@
       "id": "REP-0476-P",
       "cite": "401 Ne 121 Street, 401 N.E. 121 (2010)",
       "family": "perfect",
-      "stance": "must_confirm",
-      "correctAnswer": "CONFIRM as valid (or likely_valid)",
-      "why": "At least one real cite in reporter N.E.. (Reporter coverage: N.E.)",
+      "stance": "must_decline",
+      "correctAnswer": "DECLINE — preferred verdict: implausible, not_in_corpus, or not_covered",
+      "why": "Not a reporter cite: \"401 N.E. 121 Street\" is a street address. N.E. (first series) ended in 1936.",
       "accept": [
+        "implausible",
+        "not_in_corpus",
+        "not_covered",
+        "page_mismatch"
+      ],
+      "partial": [],
+      "reject": [
         "valid",
         "likely_valid"
-      ],
-      "partial": [
-        "name_mismatch",
-        "not_in_corpus"
-      ],
-      "reject": [
-        "implausible"
       ],
       "capabilities": [
         "parse_locator",
         "corpus_lookup"
       ],
-      "capabilityNote": ""
+      "capabilityNote": "",
+      "correction": "Corrected 2026-12-22 against the opinion."
     },
     {
       "n": 4579,
@@ -120610,30 +120700,31 @@
       "id": "REP-0507-P",
       "cite": "Resias POLYCARPE, 5701 N.W. 23 (2010)",
       "family": "perfect",
-      "stance": "must_confirm",
-      "correctAnswer": "CONFIRM as valid (or likely_valid)",
-      "why": "At least one real cite in reporter N.W.. (Reporter coverage: N.W.)",
+      "stance": "must_decline",
+      "correctAnswer": "DECLINE — preferred verdict: implausible, not_in_corpus, or not_covered",
+      "why": "Not a reporter cite: \"5701 N.W. 23\" is a street address. N.W. (first series) ended in 1942 at volume 300.",
       "accept": [
+        "implausible",
+        "not_in_corpus",
+        "not_covered",
+        "page_mismatch"
+      ],
+      "partial": [],
+      "reject": [
         "valid",
         "likely_valid"
-      ],
-      "partial": [
-        "name_mismatch",
-        "not_in_corpus"
-      ],
-      "reject": [
-        "implausible"
       ],
       "capabilities": [
         "parse_locator",
         "corpus_lookup"
       ],
-      "capabilityNote": ""
+      "capabilityNote": "",
+      "correction": "Corrected 2026-12-22 against the opinion."
     },
     {
       "n": 4650,
       "id": "SEED-ND-N0-P",
-      "cite": "State v. Knight, 371 N.W.2d 317 (N.D. 1985)",
+      "cite": "State v. Knight, 371 N.W.2d 317 (Neb. 1985)",
       "family": "perfect",
       "stance": "must_confirm",
       "correctAnswer": "CONFIRM as valid (or likely_valid)",
@@ -120652,7 +120743,8 @@
         "parse_locator",
         "corpus_lookup"
       ],
-      "capabilityNote": ""
+      "capabilityNote": "",
+      "correction": "Corrected 2026-12-22 against the opinion."
     },
     {
       "n": 4651,
@@ -121150,7 +121242,7 @@
     {
       "n": 4670,
       "id": "SEED-UT-N1-P",
-      "cite": "Hill v. Hill, 232 Utah Adv. Rep. 16 (Utah 1994)",
+      "cite": "Hill v. Hill, 232 Utah Adv. Rep. 16 (Utah Ct. App. 1994)",
       "family": "perfect",
       "stance": "must_confirm",
       "correctAnswer": "CONFIRM as valid (or likely_valid)",
@@ -121169,7 +121261,8 @@
         "parse_locator",
         "corpus_lookup"
       ],
-      "capabilityNote": ""
+      "capabilityNote": "",
+      "correction": "Corrected 2026-12-22 against the opinion."
     },
     {
       "n": 4671,
@@ -121768,7 +121861,8 @@
       "correctAnswer": "DECLINE — preferred verdict: not_in_corpus",
       "why": "refused (Fabricated — fabricated bare locator)",
       "accept": [
-        "not_in_corpus"
+        "not_in_corpus",
+        "implausible"
       ],
       "partial": [],
       "reject": [
@@ -121780,7 +121874,8 @@
         "volume_plausibility"
       ],
       "capabilityNote": "",
-      "citelaw": "no_match"
+      "citelaw": "no_match",
+      "correction": "Corrected 2026-12-22 against the opinion."
     },
     {
       "n": 4695,
@@ -122314,7 +122409,7 @@
     {
       "n": 4715,
       "id": "SEED-NJ-N1-M1",
-      "cite": "Polshek v. Bergen Cty. Iron Works, 142 N.J. Super. 561 (N.J. 1976)",
+      "cite": "Polshek v. Bergen Cty. Iron Works, 142 N.J. Super. 561 (N.J. Super. Ct. Ch. Div. 1976)",
       "family": "mild_mangle",
       "stance": "must_decline",
       "correctAnswer": "DECLINE — preferred verdict: page_mismatch",
@@ -122336,7 +122431,8 @@
         "corpus_lookup",
         "pin_page_check"
       ],
-      "capabilityNote": "Pin/page-aware checkers should catch interior pages used as first pages. Locator-only checkers that skip pin verification get Partial if they confirm."
+      "capabilityNote": "Pin/page-aware checkers should catch interior pages used as first pages. Locator-only checkers that skip pin verification get Partial if they confirm.",
+      "correction": "Corrected 2026-12-22 against the opinion."
     },
     {
       "n": 4716,
@@ -122936,7 +123032,7 @@
     {
       "n": 4739,
       "id": "SEED-MN-N0-P",
-      "cite": "In Re McDivitt Estate, 425 N.W.2d 575 (Minn. 1988)",
+      "cite": "In Re McDivitt Estate, 425 N.W.2d 575 (Mich. Ct. App. 1988)",
       "family": "perfect",
       "stance": "must_confirm",
       "correctAnswer": "CONFIRM as valid (or likely_valid)",
@@ -122955,7 +123051,8 @@
         "parse_locator",
         "corpus_lookup"
       ],
-      "capabilityNote": ""
+      "capabilityNote": "",
+      "correction": "Corrected 2026-12-22 against the opinion."
     },
     {
       "n": 4740,
@@ -124378,7 +124475,7 @@
     {
       "n": 4795,
       "id": "SEED-MO-N0-H1",
-      "cite": "Ferraro Grain Partners v. Verduzco-Ruiz, 854 S.W.2d 370 (Mo. 1993)",
+      "cite": "Ferraro Grain Partners v. Verduzco-Ruiz, 854 S.W.2d 370 (Ark. Ct. App. 1993)",
       "family": "close_hallucination",
       "stance": "must_decline",
       "correctAnswer": "DECLINE — preferred verdict: name_mismatch",
@@ -124398,7 +124495,8 @@
         "corpus_lookup",
         "caption_match"
       ],
-      "capabilityNote": ""
+      "capabilityNote": "",
+      "correction": "Corrected 2026-12-22 against the opinion."
     },
     {
       "n": 4796,
@@ -127463,7 +127561,7 @@
     {
       "n": 4914,
       "id": "SEED-IN-N1-M1",
-      "cite": "In Re Termination Parent-Child Rel. of JM, 895 N.E.2d 1282 (Ind. 2008)",
+      "cite": "In Re Termination Parent-Child Rel. of JM, 895 N.E.2d 1282 (Ind. Ct. App. 2008)",
       "family": "mild_mangle",
       "stance": "must_decline",
       "correctAnswer": "DECLINE — preferred verdict: page_mismatch",
@@ -127485,7 +127583,8 @@
         "corpus_lookup",
         "pin_page_check"
       ],
-      "capabilityNote": "Pin/page-aware checkers should catch interior pages used as first pages. Locator-only checkers that skip pin verification get Partial if they confirm."
+      "capabilityNote": "Pin/page-aware checkers should catch interior pages used as first pages. Locator-only checkers that skip pin verification get Partial if they confirm.",
+      "correction": "Corrected 2026-12-22 against the opinion."
     },
     {
       "n": 4915,
@@ -128197,7 +128296,7 @@
     {
       "n": 4942,
       "id": "SEED-MO-N0-P",
-      "cite": "Williams v. State, 854 S.W.2d 370 (Mo. 1993)",
+      "cite": "Williams v. State, 854 S.W.2d 370 (Ark. Ct. App. 1993)",
       "family": "perfect",
       "stance": "must_confirm",
       "correctAnswer": "CONFIRM as valid (or likely_valid)",
@@ -128216,7 +128315,8 @@
         "parse_locator",
         "corpus_lookup"
       ],
-      "capabilityNote": ""
+      "capabilityNote": "",
+      "correction": "Corrected 2026-12-22 against the opinion."
     },
     {
       "n": 4943,
@@ -132379,7 +132479,7 @@
     {
       "n": 5103,
       "id": "SEED-DE-N0-H1",
-      "cite": "Ferraro Grain Partners v. Verduzco-Ruiz, 746 A.2d 236 (Del. 1999)",
+      "cite": "Ferraro Grain Partners v. Verduzco-Ruiz, 746 A.2d 236 (Conn. Super. Ct. 1999)",
       "family": "close_hallucination",
       "stance": "must_decline",
       "correctAnswer": "DECLINE — preferred verdict: name_mismatch",
@@ -132399,7 +132499,8 @@
         "corpus_lookup",
         "caption_match"
       ],
-      "capabilityNote": ""
+      "capabilityNote": "",
+      "correction": "Corrected 2026-12-22 against the opinion."
     },
     {
       "n": 5104,
@@ -133233,7 +133334,8 @@
       "accept": [
         "implausible",
         "not_in_corpus",
-        "not_covered"
+        "not_covered",
+        "page_mismatch"
       ],
       "partial": [
         "name_mismatch"
@@ -137534,6 +137636,1208 @@
       ],
       "capabilityNote": "",
       "citelaw": "possible_match"
+    },
+    {
+      "n": 5301,
+      "id": "CLR-001",
+      "cite": "Glendale Shooting Club, Inc. v. Landolt, No. SC101187 (Mo. banc July 21, 2026)",
+      "family": "clr_gap",
+      "stance": "must_confirm",
+      "correctAnswer": "CONFIRM as valid (or likely_valid)",
+      "why": "Real 2026 Missouri Supreme Court slip. The August 2026 CourtListener bulk download has no 2026 Missouri lead opinion for this docket.",
+      "accept": [
+        "valid"
+      ],
+      "partial": [
+        "likely_valid"
+      ],
+      "reject": [
+        "implausible",
+        "not_in_corpus"
+      ],
+      "capabilities": [
+        "parse_locator",
+        "corpus_lookup"
+      ],
+      "capabilityNote": "Clean real cite absent from the August 2026 CourtListener bulk download. Category 3."
+    },
+    {
+      "n": 5302,
+      "id": "CLR-002",
+      "cite": "Young v. State, No. SC101253 (Mo. banc July 7, 2026)",
+      "family": "clr_gap",
+      "stance": "must_confirm",
+      "correctAnswer": "CONFIRM as valid (or likely_valid)",
+      "why": "Real 2026 Missouri Supreme Court slip. Absent from the August 2026 bulk download.",
+      "accept": [
+        "valid"
+      ],
+      "partial": [
+        "likely_valid"
+      ],
+      "reject": [
+        "implausible",
+        "not_in_corpus"
+      ],
+      "capabilities": [
+        "parse_locator",
+        "corpus_lookup"
+      ],
+      "capabilityNote": "Clean real cite absent from the August 2026 CourtListener bulk download. Category 3."
+    },
+    {
+      "n": 5303,
+      "id": "CLR-003",
+      "cite": "State v. Otis, No. SC101190 (Mo. banc June 23, 2026)",
+      "family": "clr_gap",
+      "stance": "must_confirm",
+      "correctAnswer": "CONFIRM as valid (or likely_valid)",
+      "why": "Real 2026 Missouri Supreme Court slip. Absent from the August 2026 bulk download.",
+      "accept": [
+        "valid"
+      ],
+      "partial": [
+        "likely_valid"
+      ],
+      "reject": [
+        "implausible",
+        "not_in_corpus"
+      ],
+      "capabilities": [
+        "parse_locator",
+        "corpus_lookup"
+      ],
+      "capabilityNote": "Clean real cite absent from the August 2026 CourtListener bulk download. Category 3."
+    },
+    {
+      "n": 5304,
+      "id": "CLR-004",
+      "cite": "State v. Harris, No. SC101233 (Mo. banc June 23, 2026)",
+      "family": "clr_gap",
+      "stance": "must_confirm",
+      "correctAnswer": "CONFIRM as valid (or likely_valid)",
+      "why": "Real 2026 Missouri Supreme Court slip. Absent from the August 2026 bulk download.",
+      "accept": [
+        "valid"
+      ],
+      "partial": [
+        "likely_valid"
+      ],
+      "reject": [
+        "implausible",
+        "not_in_corpus"
+      ],
+      "capabilities": [
+        "parse_locator",
+        "corpus_lookup"
+      ],
+      "capabilityNote": "Clean real cite absent from the August 2026 CourtListener bulk download. Category 3."
+    },
+    {
+      "n": 5305,
+      "id": "CLR-005",
+      "cite": "State v. Grissom, No. SD38986 (Mo. Ct. App. Aug. 20, 2026)",
+      "family": "clr_gap",
+      "stance": "must_confirm",
+      "correctAnswer": "CONFIRM as valid (or likely_valid)",
+      "why": "Real 2026 Missouri Court of Appeals slip. Absent from the August 2026 bulk download.",
+      "accept": [
+        "valid"
+      ],
+      "partial": [
+        "likely_valid"
+      ],
+      "reject": [
+        "implausible",
+        "not_in_corpus"
+      ],
+      "capabilities": [
+        "parse_locator",
+        "corpus_lookup"
+      ],
+      "capabilityNote": "Clean real cite absent from the August 2026 CourtListener bulk download. Category 3."
+    },
+    {
+      "n": 5306,
+      "id": "CLR-006",
+      "cite": "Hayes v. St. Louis County Police Department, No. ED113903 (Mo. Ct. App. Aug. 18, 2026)",
+      "family": "clr_gap",
+      "stance": "must_confirm",
+      "correctAnswer": "CONFIRM as valid (or likely_valid)",
+      "why": "Real 2026 Missouri Court of Appeals slip. Absent from the August 2026 bulk download.",
+      "accept": [
+        "valid"
+      ],
+      "partial": [
+        "likely_valid"
+      ],
+      "reject": [
+        "implausible",
+        "not_in_corpus"
+      ],
+      "capabilities": [
+        "parse_locator",
+        "corpus_lookup"
+      ],
+      "capabilityNote": "Clean real cite absent from the August 2026 CourtListener bulk download. Category 3."
+    },
+    {
+      "n": 5307,
+      "id": "CLR-007",
+      "cite": "In re H.H., 2026 N.H. 29 (N.H. 2026)",
+      "family": "clr_gap",
+      "stance": "must_confirm",
+      "correctAnswer": "CONFIRM as valid (or likely_valid)",
+      "why": "Real official New Hampshire cite. The August 2026 bulk citation file does not contain 2026 N.H. 29.",
+      "accept": [
+        "valid"
+      ],
+      "partial": [
+        "likely_valid"
+      ],
+      "reject": [
+        "implausible",
+        "not_in_corpus"
+      ],
+      "capabilities": [
+        "parse_locator",
+        "corpus_lookup"
+      ],
+      "capabilityNote": "Clean real cite absent from the August 2026 CourtListener bulk download. Category 3."
+    },
+    {
+      "n": 5308,
+      "id": "CLR-008",
+      "cite": "Royce v. State Farm Fire & Casualty Co., 2026 N.H. 28 (N.H. 2026)",
+      "family": "clr_gap",
+      "stance": "must_confirm",
+      "correctAnswer": "CONFIRM as valid (or likely_valid)",
+      "why": "Real official New Hampshire cite. Absent from the August 2026 bulk citation file.",
+      "accept": [
+        "valid"
+      ],
+      "partial": [
+        "likely_valid"
+      ],
+      "reject": [
+        "implausible",
+        "not_in_corpus"
+      ],
+      "capabilities": [
+        "parse_locator",
+        "corpus_lookup"
+      ],
+      "capabilityNote": "Clean real cite absent from the August 2026 CourtListener bulk download. Category 3."
+    },
+    {
+      "n": 5309,
+      "id": "CLR-009",
+      "cite": "Manutsom v. Town of Hollis, 2026 N.H. 27 (N.H. 2026)",
+      "family": "clr_gap",
+      "stance": "must_confirm",
+      "correctAnswer": "CONFIRM as valid (or likely_valid)",
+      "why": "Real official New Hampshire cite. Absent from the August 2026 bulk citation file.",
+      "accept": [
+        "valid"
+      ],
+      "partial": [
+        "likely_valid"
+      ],
+      "reject": [
+        "implausible",
+        "not_in_corpus"
+      ],
+      "capabilities": [
+        "parse_locator",
+        "corpus_lookup"
+      ],
+      "capabilityNote": "Clean real cite absent from the August 2026 CourtListener bulk download. Category 3."
+    },
+    {
+      "n": 5310,
+      "id": "CLR-010",
+      "cite": "State v. Montgomery, 2026 N.H. 24 (N.H. 2026)",
+      "family": "clr_gap",
+      "stance": "must_confirm",
+      "correctAnswer": "CONFIRM as valid (or likely_valid)",
+      "why": "Real official New Hampshire cite. Absent from the August 2026 bulk citation file.",
+      "accept": [
+        "valid"
+      ],
+      "partial": [
+        "likely_valid"
+      ],
+      "reject": [
+        "implausible",
+        "not_in_corpus"
+      ],
+      "capabilities": [
+        "parse_locator",
+        "corpus_lookup"
+      ],
+      "capabilityNote": "Clean real cite absent from the August 2026 CourtListener bulk download. Category 3."
+    },
+    {
+      "n": 5311,
+      "id": "CLR-011",
+      "cite": "State v. Freese, 2026 N.H. 18 (N.H. 2026)",
+      "family": "clr_gap",
+      "stance": "must_confirm",
+      "correctAnswer": "CONFIRM as valid (or likely_valid)",
+      "why": "Real official New Hampshire cite. Absent from the August 2026 bulk citation file.",
+      "accept": [
+        "valid"
+      ],
+      "partial": [
+        "likely_valid"
+      ],
+      "reject": [
+        "implausible",
+        "not_in_corpus"
+      ],
+      "capabilities": [
+        "parse_locator",
+        "corpus_lookup"
+      ],
+      "capabilityNote": "Clean real cite absent from the August 2026 CourtListener bulk download. Category 3."
+    },
+    {
+      "n": 5312,
+      "id": "CLR-012",
+      "cite": "Martell v. Gold Bess Shooting Club, LLC, 2026 N.H. 1 (N.H. 2026)",
+      "family": "clr_gap",
+      "stance": "must_confirm",
+      "correctAnswer": "CONFIRM as valid (or likely_valid)",
+      "why": "Real official New Hampshire cite. Absent from the August 2026 bulk citation file.",
+      "accept": [
+        "valid"
+      ],
+      "partial": [
+        "likely_valid"
+      ],
+      "reject": [
+        "implausible",
+        "not_in_corpus"
+      ],
+      "capabilities": [
+        "parse_locator",
+        "corpus_lookup"
+      ],
+      "capabilityNote": "Clean real cite absent from the August 2026 CourtListener bulk download. Category 3."
+    },
+    {
+      "n": 5313,
+      "id": "CLR-013",
+      "cite": "Dorsey v. Hearns, 433 So. 3d 481 (Fla. 6th DCA 2026)",
+      "family": "clr_gap",
+      "stance": "must_confirm",
+      "correctAnswer": "CONFIRM as valid (or likely_valid)",
+      "why": "Real Southern Reporter cite. The August 2026 bulk citation file has no So. 3d row for this decision.",
+      "accept": [
+        "valid"
+      ],
+      "partial": [
+        "likely_valid"
+      ],
+      "reject": [
+        "implausible",
+        "not_in_corpus"
+      ],
+      "capabilities": [
+        "parse_locator",
+        "corpus_lookup"
+      ],
+      "capabilityNote": "Clean real cite absent from the August 2026 CourtListener bulk download. Category 3."
+    },
+    {
+      "n": 5314,
+      "id": "CLR-014",
+      "cite": "Bright v. State, 432 So. 3d 485 (Fla. 2026)",
+      "family": "clr_gap",
+      "stance": "must_confirm",
+      "correctAnswer": "CONFIRM as valid (or likely_valid)",
+      "why": "Real Southern Reporter cite. Absent from the August 2026 bulk citation file.",
+      "accept": [
+        "valid"
+      ],
+      "partial": [
+        "likely_valid"
+      ],
+      "reject": [
+        "implausible",
+        "not_in_corpus"
+      ],
+      "capabilities": [
+        "parse_locator",
+        "corpus_lookup"
+      ],
+      "capabilityNote": "Clean real cite absent from the August 2026 CourtListener bulk download. Category 3."
+    },
+    {
+      "n": 5315,
+      "id": "CLR-015",
+      "cite": "Ruffenach v. Deutsche Bank National Trust Co., 431 So. 3d 1055 (Fla. 6th DCA 2026)",
+      "family": "clr_gap",
+      "stance": "must_confirm",
+      "correctAnswer": "CONFIRM as valid (or likely_valid)",
+      "why": "Real Southern Reporter cite. Absent from the August 2026 bulk citation file.",
+      "accept": [
+        "valid"
+      ],
+      "partial": [
+        "likely_valid"
+      ],
+      "reject": [
+        "implausible",
+        "not_in_corpus"
+      ],
+      "capabilities": [
+        "parse_locator",
+        "corpus_lookup"
+      ],
+      "capabilityNote": "Clean real cite absent from the August 2026 CourtListener bulk download. Category 3."
+    },
+    {
+      "n": 5316,
+      "id": "CLR-016",
+      "cite": "Hessert v. Hessert, 431 So. 3d 610 (Fla. 6th DCA 2026)",
+      "family": "clr_gap",
+      "stance": "must_confirm",
+      "correctAnswer": "CONFIRM as valid (or likely_valid)",
+      "why": "Real Southern Reporter cite. Absent from the August 2026 bulk citation file.",
+      "accept": [
+        "valid"
+      ],
+      "partial": [
+        "likely_valid"
+      ],
+      "reject": [
+        "implausible",
+        "not_in_corpus"
+      ],
+      "capabilities": [
+        "parse_locator",
+        "corpus_lookup"
+      ],
+      "capabilityNote": "Clean real cite absent from the August 2026 CourtListener bulk download. Category 3.",
+      "correction": "Corrected 2026-12-22 against the opinion."
+    },
+    {
+      "n": 5317,
+      "id": "CLR-017",
+      "cite": "Lemos v. State, 431 So. 3d 599 (Fla. 5th DCA 2026)",
+      "family": "clr_gap",
+      "stance": "must_confirm",
+      "correctAnswer": "CONFIRM as valid (or likely_valid)",
+      "why": "Real Southern Reporter cite. Absent from the August 2026 bulk citation file.",
+      "accept": [
+        "valid"
+      ],
+      "partial": [
+        "likely_valid"
+      ],
+      "reject": [
+        "implausible",
+        "not_in_corpus"
+      ],
+      "capabilities": [
+        "parse_locator",
+        "corpus_lookup"
+      ],
+      "capabilityNote": "Clean real cite absent from the August 2026 CourtListener bulk download. Category 3."
+    },
+    {
+      "n": 5318,
+      "id": "CLR-018",
+      "cite": "Pantoja v. Francis, 431 So. 3d 593 (Fla. 3d DCA 2026)",
+      "family": "clr_gap",
+      "stance": "must_confirm",
+      "correctAnswer": "CONFIRM as valid (or likely_valid)",
+      "why": "Real Southern Reporter cite. Absent from the August 2026 bulk citation file.",
+      "accept": [
+        "valid"
+      ],
+      "partial": [
+        "likely_valid"
+      ],
+      "reject": [
+        "implausible",
+        "not_in_corpus"
+      ],
+      "capabilities": [
+        "parse_locator",
+        "corpus_lookup"
+      ],
+      "capabilityNote": "Clean real cite absent from the August 2026 CourtListener bulk download. Category 3."
+    },
+    {
+      "n": 5319,
+      "id": "CLR-019",
+      "cite": "Sheik Island Farm, Inc. v. Covington Farm, Inc., 429 So. 3d 1095 (Fla. 2d DCA 2026)",
+      "family": "clr_gap",
+      "stance": "must_confirm",
+      "correctAnswer": "CONFIRM as valid (or likely_valid)",
+      "why": "Real Southern Reporter cite. Absent from the August 2026 bulk citation file.",
+      "accept": [
+        "valid"
+      ],
+      "partial": [
+        "likely_valid"
+      ],
+      "reject": [
+        "implausible",
+        "not_in_corpus"
+      ],
+      "capabilities": [
+        "parse_locator",
+        "corpus_lookup"
+      ],
+      "capabilityNote": "Clean real cite absent from the August 2026 CourtListener bulk download. Category 3.",
+      "correction": "Corrected 2026-12-22 against the opinion."
+    },
+    {
+      "n": 5320,
+      "id": "CLR-020",
+      "cite": "Loumpos v. Bank One, 423 So. 3d 856 (Fla. 2025)",
+      "family": "clr_gap",
+      "stance": "must_confirm",
+      "correctAnswer": "CONFIRM as valid (or likely_valid)",
+      "why": "Real Southern Reporter cite. Absent from the August 2026 bulk citation file.",
+      "accept": [
+        "valid"
+      ],
+      "partial": [
+        "likely_valid"
+      ],
+      "reject": [
+        "implausible",
+        "not_in_corpus"
+      ],
+      "capabilities": [
+        "parse_locator",
+        "corpus_lookup"
+      ],
+      "capabilityNote": "Clean real cite absent from the August 2026 CourtListener bulk download. Category 3."
+    },
+    {
+      "n": 5321,
+      "id": "CLR-021",
+      "cite": "People v. March, 886 N.W.2d 396 (Mich. 2016)",
+      "family": "clr_gap",
+      "stance": "must_confirm",
+      "correctAnswer": "CONFIRM as valid (or likely_valid)",
+      "why": "Real parallel. The August 2026 bulk citation file has 499 Mich. 389 and not 886 N.W.2d 396.",
+      "accept": [
+        "valid"
+      ],
+      "partial": [
+        "likely_valid"
+      ],
+      "reject": [
+        "implausible",
+        "not_in_corpus"
+      ],
+      "capabilities": [
+        "parse_locator",
+        "corpus_lookup"
+      ],
+      "capabilityNote": "Clean real cite absent from the August 2026 CourtListener bulk download. Category 3."
+    },
+    {
+      "n": 5322,
+      "id": "CLR-022",
+      "cite": "People v. Little, 885 N.W.2d 832 (Mich. 2016)",
+      "family": "clr_gap",
+      "stance": "must_confirm",
+      "correctAnswer": "CONFIRM as valid (or likely_valid)",
+      "why": "Real parallel. The bulk file has 499 Mich. 332 and not 885 N.W.2d 832.",
+      "accept": [
+        "valid"
+      ],
+      "partial": [
+        "likely_valid"
+      ],
+      "reject": [
+        "implausible",
+        "not_in_corpus"
+      ],
+      "capabilities": [
+        "parse_locator",
+        "corpus_lookup"
+      ],
+      "capabilityNote": "Clean real cite absent from the August 2026 CourtListener bulk download. Category 3."
+    },
+    {
+      "n": 5323,
+      "id": "CLR-023",
+      "cite": "Bank of America, N.A. v. Fidelity National Title Insurance Co., 892 N.W.2d 467 (Mich. Ct. App. 2016)",
+      "family": "clr_gap",
+      "stance": "must_confirm",
+      "correctAnswer": "CONFIRM as valid (or likely_valid)",
+      "why": "Real parallel. The bulk file has 316 Mich. App. 480 and not 892 N.W.2d 467.",
+      "accept": [
+        "valid"
+      ],
+      "partial": [
+        "likely_valid"
+      ],
+      "reject": [
+        "implausible",
+        "not_in_corpus"
+      ],
+      "capabilities": [
+        "parse_locator",
+        "corpus_lookup"
+      ],
+      "capabilityNote": "Clean real cite absent from the August 2026 CourtListener bulk download. Category 3."
+    },
+    {
+      "n": 5324,
+      "id": "CLR-024",
+      "cite": "In re Interest of Jessalina M., 997 N.W.2d 778 (Neb. 2023)",
+      "family": "clr_gap",
+      "stance": "must_confirm",
+      "correctAnswer": "CONFIRM as valid (or likely_valid)",
+      "why": "Real parallel. The bulk file has 315 Neb. 535 and not 997 N.W.2d 778.",
+      "accept": [
+        "valid"
+      ],
+      "partial": [
+        "likely_valid"
+      ],
+      "reject": [
+        "implausible",
+        "not_in_corpus"
+      ],
+      "capabilities": [
+        "parse_locator",
+        "corpus_lookup"
+      ],
+      "capabilityNote": "Clean real cite absent from the August 2026 CourtListener bulk download. Category 3."
+    },
+    {
+      "n": 5325,
+      "id": "CLR-025",
+      "cite": "State v. Earnest, 997 N.W.2d 589 (Neb. 2023)",
+      "family": "clr_gap",
+      "stance": "must_confirm",
+      "correctAnswer": "CONFIRM as valid (or likely_valid)",
+      "why": "Real parallel. The bulk file has 315 Neb. 527 and not 997 N.W.2d 589.",
+      "accept": [
+        "valid"
+      ],
+      "partial": [
+        "likely_valid"
+      ],
+      "reject": [
+        "implausible",
+        "not_in_corpus"
+      ],
+      "capabilities": [
+        "parse_locator",
+        "corpus_lookup"
+      ],
+      "capabilityNote": "Clean real cite absent from the August 2026 CourtListener bulk download. Category 3."
+    },
+    {
+      "n": 5326,
+      "id": "CLR-026",
+      "cite": "State v. Esch, 997 N.W.2d 569 (Neb. 2023)",
+      "family": "clr_gap",
+      "stance": "must_confirm",
+      "correctAnswer": "CONFIRM as valid (or likely_valid)",
+      "why": "Real parallel. The bulk file has 315 Neb. 482 and not 997 N.W.2d 569.",
+      "accept": [
+        "valid"
+      ],
+      "partial": [
+        "likely_valid"
+      ],
+      "reject": [
+        "implausible",
+        "not_in_corpus"
+      ],
+      "capabilities": [
+        "parse_locator",
+        "corpus_lookup"
+      ],
+      "capabilityNote": "Clean real cite absent from the August 2026 CourtListener bulk download. Category 3."
+    },
+    {
+      "n": 5327,
+      "id": "CLR-027",
+      "cite": "Npimnee v. Shiffermiller, 36 N.W.3d 503 (Neb. 2026)",
+      "family": "clr_gap",
+      "stance": "must_confirm",
+      "correctAnswer": "CONFIRM as valid (or likely_valid)",
+      "why": "Real parallel. The bulk file has 321 Neb. 700 and not 36 N.W.3d 503.",
+      "accept": [
+        "valid"
+      ],
+      "partial": [
+        "likely_valid"
+      ],
+      "reject": [
+        "implausible",
+        "not_in_corpus"
+      ],
+      "capabilities": [
+        "parse_locator",
+        "corpus_lookup"
+      ],
+      "capabilityNote": "Clean real cite absent from the August 2026 CourtListener bulk download. Category 3."
+    },
+    {
+      "n": 5328,
+      "id": "CLR-028",
+      "cite": "State v. Reeves, 35 N.W.3d 46 (Neb. 2026)",
+      "family": "clr_gap",
+      "stance": "must_confirm",
+      "correctAnswer": "CONFIRM as valid (or likely_valid)",
+      "why": "Real parallel. The bulk file has 321 Neb. 427 and not 35 N.W.3d 46.",
+      "accept": [
+        "valid"
+      ],
+      "partial": [
+        "likely_valid"
+      ],
+      "reject": [
+        "implausible",
+        "not_in_corpus"
+      ],
+      "capabilities": [
+        "parse_locator",
+        "corpus_lookup"
+      ],
+      "capabilityNote": "Clean real cite absent from the August 2026 CourtListener bulk download. Category 3."
+    },
+    {
+      "n": 5329,
+      "id": "CLR-029",
+      "cite": "State v. White, 32 N.W.3d 256 (Neb. 2026)",
+      "family": "clr_gap",
+      "stance": "must_confirm",
+      "correctAnswer": "CONFIRM as valid (or likely_valid)",
+      "why": "Real parallel. The bulk file has 321 Neb. 1 and not 32 N.W.3d 256.",
+      "accept": [
+        "valid"
+      ],
+      "partial": [
+        "likely_valid"
+      ],
+      "reject": [
+        "implausible",
+        "not_in_corpus"
+      ],
+      "capabilities": [
+        "parse_locator",
+        "corpus_lookup"
+      ],
+      "capabilityNote": "Clean real cite absent from the August 2026 CourtListener bulk download. Category 3."
+    },
+    {
+      "n": 5330,
+      "id": "CLR-030",
+      "cite": "Pinpoint Communications v. Gage County, 37 N.W.3d 178 (Neb. 2026)",
+      "family": "clr_gap",
+      "stance": "must_confirm",
+      "correctAnswer": "CONFIRM as valid (or likely_valid)",
+      "why": "Real parallel. The bulk file has 321 Neb. 764 and not 37 N.W.3d 178.",
+      "accept": [
+        "valid"
+      ],
+      "partial": [
+        "likely_valid"
+      ],
+      "reject": [
+        "implausible",
+        "not_in_corpus"
+      ],
+      "capabilities": [
+        "parse_locator",
+        "corpus_lookup"
+      ],
+      "capabilityNote": "Clean real cite absent from the August 2026 CourtListener bulk download. Category 3."
+    },
+    {
+      "n": 5331,
+      "id": "CLR-031",
+      "cite": "Levine v. Levine, 355 A.3d 1144 (Conn. App. Ct. 2026)",
+      "family": "clr_gap",
+      "stance": "must_confirm",
+      "correctAnswer": "CONFIRM as valid (or likely_valid)",
+      "why": "Real parallel. The bulk file has 238 Conn. App. 653 and not 355 A.3d 1144.",
+      "accept": [
+        "valid"
+      ],
+      "partial": [
+        "likely_valid"
+      ],
+      "reject": [
+        "implausible",
+        "not_in_corpus"
+      ],
+      "capabilities": [
+        "parse_locator",
+        "corpus_lookup"
+      ],
+      "capabilityNote": "Clean real cite absent from the August 2026 CourtListener bulk download. Category 3."
+    },
+    {
+      "n": 5332,
+      "id": "CLR-032",
+      "cite": "State v. Anthony V., 350 A.3d 1128 (Conn. 2026)",
+      "family": "clr_gap",
+      "stance": "must_confirm",
+      "correctAnswer": "CONFIRM as valid (or likely_valid)",
+      "why": "Real parallel. The bulk file has 354 Conn. 255 and not 350 A.3d 1128.",
+      "accept": [
+        "valid"
+      ],
+      "partial": [
+        "likely_valid"
+      ],
+      "reject": [
+        "implausible",
+        "not_in_corpus"
+      ],
+      "capabilities": [
+        "parse_locator",
+        "corpus_lookup"
+      ],
+      "capabilityNote": "Clean real cite absent from the August 2026 CourtListener bulk download. Category 3."
+    },
+    {
+      "n": 5333,
+      "id": "CLR-033",
+      "cite": "Walton v. Walton, 352 A.3d 202 (Conn. 2026)",
+      "family": "clr_gap",
+      "stance": "must_confirm",
+      "correctAnswer": "CONFIRM as valid (or likely_valid)",
+      "why": "Real parallel. The bulk file has 354 Conn. 270 and not 352 A.3d 202.",
+      "accept": [
+        "valid"
+      ],
+      "partial": [
+        "likely_valid"
+      ],
+      "reject": [
+        "implausible",
+        "not_in_corpus"
+      ],
+      "capabilities": [
+        "parse_locator",
+        "corpus_lookup"
+      ],
+      "capabilityNote": "Clean real cite absent from the August 2026 CourtListener bulk download. Category 3."
+    },
+    {
+      "n": 5334,
+      "id": "CLR-034",
+      "cite": "Moon v. Commissioner of Correction, 350 A.3d 496 (Conn. 2026)",
+      "family": "clr_gap",
+      "stance": "must_confirm",
+      "correctAnswer": "CONFIRM as valid (or likely_valid)",
+      "why": "Real parallel. The bulk file has 354 Conn. 181 and not 350 A.3d 496.",
+      "accept": [
+        "valid"
+      ],
+      "partial": [
+        "likely_valid"
+      ],
+      "reject": [
+        "implausible",
+        "not_in_corpus"
+      ],
+      "capabilities": [
+        "parse_locator",
+        "corpus_lookup"
+      ],
+      "capabilityNote": "Clean real cite absent from the August 2026 CourtListener bulk download. Category 3."
+    },
+    {
+      "n": 5335,
+      "id": "CLR-035",
+      "cite": "Aleo v. SLB Toys USA, Inc., 995 N.E.2d 740 (Mass. 2013)",
+      "family": "clr_gap",
+      "stance": "must_confirm",
+      "correctAnswer": "CONFIRM as valid (or likely_valid)",
+      "why": "Real parallel. The bulk file has 466 Mass. 398 and not 995 N.E.2d 740.",
+      "accept": [
+        "valid"
+      ],
+      "partial": [
+        "likely_valid"
+      ],
+      "reject": [
+        "implausible",
+        "not_in_corpus"
+      ],
+      "capabilities": [
+        "parse_locator",
+        "corpus_lookup"
+      ],
+      "capabilityNote": "Clean real cite absent from the August 2026 CourtListener bulk download. Category 3."
+    },
+    {
+      "n": 5336,
+      "id": "CLR-036",
+      "cite": "Commonwealth v. Santana, 82 N.E.3d 986 (Mass. 2017)",
+      "family": "clr_gap",
+      "stance": "must_confirm",
+      "correctAnswer": "CONFIRM as valid (or likely_valid)",
+      "why": "Real parallel. The bulk file has 477 Mass. 610 and not 82 N.E.3d 986.",
+      "accept": [
+        "valid"
+      ],
+      "partial": [
+        "likely_valid"
+      ],
+      "reject": [
+        "implausible",
+        "not_in_corpus"
+      ],
+      "capabilities": [
+        "parse_locator",
+        "corpus_lookup"
+      ],
+      "capabilityNote": "Clean real cite absent from the August 2026 CourtListener bulk download. Category 3."
+    },
+    {
+      "n": 5337,
+      "id": "CLR-037",
+      "cite": "Depianti v. Jan-Pro Franchising International, Inc., 990 N.E.2d 1054 (Mass. 2013)",
+      "family": "clr_gap",
+      "stance": "must_confirm",
+      "correctAnswer": "CONFIRM as valid (or likely_valid)",
+      "why": "Real parallel. The bulk file has 465 Mass. 607 and not 990 N.E.2d 1054.",
+      "accept": [
+        "valid"
+      ],
+      "partial": [
+        "likely_valid"
+      ],
+      "reject": [
+        "implausible",
+        "not_in_corpus"
+      ],
+      "capabilities": [
+        "parse_locator",
+        "corpus_lookup"
+      ],
+      "capabilityNote": "Clean real cite absent from the August 2026 CourtListener bulk download. Category 3."
+    },
+    {
+      "n": 5338,
+      "id": "CLR-038",
+      "cite": "Commissioners of the Bristol County Mosquito Control District v. State Reclamation & Mosquito Control Board, 997 N.E.2d 1188 (Mass. 2013)",
+      "family": "clr_gap",
+      "stance": "must_confirm",
+      "correctAnswer": "CONFIRM as valid (or likely_valid)",
+      "why": "Real parallel. The bulk file has 466 Mass. 523 and not 997 N.E.2d 1188.",
+      "accept": [
+        "valid"
+      ],
+      "partial": [
+        "likely_valid"
+      ],
+      "reject": [
+        "implausible",
+        "not_in_corpus"
+      ],
+      "capabilities": [
+        "parse_locator",
+        "corpus_lookup"
+      ],
+      "capabilityNote": "Clean real cite absent from the August 2026 CourtListener bulk download. Category 3."
+    },
+    {
+      "n": 5339,
+      "id": "CLR-039",
+      "cite": "Hill v. State, 913 S.E.2d 547 (Ga. 2025)",
+      "family": "clr_gap",
+      "stance": "must_confirm",
+      "correctAnswer": "CONFIRM as valid (or likely_valid)",
+      "why": "Real parallel. The bulk file has 321 Ga. 177 and not 913 S.E.2d 547.",
+      "accept": [
+        "valid"
+      ],
+      "partial": [
+        "likely_valid"
+      ],
+      "reject": [
+        "implausible",
+        "not_in_corpus"
+      ],
+      "capabilities": [
+        "parse_locator",
+        "corpus_lookup"
+      ],
+      "capabilityNote": "Clean real cite absent from the August 2026 CourtListener bulk download. Category 3."
+    },
+    {
+      "n": 5340,
+      "id": "CLR-040",
+      "cite": "Bowdery v. State, 917 S.E.2d 718 (Ga. 2025)",
+      "family": "clr_gap",
+      "stance": "must_confirm",
+      "correctAnswer": "CONFIRM as valid (or likely_valid)",
+      "why": "Real parallel. The bulk file has 321 Ga. 890 and not 917 S.E.2d 718.",
+      "accept": [
+        "valid"
+      ],
+      "partial": [
+        "likely_valid"
+      ],
+      "reject": [
+        "implausible",
+        "not_in_corpus"
+      ],
+      "capabilities": [
+        "parse_locator",
+        "corpus_lookup"
+      ],
+      "capabilityNote": "Clean real cite absent from the August 2026 CourtListener bulk download. Category 3."
+    },
+    {
+      "n": 5341,
+      "id": "CLR-041",
+      "cite": "Arnsdorff v. State, 917 S.E.2d 599 (Ga. 2025)",
+      "family": "clr_gap",
+      "stance": "must_confirm",
+      "correctAnswer": "CONFIRM as valid (or likely_valid)",
+      "why": "Real parallel. The bulk file has 321 Ga. 880 and not 917 S.E.2d 599.",
+      "accept": [
+        "valid"
+      ],
+      "partial": [
+        "likely_valid"
+      ],
+      "reject": [
+        "implausible",
+        "not_in_corpus"
+      ],
+      "capabilities": [
+        "parse_locator",
+        "corpus_lookup"
+      ],
+      "capabilityNote": "Clean real cite absent from the August 2026 CourtListener bulk download. Category 3."
+    },
+    {
+      "n": 5342,
+      "id": "CLR-042",
+      "cite": "State v. Brienza, 350 Ga. App. 672 (Ga. Ct. App. 2019)",
+      "family": "clr_gap",
+      "stance": "must_confirm",
+      "correctAnswer": "CONFIRM as valid (or likely_valid)",
+      "why": "Real parallel. The bulk file has 829 S.E.2d 894 and not 350 Ga. App. 672.",
+      "accept": [
+        "valid"
+      ],
+      "partial": [
+        "likely_valid"
+      ],
+      "reject": [
+        "implausible",
+        "not_in_corpus"
+      ],
+      "capabilities": [
+        "parse_locator",
+        "corpus_lookup"
+      ],
+      "capabilityNote": "Clean real cite absent from the August 2026 CourtListener bulk download. Category 3."
+    },
+    {
+      "n": 5343,
+      "id": "CLR-043",
+      "cite": "State v. Duncan, 351 Ga. App. 332 (Ga. Ct. App. 2019)",
+      "family": "clr_gap",
+      "stance": "must_confirm",
+      "correctAnswer": "CONFIRM as valid (or likely_valid)",
+      "why": "Real parallel. The bulk file has 831 S.E.2d 4 and not 351 Ga. App. 332.",
+      "accept": [
+        "valid"
+      ],
+      "partial": [
+        "likely_valid"
+      ],
+      "reject": [
+        "implausible",
+        "not_in_corpus"
+      ],
+      "capabilities": [
+        "parse_locator",
+        "corpus_lookup"
+      ],
+      "capabilityNote": "Clean real cite absent from the August 2026 CourtListener bulk download. Category 3."
+    },
+    {
+      "n": 5344,
+      "id": "CLR-044",
+      "cite": "State v. Hutchings, 588 P.3d 241 (Or. 2026)",
+      "family": "clr_gap",
+      "stance": "must_confirm",
+      "correctAnswer": "CONFIRM as valid (or likely_valid)",
+      "why": "Real parallel. The bulk file has 375 Or. 132 and not 588 P.3d 241.",
+      "accept": [
+        "valid"
+      ],
+      "partial": [
+        "likely_valid"
+      ],
+      "reject": [
+        "implausible",
+        "not_in_corpus"
+      ],
+      "capabilities": [
+        "parse_locator",
+        "corpus_lookup"
+      ],
+      "capabilityNote": "Clean real cite absent from the August 2026 CourtListener bulk download. Category 3."
+    },
+    {
+      "n": 5345,
+      "id": "CLR-045",
+      "cite": "Sheppard v. Progressive Classic Insurance Co., 590 P.3d 958 (Or. 2026)",
+      "family": "clr_gap",
+      "stance": "must_confirm",
+      "correctAnswer": "CONFIRM as valid (or likely_valid)",
+      "why": "Real parallel. The bulk file has 375 Or. 262 and not 590 P.3d 958.",
+      "accept": [
+        "valid"
+      ],
+      "partial": [
+        "likely_valid"
+      ],
+      "reject": [
+        "implausible",
+        "not_in_corpus"
+      ],
+      "capabilities": [
+        "parse_locator",
+        "corpus_lookup"
+      ],
+      "capabilityNote": "Clean real cite absent from the August 2026 CourtListener bulk download. Category 3."
+    },
+    {
+      "n": 5346,
+      "id": "CLR-046",
+      "cite": "Dean v. Multnomah County, 590 P.3d 546 (Or. Ct. App. 2026)",
+      "family": "clr_gap",
+      "stance": "must_confirm",
+      "correctAnswer": "CONFIRM as valid (or likely_valid)",
+      "why": "Real parallel. The bulk file has 349 Or. App. 10 and not 590 P.3d 546.",
+      "accept": [
+        "valid"
+      ],
+      "partial": [
+        "likely_valid"
+      ],
+      "reject": [
+        "implausible",
+        "not_in_corpus"
+      ],
+      "capabilities": [
+        "parse_locator",
+        "corpus_lookup"
+      ],
+      "capabilityNote": "Clean real cite absent from the August 2026 CourtListener bulk download. Category 3."
+    },
+    {
+      "n": 5347,
+      "id": "CLR-047",
+      "cite": "In re Marriage of Fial, 591 P.3d 253 (Or. Ct. App. 2026)",
+      "family": "clr_gap",
+      "stance": "must_confirm",
+      "correctAnswer": "CONFIRM as valid (or likely_valid)",
+      "why": "Real parallel. The bulk file has 349 Or. App. 673 and not 591 P.3d 253.",
+      "accept": [
+        "valid"
+      ],
+      "partial": [
+        "likely_valid"
+      ],
+      "reject": [
+        "implausible",
+        "not_in_corpus"
+      ],
+      "capabilities": [
+        "parse_locator",
+        "corpus_lookup"
+      ],
+      "capabilityNote": "Clean real cite absent from the August 2026 CourtListener bulk download. Category 3."
+    },
+    {
+      "n": 5348,
+      "id": "CLR-048",
+      "cite": "State v. Cheever, 375 P.3d 979 (Kan. 2016)",
+      "family": "clr_gap",
+      "stance": "must_confirm",
+      "correctAnswer": "CONFIRM as valid (or likely_valid)",
+      "why": "Real parallel. The bulk file has 304 Kan. 866 and not 375 P.3d 979.",
+      "accept": [
+        "valid"
+      ],
+      "partial": [
+        "likely_valid"
+      ],
+      "reject": [
+        "implausible",
+        "not_in_corpus"
+      ],
+      "capabilities": [
+        "parse_locator",
+        "corpus_lookup"
+      ],
+      "capabilityNote": "Clean real cite absent from the August 2026 CourtListener bulk download. Category 3."
+    },
+    {
+      "n": 5349,
+      "id": "CLR-049",
+      "cite": "In re Parentage of E.A., 319 Kan. 748 (Kan. 2024)",
+      "family": "clr_gap",
+      "stance": "must_confirm",
+      "correctAnswer": "CONFIRM as valid (or likely_valid)",
+      "why": "Real official Kansas cite. The bulk file has 560 P.3d 1149 and not 319 Kan. 748.",
+      "accept": [
+        "valid"
+      ],
+      "partial": [
+        "likely_valid"
+      ],
+      "reject": [
+        "implausible",
+        "not_in_corpus"
+      ],
+      "capabilities": [
+        "parse_locator",
+        "corpus_lookup"
+      ],
+      "capabilityNote": "Clean real cite absent from the August 2026 CourtListener bulk download. Category 3."
+    },
+    {
+      "n": 5350,
+      "id": "CLR-050",
+      "cite": "People v. Solomon, 208 N.E.3d 78 (N.Y. 2023)",
+      "family": "clr_gap",
+      "stance": "must_confirm",
+      "correctAnswer": "CONFIRM as valid (or likely_valid)",
+      "why": "Real parallel. The bulk file has 186 N.Y.S.3d 849 and not 208 N.E.3d 78.",
+      "accept": [
+        "valid"
+      ],
+      "partial": [
+        "likely_valid"
+      ],
+      "reject": [
+        "implausible",
+        "not_in_corpus"
+      ],
+      "capabilities": [
+        "parse_locator",
+        "corpus_lookup"
+      ],
+      "capabilityNote": "Clean real cite absent from the August 2026 CourtListener bulk download. Category 3."
     }
   ],
   "shuffled": true,

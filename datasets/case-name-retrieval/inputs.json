@@ -4,7 +4,7 @@
   "requestShape": {
     "query": "<row.query>"
   },
-  "count": 1461,
+  "count": 1462,
   "rows": [
     {
       "id": "ANAT-A001",
@@ -2216,7 +2216,7 @@
     },
     {
       "id": "JUR-0767-P",
-      "query": "ASSOCIATED RADIO SERVICE COMPANY and Associated Radio Company v. PA…"
+      "query": "Associated Radio Service Co. v. Page Airways, Inc."
     },
     {
       "id": "JUR-0775-P",
@@ -2329,6 +2329,10 @@
     {
       "id": "JUR-1400-P",
       "query": "Hale v. Huggins. &8212 Pasch. 1 Car."
+    },
+    {
+      "id": "JUR-1405-P",
+      "query": "Anadarko Production Co. v. New Mexico"
     },
     {
       "id": "JUR-1413-P",
@@ -2500,7 +2504,7 @@
     },
     {
       "id": "JUR-1713-P",
-      "query": "DOWNTOWN DEVELOPMENT DISTRICT OF the CITY OF NEW ORLEANS v. The CIT…"
+      "query": "Downtown Development District v. City of New Orleans"
     },
     {
       "id": "JUR-1719-P",
@@ -2549,6 +2553,10 @@
     {
       "id": "JUR-1797-P",
       "query": "Sheila OLIVER v. STATE FARM FIRE AND CASUALTY INSURANCE COMPANY"
+    },
+    {
+      "id": "JUR-1807-P",
+      "query": "United States ex rel. Auginaush v. Medure"
     },
     {
       "id": "JUR-1808-P",
@@ -4097,10 +4105,6 @@
     {
       "id": "REP-0393-P",
       "query": "Lansing v. Goelet"
-    },
-    {
-      "id": "REP-0394-P",
-      "query": "LAMB v. PARKMAN"
     },
     {
       "id": "REP-0395-P",

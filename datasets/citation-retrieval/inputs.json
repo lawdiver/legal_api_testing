@@ -4,7 +4,7 @@
   "requestShape": {
     "query": "<row.query>"
   },
-  "count": 5300,
+  "count": 5350,
   "rows": [
     {
       "id": "SEED-MI-N0-P",
@@ -120,11 +120,11 @@
     },
     {
       "id": "SEED-HI-N1-H1",
-      "query": "Halcyon Data Systems v. Delacroix, 91 Haw. 212 (Haw. 1998)"
+      "query": "Halcyon Data Systems v. Delacroix, 91 Haw. 212 (Haw. Ct. App. 1998)"
     },
     {
       "id": "SEED-ND-N0-M1",
-      "query": "State v. Knight, 371 N.W.2d 371 (N.D. 1985)"
+      "query": "State v. Knight, 371 N.W.2d 371 (Neb. 1985)"
     },
     {
       "id": "REP-0187-P",
@@ -144,7 +144,7 @@
     },
     {
       "id": "SEED-ND-N1-P",
-      "query": "State v. Battershaw, 371 N.W.2d 313 (N.D. 1985)"
+      "query": "State v. Battershaw, 371 N.W.2d 313 (Neb. 1985)"
     },
     {
       "id": "JUR-0192-H2",
@@ -168,7 +168,7 @@
     },
     {
       "id": "SEED-HI-N1-M1",
-      "query": "Desmond v. Administrative Director of the Courts, 91 Haw. 221 (Haw. 1998)"
+      "query": "Desmond v. Administrative Director of the Courts, 91 Haw. 221 (Haw. Ct. App. 1998)"
     },
     {
       "id": "BANK-NV-04",
@@ -500,7 +500,7 @@
     },
     {
       "id": "SEED-AK-N1-P",
-      "query": "Loughran v. SUPERIOR COURT OF MARICOPA, 699 P.2d 1287 (Alaska 1985)"
+      "query": "Loughran v. SUPERIOR COURT OF MARICOPA, 699 P.2d 1287 (Ariz. 1985)"
     },
     {
       "id": "JUR-0035-H2",
@@ -800,7 +800,7 @@
     },
     {
       "id": "SEED-RI-N0-P",
-      "query": "In Re Timbers, 674 A.2d 1221 (R.I. 1996)"
+      "query": "In Re Timbers, 674 A.2d 1221 (Pa. Ct. Jud. Disc. 1996)"
     },
     {
       "id": "BANK-MT-08",
@@ -900,7 +900,7 @@
     },
     {
       "id": "SEED-DE-N1-P",
-      "query": "Beach v. Jean, 746 A.2d 228 (Del. 1999)"
+      "query": "Beach v. Jean, 746 A.2d 228 (Conn. Super. Ct. 1999)"
     },
     {
       "id": "JUR-0287-H1",
@@ -1104,7 +1104,7 @@
     },
     {
       "id": "JUR-1405-P",
-      "query": "In re DEPARTMENT OF ENERGY STRIPPER WELL EXEMPTION LITIGATION. ANAD…, 956 F.2d 282 (7-2561)"
+      "query": "Anadarko Production Co. v. New Mexico, 956 F.2d 282 (7-2561)"
     },
     {
       "id": "REP-0538-H",
@@ -1212,7 +1212,7 @@
     },
     {
       "id": "SEED-DE-N1-H1",
-      "query": "Northgate Indemnity Co. v. Whitcomb, 746 A.2d 228 (Del. 1999)"
+      "query": "Northgate Indemnity Co. v. Whitcomb, 746 A.2d 228 (Conn. Super. Ct. 1999)"
     },
     {
       "id": "BANK-MN-01",
@@ -1960,7 +1960,7 @@
     },
     {
       "id": "SEED-IN-N1-P",
-      "query": "In Re Termination Parent-Child Rel. of JM, 895 N.E.2d 1228 (Ind. 2008)"
+      "query": "In Re Termination Parent-Child Rel. of JM, 895 N.E.2d 1228 (Ind. Ct. App. 2008)"
     },
     {
       "id": "JUR-1099-P",
@@ -2080,7 +2080,7 @@
     },
     {
       "id": "SEED-MN-N0-M1",
-      "query": "In Re McDivitt Estate, 425 N.W.2d 557 (Minn. 1988)"
+      "query": "In Re McDivitt Estate, 425 N.W.2d 557 (Mich. Ct. App. 1988)"
     },
     {
       "id": "SEED-UT-P",
@@ -2396,7 +2396,7 @@
     },
     {
       "id": "SEED-UT-N1-M1",
-      "query": "Hill v. Hill, 232 Utah Adv. Rep. 61 (Utah 1994)"
+      "query": "Hill v. Hill, 232 Utah Adv. Rep. 61 (Utah Ct. App. 1994)"
     },
     {
       "id": "BANK-ID-06",
@@ -2676,7 +2676,7 @@
     },
     {
       "id": "SEED-NM-N1-P",
-      "query": "State v. Ingram, 126 N.M. 426 (N.M. 1998)"
+      "query": "State v. Ingram, 126 N.M. 426 (N.M. Ct. App. 1998)"
     },
     {
       "id": "REP-0456-H",
@@ -2900,7 +2900,7 @@
     },
     {
       "id": "SEED-UT-N0-P",
-      "query": "City of Orem v. Henrie, 232 Utah Adv. Rep. 9 (Utah 1994)"
+      "query": "City of Orem v. Henrie, 232 Utah Adv. Rep. 9 (Utah Ct. App. 1994)"
     },
     {
       "id": "BANK-MT-02",
@@ -3504,7 +3504,7 @@
     },
     {
       "id": "SEED-LA-N1-P",
-      "query": "Hyland v. State, 660 So. 2d 1187 (La. 1995)"
+      "query": "Hyland v. State, 660 So. 2d 1187 (Fla. 1st DCA 1995)"
     },
     {
       "id": "JUR-0201-H1",
@@ -3620,7 +3620,7 @@
     },
     {
       "id": "SEED-IA-N1-H1",
-      "query": "Pinnacle Rail Services v. Ostrander, 778 N.W.2d 29 (Iowa 2010)"
+      "query": "Pinnacle Rail Services v. Ostrander, 778 N.W.2d 29 (Wis. 2010)"
     },
     {
       "id": "REP-0614-H",
@@ -3696,7 +3696,7 @@
     },
     {
       "id": "SEED-MS-N1-H1",
-      "query": "Ashcombe Holdings, LLC v. Petrillo, 895 So. 2d 851 (Miss. 2004)"
+      "query": "Ashcombe Holdings, LLC v. Petrillo, 895 So. 2d 851 (Ala. 2004)"
     },
     {
       "id": "JUR-1622-P",
@@ -3832,7 +3832,7 @@
     },
     {
       "id": "SEED-LA-N1-M1",
-      "query": "Hyland v. State, 660 So. 2d 1178 (La. 1995)"
+      "query": "Hyland v. State, 660 So. 2d 1178 (Fla. 1st DCA 1995)"
     },
     {
       "id": "BANK-IA-13",
@@ -3932,7 +3932,7 @@
     },
     {
       "id": "SEED-MN-N1-H1",
-      "query": "Halcyon Data Systems v. Delacroix, 425 N.W.2d 585 (Minn. 1988)"
+      "query": "Halcyon Data Systems v. Delacroix, 425 N.W.2d 585 (Minn. Ct. App. 1988)"
     },
     {
       "id": "JUR-1481-P",
@@ -4040,7 +4040,7 @@
     },
     {
       "id": "SEED-HI-N1-P",
-      "query": "Desmond v. Administrative Director of the Courts, 91 Haw. 212 (Haw. 1998)"
+      "query": "Desmond v. Administrative Director of the Courts, 91 Haw. 212 (Haw. Ct. App. 1998)"
     },
     {
       "id": "BANK-VT-10",
@@ -4092,7 +4092,7 @@
     },
     {
       "id": "SEED-MS-N1-P",
-      "query": "Ex Parte Newton, 895 So. 2d 851 (Miss. 2004)"
+      "query": "Ex Parte Newton, 895 So. 2d 851 (Ala. 2004)"
     },
     {
       "id": "JUR-0384-H1",
@@ -4136,7 +4136,7 @@
     },
     {
       "id": "SEED-ND-N1-M1",
-      "query": "State v. Battershaw, 371 N.W.2d 331 (N.D. 1985)"
+      "query": "State v. Battershaw, 371 N.W.2d 331 (Neb. 1985)"
     },
     {
       "id": "BANK-DE-15",
@@ -4568,7 +4568,7 @@
     },
     {
       "id": "SEED-UT-N1-H1",
-      "query": "Pinnacle Rail Services v. Ostrander, 232 Utah Adv. Rep. 16 (Utah 1994)"
+      "query": "Pinnacle Rail Services v. Ostrander, 232 Utah Adv. Rep. 16 (Utah Ct. App. 1994)"
     },
     {
       "id": "JUR-0122-H1",
@@ -4736,7 +4736,7 @@
     },
     {
       "id": "SEED-RI-N0-H1",
-      "query": "Pinnacle Rail Services v. Ostrander, 674 A.2d 1221 (R.I. 1996)"
+      "query": "Pinnacle Rail Services v. Ostrander, 674 A.2d 1221 (Pa. Ct. Jud. Disc. 1996)"
     },
     {
       "id": "SEED-OR-N0-P",
@@ -4876,7 +4876,7 @@
     },
     {
       "id": "SEED-IN-N1-H1",
-      "query": "Pinnacle Rail Services v. Ostrander, 895 N.E.2d 1228 (Ind. 2008)"
+      "query": "Pinnacle Rail Services v. Ostrander, 895 N.E.2d 1228 (Ind. Ct. App. 2008)"
     },
     {
       "id": "REP-0366-P",
@@ -5068,7 +5068,7 @@
     },
     {
       "id": "SEED-MO-N1-H1",
-      "query": "Halcyon Data Systems v. Delacroix, 854 S.W.2d 368 (Mo. 1993)"
+      "query": "Halcyon Data Systems v. Delacroix, 854 S.W.2d 368 (Ark. Ct. App. 1993)"
     },
     {
       "id": "BANK-OR-02",
@@ -5280,7 +5280,7 @@
     },
     {
       "id": "JUR-1131-P",
-      "query": "IN RE: Roberta Ellarae WRIGHT, 591 B.R. 68 (5-36-10-2)"
+      "query": "In re Gomes, 591 B.R. 68 (5-36-10-2)"
     },
     {
       "id": "JUR-0071-H2",
@@ -5364,7 +5364,7 @@
     },
     {
       "id": "SEED-NM-N1-M1",
-      "query": "State v. Ingram, 126 N.M. 462 (N.M. 1998)"
+      "query": "State v. Ingram, 126 N.M. 462 (N.M. Ct. App. 1998)"
     },
     {
       "id": "TRICK-035",
@@ -5420,7 +5420,7 @@
     },
     {
       "id": "TRICK-002",
-      "query": "Penna v. Toyota Motor Sales, U.S.A., Inc., 11 Cal. App. 5th 614 (Cal. Ct. App. 2017)"
+      "query": "Penna v. Toyota Motor Sales, U.S.A., Inc., 11 Cal. 4th 376 (Cal. 1995)"
     },
     {
       "id": "JUR-0089-H2",
@@ -6612,7 +6612,7 @@
     },
     {
       "id": "SEED-DE-N1-M1",
-      "query": "Beach v. Jean, 746 A.2d 282 (Del. 1999)"
+      "query": "Beach v. Jean, 746 A.2d 282 (Conn. Super. Ct. 1999)"
     },
     {
       "id": "JUR-0322-H1",
@@ -6648,7 +6648,7 @@
     },
     {
       "id": "SEED-MS-N1-M1",
-      "query": "Ex Parte Newton, 895 So. 2d 815 (Miss. 2004)"
+      "query": "Ex Parte Newton, 895 So. 2d 815 (Ala. 2004)"
     },
     {
       "id": "ANAT-A419",
@@ -6944,7 +6944,7 @@
     },
     {
       "id": "SEED-MO-N1-M1",
-      "query": "General Agents Insurance Co. of America v. People's Bank & Trust Co., 854 S.W.2d 386 (Mo. 1993)"
+      "query": "General Agents Insurance Co. of America v. People's Bank & Trust Co., 854 S.W.2d 386 (Ark. Ct. App. 1993)"
     },
     {
       "id": "SEED-KS-V1",
@@ -7644,7 +7644,7 @@
     },
     {
       "id": "JUR-1713-P",
-      "query": "DOWNTOWN DEVELOPMENT DISTRICT OF the CITY OF NEW ORLEANS v. The CIT…, 272 So. 3d 917 (1-18-29741)"
+      "query": "Downtown Development District v. City of New Orleans, 272 So. 3d 917 (1-18-29741)"
     },
     {
       "id": "BANK-NC-06",
@@ -7972,7 +7972,7 @@
     },
     {
       "id": "SEED-IA-N1-P",
-      "query": "In the Matter of Disciplinary Proceedings Against Batt, 778 N.W.2d 29 (Iowa 2010)"
+      "query": "In the Matter of Disciplinary Proceedings Against Batt, 778 N.W.2d 29 (Wis. 2010)"
     },
     {
       "id": "REP-0166-H",
@@ -8228,7 +8228,7 @@
     },
     {
       "id": "SEED-DE-N0-M1",
-      "query": "Ives v. Nmtc, 746 A.2d 263 (Del. 1999)"
+      "query": "Ives v. Nmtc, 746 A.2d 263 (Conn. Super. Ct. 1999)"
     },
     {
       "id": "REP-0684-P",
@@ -8468,7 +8468,7 @@
     },
     {
       "id": "SEED-NM-N1-H1",
-      "query": "Ashcombe Holdings, LLC v. Petrillo, 126 N.M. 426 (N.M. 1998)"
+      "query": "Ashcombe Holdings, LLC v. Petrillo, 126 N.M. 426 (N.M. Ct. App. 1998)"
     },
     {
       "id": "BANK-HI-08",
@@ -9448,7 +9448,7 @@
     },
     {
       "id": "SEED-MN-N1-P",
-      "query": "Parranto Bros., 425 N.W.2d 585 (Minn. 1988)"
+      "query": "Parranto Bros., 425 N.W.2d 585 (Minn. Ct. App. 1988)"
     },
     {
       "id": "SEED-AL-N0-P",
@@ -9628,7 +9628,7 @@
     },
     {
       "id": "JUR-1807-P",
-      "query": "UNITED STATES ex rel, 8 Am. Tribal Law 304 (1-23-19652)"
+      "query": "United States ex rel. Auginaush v. Medure, 8 Am. Tribal Law 304 (1-23-19652)"
     },
     {
       "id": "JUR-0633-P",
@@ -9772,7 +9772,7 @@
     },
     {
       "id": "SEED-MN-N1-M1",
-      "query": "Parranto Bros., 425 N.W.2d 558 (Minn. 1988)"
+      "query": "Parranto Bros., 425 N.W.2d 558 (Minn. Ct. App. 1988)"
     },
     {
       "id": "OVRL-064",
@@ -10300,7 +10300,7 @@
     },
     {
       "id": "SEED-ME-N1-H1",
-      "query": "Halcyon Data Systems v. Delacroix, 784 A.2d 31 (Me. 2001)"
+      "query": "Halcyon Data Systems v. Delacroix, 784 A.2d 31 (Md. 2001)"
     },
     {
       "id": "BANK-NY-02",
@@ -10556,7 +10556,7 @@
     },
     {
       "id": "SEED-OK-N1-M1",
-      "query": "Warner v. Hillcrest Medical Center, 914 P.2d 1006 (Okla. 1995)"
+      "query": "Warner v. Hillcrest Medical Center, 914 P.2d 1006 (Okla. Civ. App. 1995)"
     },
     {
       "id": "ANAT-A464",
@@ -10672,7 +10672,7 @@
     },
     {
       "id": "SEED-RI-N0-M1",
-      "query": "In Re Timbers, 674 A.2d 1212 (R.I. 1996)"
+      "query": "In Re Timbers, 674 A.2d 1212 (Pa. Ct. Jud. Disc. 1996)"
     },
     {
       "id": "REP-0557-H",
@@ -10796,7 +10796,7 @@
     },
     {
       "id": "SEED-MN-N0-H1",
-      "query": "Northgate Indemnity Co. v. Whitcomb, 425 N.W.2d 575 (Minn. 1988)"
+      "query": "Northgate Indemnity Co. v. Whitcomb, 425 N.W.2d 575 (Mich. Ct. App. 1988)"
     },
     {
       "id": "JUR-0414-H1",
@@ -11456,7 +11456,7 @@
     },
     {
       "id": "SEED-LA-N0-H1",
-      "query": "Ferraro Grain Partners v. Verduzco-Ruiz, 660 So. 2d 1187 (La. 1995)"
+      "query": "Ferraro Grain Partners v. Verduzco-Ruiz, 660 So. 2d 1187 (Fla. 5th DCA 1995)"
     },
     {
       "id": "BANK-ND-14",
@@ -11668,7 +11668,7 @@
     },
     {
       "id": "SEED-DE-N0-P",
-      "query": "Ives v. Nmtc, 746 A.2d 236 (Del. 1999)"
+      "query": "Ives v. Nmtc, 746 A.2d 236 (Conn. Super. Ct. 1999)"
     },
     {
       "id": "REP-0031-P",
@@ -12000,7 +12000,7 @@
     },
     {
       "id": "SEED-OK-N1-H1",
-      "query": "Northgate Indemnity Co. v. Whitcomb, 914 P.2d 1060 (Okla. 1995)"
+      "query": "Northgate Indemnity Co. v. Whitcomb, 914 P.2d 1060 (Okla. Civ. App. 1995)"
     },
     {
       "id": "REP-0043-H",
@@ -12152,7 +12152,7 @@
     },
     {
       "id": "JUR-0767-P",
-      "query": "ASSOCIATED RADIO SERVICE COMPANY and Associated Radio Company v. PA…, 73 F.R.D. 633 (4-43-5-1)"
+      "query": "Associated Radio Service Co. v. Page Airways, Inc., 73 F.R.D. 633 (4-43-5-1)"
     },
     {
       "id": "TRICK-029",
@@ -12180,7 +12180,7 @@
     },
     {
       "id": "SEED-AK-N1-M1",
-      "query": "Loughran v. SUPERIOR COURT OF MARICOPA, 699 P.2d 1278 (Alaska 1985)"
+      "query": "Loughran v. SUPERIOR COURT OF MARICOPA, 699 P.2d 1278 (Ariz. 1985)"
     },
     {
       "id": "BANK-GA-10",
@@ -12264,7 +12264,7 @@
     },
     {
       "id": "SEED-LA-N0-M1",
-      "query": "Adams v. State, 660 So. 2d 1178 (La. 1995)"
+      "query": "Adams v. State, 660 So. 2d 1178 (Fla. 5th DCA 1995)"
     },
     {
       "id": "JUR-0999-P",
@@ -12284,7 +12284,7 @@
     },
     {
       "id": "SEED-NJ-N1-H1",
-      "query": "Ashcombe Holdings, LLC v. Petrillo, 142 N.J. Super. 516 (N.J. 1976)"
+      "query": "Ashcombe Holdings, LLC v. Petrillo, 142 N.J. Super. 516 (N.J. Super. Ct. Ch. Div. 1976)"
     },
     {
       "id": "REP-0097-P",
@@ -12732,7 +12732,7 @@
     },
     {
       "id": "SEED-NJ-N0-M1",
-      "query": "Tompkins v. Pryor, 142 N.J. Eq. 532 (N.J. 1948)"
+      "query": "Tompkins v. Pryor, 142 N.J. Eq. 532 (N.J. Ch. 1948)"
     },
     {
       "id": "REP-0591-H",
@@ -12940,7 +12940,7 @@
     },
     {
       "id": "SEED-ND-N1-H1",
-      "query": "Northgate Indemnity Co. v. Whitcomb, 371 N.W.2d 313 (N.D. 1985)"
+      "query": "Northgate Indemnity Co. v. Whitcomb, 371 N.W.2d 313 (Neb. 1985)"
     },
     {
       "id": "JUR-1163-P",
@@ -13032,7 +13032,7 @@
     },
     {
       "id": "SEED-ND-N0-H1",
-      "query": "Ferraro Grain Partners v. Verduzco-Ruiz, 371 N.W.2d 317 (N.D. 1985)"
+      "query": "Ferraro Grain Partners v. Verduzco-Ruiz, 371 N.W.2d 317 (Neb. 1985)"
     },
     {
       "id": "REP-0241-H",
@@ -13544,7 +13544,7 @@
     },
     {
       "id": "SEED-UT-N0-M1",
-      "query": "City of Orem v. Henrie, 232 Utah Adv. Rep. 10 (Utah 1994)"
+      "query": "City of Orem v. Henrie, 232 Utah Adv. Rep. 10 (Utah Ct. App. 1994)"
     },
     {
       "id": "ANAT-A350",
@@ -13972,7 +13972,7 @@
     },
     {
       "id": "SEED-OK-N1-P",
-      "query": "Warner v. Hillcrest Medical Center, 914 P.2d 1060 (Okla. 1995)"
+      "query": "Warner v. Hillcrest Medical Center, 914 P.2d 1060 (Okla. Civ. App. 1995)"
     },
     {
       "id": "JUR-1123-P",
@@ -13980,7 +13980,7 @@
     },
     {
       "id": "SEED-NJ-N1-P",
-      "query": "Polshek v. Bergen Cty. Iron Works, 142 N.J. Super. 516 (N.J. 1976)"
+      "query": "Polshek v. Bergen Cty. Iron Works, 142 N.J. Super. 516 (N.J. Super. Ct. Ch. Div. 1976)"
     },
     {
       "id": "REP-0195-P",
@@ -14008,7 +14008,7 @@
     },
     {
       "id": "SEED-MO-N1-P",
-      "query": "General Agents Insurance Co. of America v. People's Bank & Trust Co., 854 S.W.2d 368 (Mo. 1993)"
+      "query": "General Agents Insurance Co. of America v. People's Bank & Trust Co., 854 S.W.2d 368 (Ark. Ct. App. 1993)"
     },
     {
       "id": "JUR-0166-H1",
@@ -14304,7 +14304,7 @@
     },
     {
       "id": "SEED-ME-N1-P",
-      "query": "Hickman v. Carven, 784 A.2d 31 (Me. 2001)"
+      "query": "Hickman v. Carven, 784 A.2d 31 (Md. 2001)"
     },
     {
       "id": "JUR-0351-H2",
@@ -14448,7 +14448,7 @@
     },
     {
       "id": "SEED-UT-N0-H1",
-      "query": "Halcyon Data Systems v. Delacroix, 232 Utah Adv. Rep. 9 (Utah 1994)"
+      "query": "Halcyon Data Systems v. Delacroix, 232 Utah Adv. Rep. 9 (Utah Ct. App. 1994)"
     },
     {
       "id": "ANAT-A421",
@@ -15172,7 +15172,7 @@
     },
     {
       "id": "SEED-MO-N0-M1",
-      "query": "Williams v. State, 854 S.W.2d 307 (Mo. 1993)"
+      "query": "Williams v. State, 854 S.W.2d 307 (Ark. Ct. App. 1993)"
     },
     {
       "id": "ANAT-A366",
@@ -15492,7 +15492,7 @@
     },
     {
       "id": "SEED-NJ-N0-P",
-      "query": "Tompkins v. Pryor, 142 N.J. Eq. 523 (N.J. 1948)"
+      "query": "Tompkins v. Pryor, 142 N.J. Eq. 523 (N.J. Ch. 1948)"
     },
     {
       "id": "JUR-0389-H1",
@@ -15740,7 +15740,7 @@
     },
     {
       "id": "SEED-LA-N0-P",
-      "query": "Adams v. State, 660 So. 2d 1187 (La. 1995)"
+      "query": "Adams v. State, 660 So. 2d 1187 (Fla. 5th DCA 1995)"
     },
     {
       "id": "REP-0548-P",
@@ -15964,7 +15964,7 @@
     },
     {
       "id": "SEED-NJ-N0-H1",
-      "query": "Halcyon Data Systems v. Delacroix, 142 N.J. Eq. 523 (N.J. 1948)"
+      "query": "Halcyon Data Systems v. Delacroix, 142 N.J. Eq. 523 (N.J. Ch. 1948)"
     },
     {
       "id": "JUR-0110-H1",
@@ -16636,7 +16636,7 @@
     },
     {
       "id": "SEED-ME-N1-M1",
-      "query": "Hickman v. Carven, 784 A.2d 13 (Me. 2001)"
+      "query": "Hickman v. Carven, 784 A.2d 13 (Md. 2001)"
     },
     {
       "id": "REP-0796-P",
@@ -16696,7 +16696,7 @@
     },
     {
       "id": "SEED-IA-N1-M1",
-      "query": "In the Matter of Disciplinary Proceedings Against Batt, 778 N.W.2d 92 (Iowa 2010)"
+      "query": "In the Matter of Disciplinary Proceedings Against Batt, 778 N.W.2d 92 (Wis. 2010)"
     },
     {
       "id": "SEED-VA-N0-P",
@@ -17032,7 +17032,7 @@
     },
     {
       "id": "SEED-AK-N1-H1",
-      "query": "Halcyon Data Systems v. Delacroix, 699 P.2d 1287 (Alaska 1985)"
+      "query": "Halcyon Data Systems v. Delacroix, 699 P.2d 1287 (Ariz. 1985)"
     },
     {
       "id": "REP-0569-P",
@@ -18604,7 +18604,7 @@
     },
     {
       "id": "SEED-ND-N0-P",
-      "query": "State v. Knight, 371 N.W.2d 317 (N.D. 1985)"
+      "query": "State v. Knight, 371 N.W.2d 317 (Neb. 1985)"
     },
     {
       "id": "TRICK-049",
@@ -18684,7 +18684,7 @@
     },
     {
       "id": "SEED-UT-N1-P",
-      "query": "Hill v. Hill, 232 Utah Adv. Rep. 16 (Utah 1994)"
+      "query": "Hill v. Hill, 232 Utah Adv. Rep. 16 (Utah Ct. App. 1994)"
     },
     {
       "id": "JUR-0427-H1",
@@ -18864,7 +18864,7 @@
     },
     {
       "id": "SEED-NJ-N1-M1",
-      "query": "Polshek v. Bergen Cty. Iron Works, 142 N.J. Super. 561 (N.J. 1976)"
+      "query": "Polshek v. Bergen Cty. Iron Works, 142 N.J. Super. 561 (N.J. Super. Ct. Ch. Div. 1976)"
     },
     {
       "id": "REP-0568-P",
@@ -18960,7 +18960,7 @@
     },
     {
       "id": "SEED-MN-N0-P",
-      "query": "In Re McDivitt Estate, 425 N.W.2d 575 (Minn. 1988)"
+      "query": "In Re McDivitt Estate, 425 N.W.2d 575 (Mich. Ct. App. 1988)"
     },
     {
       "id": "REP-0600-P",
@@ -19184,7 +19184,7 @@
     },
     {
       "id": "SEED-MO-N0-H1",
-      "query": "Ferraro Grain Partners v. Verduzco-Ruiz, 854 S.W.2d 370 (Mo. 1993)"
+      "query": "Ferraro Grain Partners v. Verduzco-Ruiz, 854 S.W.2d 370 (Ark. Ct. App. 1993)"
     },
     {
       "id": "REP-0797-P",
@@ -19660,7 +19660,7 @@
     },
     {
       "id": "SEED-IN-N1-M1",
-      "query": "In Re Termination Parent-Child Rel. of JM, 895 N.E.2d 1282 (Ind. 2008)"
+      "query": "In Re Termination Parent-Child Rel. of JM, 895 N.E.2d 1282 (Ind. Ct. App. 2008)"
     },
     {
       "id": "JUR-1898-P",
@@ -19772,7 +19772,7 @@
     },
     {
       "id": "SEED-MO-N0-P",
-      "query": "Williams v. State, 854 S.W.2d 370 (Mo. 1993)"
+      "query": "Williams v. State, 854 S.W.2d 370 (Ark. Ct. App. 1993)"
     },
     {
       "id": "JUR-0332-H2",
@@ -20416,7 +20416,7 @@
     },
     {
       "id": "SEED-DE-N0-H1",
-      "query": "Ferraro Grain Partners v. Verduzco-Ruiz, 746 A.2d 236 (Del. 1999)"
+      "query": "Ferraro Grain Partners v. Verduzco-Ruiz, 746 A.2d 236 (Conn. Super. Ct. 1999)"
     },
     {
       "id": "JUR-0375-H2",
@@ -21205,6 +21205,206 @@
     {
       "id": "JUR-0005-H1",
       "query": "Northgate Indemnity Co. v. Whitcomb, 792 F. Supp. 3d 1241 (3)"
+    },
+    {
+      "id": "CLR-001",
+      "query": "Glendale Shooting Club, Inc. v. Landolt, No. SC101187 (Mo. banc July 21, 2026)"
+    },
+    {
+      "id": "CLR-002",
+      "query": "Young v. State, No. SC101253 (Mo. banc July 7, 2026)"
+    },
+    {
+      "id": "CLR-003",
+      "query": "State v. Otis, No. SC101190 (Mo. banc June 23, 2026)"
+    },
+    {
+      "id": "CLR-004",
+      "query": "State v. Harris, No. SC101233 (Mo. banc June 23, 2026)"
+    },
+    {
+      "id": "CLR-005",
+      "query": "State v. Grissom, No. SD38986 (Mo. Ct. App. Aug. 20, 2026)"
+    },
+    {
+      "id": "CLR-006",
+      "query": "Hayes v. St. Louis County Police Department, No. ED113903 (Mo. Ct. App. Aug. 18, 2026)"
+    },
+    {
+      "id": "CLR-007",
+      "query": "In re H.H., 2026 N.H. 29 (N.H. 2026)"
+    },
+    {
+      "id": "CLR-008",
+      "query": "Royce v. State Farm Fire & Casualty Co., 2026 N.H. 28 (N.H. 2026)"
+    },
+    {
+      "id": "CLR-009",
+      "query": "Manutsom v. Town of Hollis, 2026 N.H. 27 (N.H. 2026)"
+    },
+    {
+      "id": "CLR-010",
+      "query": "State v. Montgomery, 2026 N.H. 24 (N.H. 2026)"
+    },
+    {
+      "id": "CLR-011",
+      "query": "State v. Freese, 2026 N.H. 18 (N.H. 2026)"
+    },
+    {
+      "id": "CLR-012",
+      "query": "Martell v. Gold Bess Shooting Club, LLC, 2026 N.H. 1 (N.H. 2026)"
+    },
+    {
+      "id": "CLR-013",
+      "query": "Dorsey v. Hearns, 433 So. 3d 481 (Fla. 6th DCA 2026)"
+    },
+    {
+      "id": "CLR-014",
+      "query": "Bright v. State, 432 So. 3d 485 (Fla. 2026)"
+    },
+    {
+      "id": "CLR-015",
+      "query": "Ruffenach v. Deutsche Bank National Trust Co., 431 So. 3d 1055 (Fla. 6th DCA 2026)"
+    },
+    {
+      "id": "CLR-016",
+      "query": "Hessert v. Hessert, 431 So. 3d 610 (Fla. 6th DCA 2026)"
+    },
+    {
+      "id": "CLR-017",
+      "query": "Lemos v. State, 431 So. 3d 599 (Fla. 5th DCA 2026)"
+    },
+    {
+      "id": "CLR-018",
+      "query": "Pantoja v. Francis, 431 So. 3d 593 (Fla. 3d DCA 2026)"
+    },
+    {
+      "id": "CLR-019",
+      "query": "Sheik Island Farm, Inc. v. Covington Farm, Inc., 429 So. 3d 1095 (Fla. 2d DCA 2026)"
+    },
+    {
+      "id": "CLR-020",
+      "query": "Loumpos v. Bank One, 423 So. 3d 856 (Fla. 2025)"
+    },
+    {
+      "id": "CLR-021",
+      "query": "People v. March, 886 N.W.2d 396 (Mich. 2016)"
+    },
+    {
+      "id": "CLR-022",
+      "query": "People v. Little, 885 N.W.2d 832 (Mich. 2016)"
+    },
+    {
+      "id": "CLR-023",
+      "query": "Bank of America, N.A. v. Fidelity National Title Insurance Co., 892 N.W.2d 467 (Mich. Ct. App. 2016)"
+    },
+    {
+      "id": "CLR-024",
+      "query": "In re Interest of Jessalina M., 997 N.W.2d 778 (Neb. 2023)"
+    },
+    {
+      "id": "CLR-025",
+      "query": "State v. Earnest, 997 N.W.2d 589 (Neb. 2023)"
+    },
+    {
+      "id": "CLR-026",
+      "query": "State v. Esch, 997 N.W.2d 569 (Neb. 2023)"
+    },
+    {
+      "id": "CLR-027",
+      "query": "Npimnee v. Shiffermiller, 36 N.W.3d 503 (Neb. 2026)"
+    },
+    {
+      "id": "CLR-028",
+      "query": "State v. Reeves, 35 N.W.3d 46 (Neb. 2026)"
+    },
+    {
+      "id": "CLR-029",
+      "query": "State v. White, 32 N.W.3d 256 (Neb. 2026)"
+    },
+    {
+      "id": "CLR-030",
+      "query": "Pinpoint Communications v. Gage County, 37 N.W.3d 178 (Neb. 2026)"
+    },
+    {
+      "id": "CLR-031",
+      "query": "Levine v. Levine, 355 A.3d 1144 (Conn. App. Ct. 2026)"
+    },
+    {
+      "id": "CLR-032",
+      "query": "State v. Anthony V., 350 A.3d 1128 (Conn. 2026)"
+    },
+    {
+      "id": "CLR-033",
+      "query": "Walton v. Walton, 352 A.3d 202 (Conn. 2026)"
+    },
+    {
+      "id": "CLR-034",
+      "query": "Moon v. Commissioner of Correction, 350 A.3d 496 (Conn. 2026)"
+    },
+    {
+      "id": "CLR-035",
+      "query": "Aleo v. SLB Toys USA, Inc., 995 N.E.2d 740 (Mass. 2013)"
+    },
+    {
+      "id": "CLR-036",
+      "query": "Commonwealth v. Santana, 82 N.E.3d 986 (Mass. 2017)"
+    },
+    {
+      "id": "CLR-037",
+      "query": "Depianti v. Jan-Pro Franchising International, Inc., 990 N.E.2d 1054 (Mass. 2013)"
+    },
+    {
+      "id": "CLR-038",
+      "query": "Commissioners of the Bristol County Mosquito Control District v. State Reclamation & Mosquito Control Board, 997 N.E.2d 1188 (Mass. 2013)"
+    },
+    {
+      "id": "CLR-039",
+      "query": "Hill v. State, 913 S.E.2d 547 (Ga. 2025)"
+    },
+    {
+      "id": "CLR-040",
+      "query": "Bowdery v. State, 917 S.E.2d 718 (Ga. 2025)"
+    },
+    {
+      "id": "CLR-041",
+      "query": "Arnsdorff v. State, 917 S.E.2d 599 (Ga. 2025)"
+    },
+    {
+      "id": "CLR-042",
+      "query": "State v. Brienza, 350 Ga. App. 672 (Ga. Ct. App. 2019)"
+    },
+    {
+      "id": "CLR-043",
+      "query": "State v. Duncan, 351 Ga. App. 332 (Ga. Ct. App. 2019)"
+    },
+    {
+      "id": "CLR-044",
+      "query": "State v. Hutchings, 588 P.3d 241 (Or. 2026)"
+    },
+    {
+      "id": "CLR-045",
+      "query": "Sheppard v. Progressive Classic Insurance Co., 590 P.3d 958 (Or. 2026)"
+    },
+    {
+      "id": "CLR-046",
+      "query": "Dean v. Multnomah County, 590 P.3d 546 (Or. Ct. App. 2026)"
+    },
+    {
+      "id": "CLR-047",
+      "query": "In re Marriage of Fial, 591 P.3d 253 (Or. Ct. App. 2026)"
+    },
+    {
+      "id": "CLR-048",
+      "query": "State v. Cheever, 375 P.3d 979 (Kan. 2016)"
+    },
+    {
+      "id": "CLR-049",
+      "query": "In re Parentage of E.A., 319 Kan. 748 (Kan. 2024)"
+    },
+    {
+      "id": "CLR-050",
+      "query": "People v. Solomon, 208 N.E.3d 78 (N.Y. 2023)"
     }
   ]
 }

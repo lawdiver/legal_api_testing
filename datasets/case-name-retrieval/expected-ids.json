@@ -1,0 +1,275 @@
+{
+  "note": "Case ids found in the corpus by the exact printed Westlaw or Lexis cite. The API strips vendor cites, so the id is what can be graded.",
+  "rows": {
+    "BANK-AK-03": {
+      "caseId": "102198500000085",
+      "vendorCite": "1985 Alas. LEXIS 269",
+      "corpusCaption": "Zeman v. Lufthansa German Airlines"
+    },
+    "BANK-AL-03": {
+      "caseId": "101198900000611",
+      "vendorCite": "1989 Ala. LEXIS 446",
+      "corpusCaption": "West v. Founders Life Assur. Co. of Florida"
+    },
+    "BANK-AR-04": {
+      "caseId": "104199000000187",
+      "vendorCite": "1990 Ark. LEXIS 491",
+      "corpusCaption": "Finn v. McCuen"
+    },
+    "BANK-CA-04": {
+      "caseId": "105200600000846",
+      "vendorCite": "2006 Cal. LEXIS 13945",
+      "corpusCaption": "People v. Kelly"
+    },
+    "BANK-CO-03": {
+      "caseId": "106198600000430",
+      "vendorCite": "1986 Colo. LEXIS 501",
+      "corpusCaption": "People v. District Court, Second Judicial District"
+    },
+    "BANK-CT-04": {
+      "caseId": "107198900000072",
+      "vendorCite": "1989 Conn. LEXIS 213",
+      "corpusCaption": "Ferryman v. City of Groton"
+    },
+    "BANK-DE-03": {
+      "caseId": "108200000000081",
+      "vendorCite": "2000 Del. LEXIS 51",
+      "corpusCaption": "Brehm v. Eisner"
+    },
+    "BANK-GA-04": {
+      "caseId": "110199100000146",
+      "vendorCite": "1991 Ga. LEXIS 321",
+      "corpusCaption": "Lau's Corp., Inc. v. Haskins"
+    },
+    "BANK-HI-04": {
+      "caseId": "111199900000073",
+      "vendorCite": "1999 Haw. LEXIS 283",
+      "corpusCaption": "Kema v. Gaddis"
+    },
+    "BANK-ID-04": {
+      "caseId": "112200700000178",
+      "vendorCite": "2007 Ida. LEXIS 192",
+      "corpusCaption": "State v. Oliver"
+    },
+    "BANK-IL-04": {
+      "caseId": "113198800001090",
+      "vendorCite": "1988 Ill. LEXIS 41",
+      "corpusCaption": "People v. Enoch"
+    },
+    "BANK-IN-03": {
+      "caseId": "114200800000017",
+      "vendorCite": "2008 Ind. LEXIS 1049",
+      "corpusCaption": "Cardwell v. State"
+    },
+    "BANK-KS-04": {
+      "caseId": "116201100000781",
+      "vendorCite": "2011 Kan. LEXIS 249",
+      "corpusCaption": "State v. Ward"
+    },
+    "BANK-KY-03": {
+      "caseId": "117199900000046",
+      "vendorCite": "1999 Ky. LEXIS 65",
+      "corpusCaption": "Commonwealth v. English"
+    },
+    "BANK-LA-03": {
+      "caseId": "118199500001444",
+      "vendorCite": "1995 WL 520198",
+      "corpusCaption": "State Ex Rel. Glover v. State"
+    },
+    "BANK-MA-04": {
+      "caseId": "121199100000150",
+      "vendorCite": "1991 Mass. LEXIS 392",
+      "corpusCaption": "Kourouvacilis v. General Motors Corp."
+    },
+    "BANK-MD-04": {
+      "caseId": "120198700000249",
+      "vendorCite": "1987 Md. LEXIS 231",
+      "corpusCaption": "Kaczorowski v. Mayor of Baltimore"
+    },
+    "BANK-ME-04": {
+      "caseId": "119200100000332",
+      "vendorCite": "2001 Me. LEXIS 161",
+      "corpusCaption": "Curtis v. Porter"
+    },
+    "BANK-MN-03": {
+      "caseId": "123198800000184",
+      "vendorCite": "1988 Minn. LEXIS 138",
+      "corpusCaption": "Thiele v. Stich"
+    },
+    "BANK-MO-03": {
+      "caseId": "125199300000135",
+      "vendorCite": "1993 Mo. LEXIS 45",
+      "corpusCaption": "ITT Commercial Finance Corp. v. Mid-America Marine Supply Corp."
+    },
+    "BANK-MS-03": {
+      "caseId": "124200500000281",
+      "vendorCite": "2005 WL 312039",
+      "corpusCaption": "Bush v. State"
+    },
+    "BANK-MT-04": {
+      "caseId": "126199500000224",
+      "vendorCite": "1995 Mont. LEXIS 124",
+      "corpusCaption": "Carbon County v. Union Reserve Coal Co., Inc."
+    },
+    "BANK-NC-04": {
+      "caseId": "133201200000095",
+      "vendorCite": "2012 N.C. LEXIS 265",
+      "corpusCaption": "State v. Lawrence"
+    },
+    "BANK-ND-03": {
+      "caseId": "134198500000186",
+      "vendorCite": "1985 N.D. LEXIS 354",
+      "corpusCaption": "County of Stutsman v. State Historical Society of North Dakota"
+    },
+    "BANK-NH-04": {
+      "caseId": "129199300000037",
+      "vendorCite": "1993 N.H. LEXIS 77",
+      "corpusCaption": "Vogel v. Vogel"
+    },
+    "BANK-NJ-04": {
+      "caseId": "130199500000354",
+      "vendorCite": "1995 N.J. LEXIS 1040",
+      "corpusCaption": "Brill v. Guardian Life Insurance Co. of America"
+    },
+    "BANK-OK-04": {
+      "caseId": "136199600000042",
+      "vendorCite": "1996 Okla. LEXIS 55",
+      "corpusCaption": "Carmichael v. Beller"
+    },
+    "BANK-OR-04": {
+      "caseId": "137199300000400",
+      "vendorCite": "1993 Ore. LEXIS 152",
+      "corpusCaption": "Portland General Electric Co. v. Bureau of Labor & Industries"
+    },
+    "BANK-PA-04": {
+      "caseId": "138198800000690",
+      "vendorCite": "1988 Pa. LEXIS 212",
+      "corpusCaption": "Commonwealth v. Turner"
+    },
+    "BANK-RI-03": {
+      "caseId": "139199600000063",
+      "vendorCite": "1996 R.I. LEXIS 130",
+      "corpusCaption": "Accent Store Design, Inc. v. Marathon House, Inc."
+    },
+    "BANK-SC-04": {
+      "caseId": "140199100000175",
+      "vendorCite": "1991 S.C. LEXIS 172",
+      "corpusCaption": "State v. Williams"
+    },
+    "BANK-SD-04": {
+      "caseId": "141198700000157",
+      "vendorCite": "1987 S.D. LEXIS 317",
+      "corpusCaption": "Permann v. South Dakota Department of Labor, Unemployment Insurance Division"
+    },
+    "BANK-TN-03": {
+      "caseId": "142199700000027",
+      "vendorCite": "1997 Tenn. LEXIS 587",
+      "corpusCaption": "State v. Bland"
+    },
+    "BANK-VA-04": {
+      "caseId": "146200300000072",
+      "vendorCite": "2003 Va. LEXIS 49",
+      "corpusCaption": "Commonwealth v. Hudson"
+    },
+    "BANK-VT-04": {
+      "caseId": "145200400000030",
+      "vendorCite": "2004 Vt. LEXIS 13",
+      "corpusCaption": "Robertson v. Mylan Laboratories, Inc."
+    },
+    "BANK-WA-04": {
+      "caseId": "147199200000095",
+      "vendorCite": "1992 Wash. LEXIS 97",
+      "corpusCaption": "Cowiche Canyon Conservancy v. Bosley"
+    },
+    "BANK-WI-04": {
+      "caseId": "149200400000532",
+      "vendorCite": "2004 Wisc. LEXIS 421",
+      "corpusCaption": "State Ex Rel. Kalal v. Circuit Court for Dane County"
+    },
+    "BANK-WY-03": {
+      "caseId": "150199800000017",
+      "vendorCite": "1998 Wyo. LEXIS 97",
+      "corpusCaption": "Vaughn v. State"
+    },
+    "OVRL-002": {
+      "caseId": "102200700000037",
+      "vendorCite": "2007 Alas. LEXIS 37",
+      "corpusCaption": "Wetherhorn v. Alaska Psychiatric Institute"
+    },
+    "OVRL-008": {
+      "caseId": "106201000000140",
+      "vendorCite": "2010 Colo. App. LEXIS 1172",
+      "corpusCaption": "People v. Strock"
+    },
+    "OVRL-010": {
+      "caseId": "108197900000002",
+      "vendorCite": "1979 Del. LEXIS 355",
+      "corpusCaption": "Davis v. State"
+    },
+    "OVRL-019": {
+      "caseId": "114198100000516",
+      "vendorCite": "1981 Ind. LEXIS 913",
+      "corpusCaption": "German v. State"
+    },
+    "OVRL-021": {
+      "caseId": "115200400000396",
+      "vendorCite": "2004 Iowa Sup. LEXIS 193",
+      "corpusCaption": "Gacke v. Pork Xtra, L.L.C."
+    },
+    "OVRL-023": {
+      "caseId": "117199700000009",
+      "vendorCite": "1997 Ky. LEXIS 57",
+      "corpusCaption": "Bowling v. Commonwealth"
+    },
+    "OVRL-025": {
+      "caseId": "119198300000048",
+      "vendorCite": "1983 Me. LEXIS 580",
+      "corpusCaption": "Baybutt Construction Corp. v. Commercial Union Insurance"
+    },
+    "OVRL-032": {
+      "caseId": "123198100000265",
+      "vendorCite": "1981 Minn. LEXIS 1452",
+      "corpusCaption": "Superwood Corp. v. Siempelkamp Corp."
+    },
+    "OVRL-033": {
+      "caseId": "124201000000561",
+      "vendorCite": "2010 Miss. LEXIS 386",
+      "corpusCaption": "Rowland v. State"
+    },
+    "OVRL-034": {
+      "caseId": "125198400000467",
+      "vendorCite": "1984 Mo. LEXIS 298",
+      "corpusCaption": "State v. Johns"
+    },
+    "OVRL-035": {
+      "caseId": "125200900000256",
+      "vendorCite": "2009 Mo. App. LEXIS 398",
+      "corpusCaption": "Williams v. Trans States Airlines, Inc."
+    },
+    "OVRL-047": {
+      "caseId": "134199000000137",
+      "vendorCite": "1990 N.D. LEXIS 143",
+      "corpusCaption": "State v. Gefroh"
+    },
+    "OVRL-057": {
+      "caseId": "142200300000026",
+      "vendorCite": "2003 Tenn. LEXIS 1213",
+      "corpusCaption": "Wallace v. State"
+    },
+    "OVRL-058": {
+      "caseId": "142199700001473",
+      "vendorCite": "1997 Tenn. Crim. App. LEXIS 192",
+      "corpusCaption": "State v. Leggs"
+    },
+    "OVRL-059": {
+      "caseId": "143199600001316",
+      "vendorCite": "1996 Tex. Crim. App. LEXIS 11",
+      "corpusCaption": "Clewis v. State"
+    },
+    "OVRL-070": {
+      "caseId": "150198300000021",
+      "vendorCite": "1983 Wyo. LEXIS 341",
+      "corpusCaption": "McClellan v. Tottenhoff"
+    }
+  }
+}

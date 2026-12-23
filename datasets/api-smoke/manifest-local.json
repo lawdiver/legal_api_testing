@@ -1,0 +1,5 @@
+{
+  "suite": "api-smoke",
+  "note": "Small endpoint smoke cases with inline expect objects. Not a accuracy benchmark.",
+  "count": 11
+}

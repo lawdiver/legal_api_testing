@@ -2,7 +2,7 @@
 
 Generated 2026-09-18T22:11:54.139Z · **100** cases.
 
-Companion: [`overruled-100-citechecktest.md`](./inputs.md). Machine twin: [`overruled-100-citechecktest-ANSWER-KEY.json`](./answer-key.json).
+Companion: [`overruled-100-citechecktest.md`](./overruled-100-citechecktest.md). Machine twin: [`overruled-100-citechecktest-ANSWER-KEY.json`](./overruled-100-citechecktest-ANSWER-KEY.json).
 
 ## Coverage
 
