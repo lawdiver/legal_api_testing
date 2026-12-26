@@ -155,6 +155,38 @@ Reliability labels:
 
 ---
 
+### 16. Authority retrieval (500)
+
+| | |
+|---|---|
+| **Path** | [`datasets/authority-retrieval/`](datasets/authority-retrieval/) |
+| **What is tested** | 100 federal statutes, 150 state statutes (three per state), 80 CFR sections, 70 court rules, 50 tax authorities and 50 trademark authorities. |
+| **Endpoint** | `POST /api/v1/statutes/retrieve`, `/api/v1/tax/retrieve`, `/api/v1/trademark/*` |
+| **Answer key** | **Reliable** — expected authority identities from stored records and published trademark decisions. |
+| **Notes** | Included in the default combined run. 20% of the general 400 and 10% of each specialty 50 are slightly mangled. |
+
+---
+
+### 17. Good-law check (50)
+
+| | |
+|---|---|
+| **Path** | [`datasets/goodlaw-check/`](datasets/goodlaw-check/) |
+| **What is tested** | 23 overruled cases and 27 good-law controls, across federal and state courts. |
+| **Endpoint** | `GET /api/v1/cases/:id/goodlaw-check` |
+| **Answer key** | **Reliable** for Supreme Court decisions; state cases use existing test labels and saved API responses. |
+| **Notes** | Included in the default combined run. |
+
+---
+
+## Combined run
+
+Run `node scripts/run-reliable-api.mjs --out=<dir>` for the full group. Count it without sending requests with `node scripts/count-reliable-api.mjs`.
+
+The full group contains **7,500 tests** and makes **3,220 HTTP requests** with the default citation-check batch of five, excluding retries.
+
+---
+
 ## Not active test suites (still labeled)
 
 | Location | What it is | Answer key |
@@ -172,7 +204,7 @@ Reliability labels:
 | Question | Suite |
 |---|---|
 | Is this citation string accurate / what's wrong? | Cite checker |
-| Is this case still good law? | Overruled-100 / `overruled` family |
+| Is this case still good law? | Good-law check / Overruled-100 / `overruled` family |
 | Did you repair the CLR bulk dump? | CLR-gap-50 + CLR bulk repair |
 | Which opinion is this caption? | Case-name retrieval |
 | Which opinion is this reporter cite? | Citation retrieval |

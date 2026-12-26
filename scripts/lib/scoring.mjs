@@ -89,6 +89,12 @@ export function scoreRetrieve(row, json) {
   const found = anyLocatorInText(wanted, caseTexts(json)) || (wantId && caseIds(json).includes(wantId));
   if (!found) return row.coverage === 'not_held' && json?.status === 'not_found' ? 'coverage' : 'reject';
   if (row.outcome === 'hit_and_flag_negative_treatment' && !negativeTreatment(json?.case)) return 'partial';
+  if (row.expectNoNegativeTreatment === true) {
+    const matching = [json?.case, ...(json?.candidates ?? [])].filter(Boolean).filter(c =>
+      (wantId && String(c.caseId ?? c.id ?? '') === wantId) ||
+      anyLocatorInText(wanted, [c.citation, c.bluebookCitation, ...(c.parallelCitations ?? [])]));
+    if (matching.some(negativeTreatment)) return 'reject';
+  }
   return 'accept';
 }
 
@@ -122,6 +128,11 @@ export function primaryResult(results, inputIndex) {
 
 export function scoreCite(row, unit) {
   const band = scoreBand(unit?.verdict || unit?.lookupStatus || 'error', row);
+  if (row.expectNoNegativeTreatment === true) {
+    const checked = (unit?.candidates ?? []).slice(0, 1);
+    if (checked.some(c => negativeTreatment(c) || /overrul|revers|vacat|abrogat|supersed/i.test(String(c.goodLaw?.status ?? '')))) return 'reject';
+    return band;
+  }
   const wantsTreatment =
     row.family === 'overruled' || /overruled|negative treatment/i.test(String(row.correctAnswer ?? ''));
   return band === 'accept' && wantsTreatment && !treatmentFlagged(unit) ? 'reject' : band;

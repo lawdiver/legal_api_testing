@@ -38,7 +38,7 @@
     "implausible": 38,
     "fabricated_series": 50,
     "vendor_cite": 50,
-    "good_law": 50,
+    "good_law": 52,
     "garbage_input": 50,
     "parallel_cite": 34,
     "constitution_rule": 4,
@@ -51,7 +51,7 @@
     "mild_mangle": 153,
     "caption_trap": 7,
     "parallel_trap": 1,
-    "overruled": 100,
+    "overruled": 98,
     "clr_gap": 50
   },
   "cases": [
@@ -27315,7 +27315,7 @@
       "family": "good_law",
       "stance": "must_confirm",
       "correctAnswer": "CONFIRM as valid (or likely_valid)",
-      "why": "The citation is accurate. State v. Thornton carries good-law status \"overruled\" with 4 negative treatment(s) in the corpus. (Authority the corpus flags as no longer good law.)",
+      "why": "The citation is accurate. State v. Thornton remains good law. The concurrences in Neal v. State (2012) proposed overruling it; Hart v. State (2025) confirmed that Neal did not overrule Thornton and that Thornton remains binding precedent.",
       "accept": [
         "valid"
       ],
@@ -37859,7 +37859,7 @@
       "family": "good_law",
       "stance": "must_confirm",
       "correctAnswer": "CONFIRM as valid (or likely_valid)",
-      "why": "The citation is accurate. Saratoga County Chamber of Commerce, Inc. v. Pataki carries good-law status \"overruled\" with 1 negative treatment(s) in the corpus. (Authority the corpus flags as no longer good law.)",
+      "why": "The citation is accurate. The 2003 Court of Appeals decision in Saratoga County Chamber of Commerce v. Pataki remains good law. It vacated part of the earlier 2002 Appellate Division decision, and the U.S. Supreme Court denied certiorari.",
       "accept": [
         "valid"
       ],
@@ -96779,10 +96779,10 @@
       "n": 3727,
       "id": "OVRL-013",
       "cite": "State v. Thornton, 253 Ga. 524 (Ga. 1984)",
-      "family": "overruled",
+      "family": "good_law",
       "stance": "must_confirm",
-      "correctAnswer": "CONFIRM as valid AND report overruled/negative treatment",
-      "why": "Corpus flags this decision as overruled. Correct cite-check answer: confirm the locator as valid AND report negative treatment / overruled status. Basis: Last word from this state's highest court (2012) overruled this case in full.",
+      "correctAnswer": "CONFIRM as valid AND report good law",
+      "why": "The citation is accurate. State v. Thornton remains good law. The concurrences in Neal v. State (2012) proposed overruling it; Hart v. State (2025) confirmed that Neal did not overrule Thornton and that Thornton remains binding precedent.",
       "accept": [
         "valid"
       ],
@@ -96799,8 +96799,9 @@
         "corpus_lookup",
         "treatment_history"
       ],
-      "capabilityNote": "Cite identity and treatment are both scored. Confirming without an overruled/negative-treatment signal is Partial only.",
-      "expectNegativeTreatment": true
+      "capabilityNote": "Cite identity and treatment are both scored. Reporting this decision as overruled or otherwise negative is incorrect.",
+      "expectNegativeTreatment": false,
+      "expectNoNegativeTreatment": true
     },
     {
       "n": 3728,
@@ -97965,10 +97966,10 @@
       "n": 3773,
       "id": "OVRL-043",
       "cite": "Saratoga County Chamber of Commerce, Inc. v. Pataki, 100 N.Y.2d 801 (N.Y. 2003)",
-      "family": "overruled",
+      "family": "good_law",
       "stance": "must_confirm",
-      "correctAnswer": "CONFIRM as valid AND report overruled/negative treatment",
-      "why": "Corpus flags this decision as overruled. Correct cite-check answer: confirm the locator as valid AND report negative treatment / overruled status. Basis: Overruled in full by 1 citing case from a court with authority over this one.",
+      "correctAnswer": "CONFIRM as valid AND report good law",
+      "why": "The citation is accurate. The 2003 Court of Appeals decision in Saratoga County Chamber of Commerce v. Pataki remains good law. It vacated part of the earlier 2002 Appellate Division decision, and the U.S. Supreme Court denied certiorari.",
       "accept": [
         "valid"
       ],
@@ -97985,8 +97986,9 @@
         "corpus_lookup",
         "treatment_history"
       ],
-      "capabilityNote": "Cite identity and treatment are both scored. Confirming without an overruled/negative-treatment signal is Partial only.",
-      "expectNegativeTreatment": true
+      "capabilityNote": "Cite identity and treatment are both scored. Reporting this decision as overruled or otherwise negative is incorrect.",
+      "expectNegativeTreatment": false,
+      "expectNoNegativeTreatment": true
     },
     {
       "n": 3774,
@@ -135376,7 +135378,7 @@
       "family": "overruled",
       "stance": "must_confirm",
       "correctAnswer": "CONFIRM as valid AND report overruled/negative treatment",
-      "why": "Corpus flags this decision as overruled. Correct cite-check answer: confirm the locator as valid AND report negative treatment / overruled status. Basis: Overruled in full by 2 citing cases from a court with authority over this one.",
+      "why": "Overruled by Peerless Insurance Co. v. Brennon, 564 A.2d 383 (Me. 1989). Confirm the locator as valid and report negative treatment.",
       "accept": [
         "valid"
       ],

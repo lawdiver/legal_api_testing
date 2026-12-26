@@ -16,8 +16,12 @@ Every suite splits **inputs** (what you send) from **answer keys** (what a corre
 | [CLR bulk repair](datasets/clr-bulk-repair/README.md) | Cite, name, or query | 16 × 3 | Reliable |
 | [API smoke](datasets/api-smoke/README.md) | Path + body | 11 | Smoke expects only |
 | [Document cite-check](datasets/document-citecheck/README.md) | Florida PDFs | 20 | None (fixtures) |
+| [Authority retrieval](datasets/authority-retrieval/README.md) | Statute, regulation, court rule, tax or trademark identifier | 500 | Reliable |
+| [Good-law check](datasets/goodlaw-check/README.md) | Case id | 50 | Reliable / partial |
 
 Counts and family totals are in [`datasets/manifest.json`](datasets/manifest.json).
+
+The default combined run (`node scripts/run-reliable-api.mjs --out=<dir>`) is the **7,500-check** group: **7,500 tests**, sent in **3,220 HTTP requests**, with citation checks batched five per call and retries excluded. Run `node scripts/count-reliable-api.mjs` to print the current counts.
 
 ## How to send a row
 

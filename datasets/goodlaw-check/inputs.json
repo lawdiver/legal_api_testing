@@ -1,0 +1,255 @@
+{
+  "count": 50,
+  "rows": [
+    {
+      "id": "GOODLAW-001",
+      "method": "GET",
+      "path": "/api/v1/cases/200189600000183/goodlaw-check?limit=10&order=recent"
+    },
+    {
+      "id": "GOODLAW-002",
+      "method": "GET",
+      "path": "/api/v1/cases/200198400000137/goodlaw-check?limit=10&order=recent"
+    },
+    {
+      "id": "GOODLAW-003",
+      "method": "GET",
+      "path": "/api/v1/cases/200197300000030/goodlaw-check?limit=10&order=recent"
+    },
+    {
+      "id": "GOODLAW-004",
+      "method": "GET",
+      "path": "/api/v1/cases/200198600000163/goodlaw-check?limit=10&order=recent"
+    },
+    {
+      "id": "GOODLAW-005",
+      "method": "GET",
+      "path": "/api/v1/cases/200184200000001/goodlaw-check?limit=10&order=negative"
+    },
+    {
+      "id": "GOODLAW-006",
+      "method": "GET",
+      "path": "/api/v1/cases/200194200000121/goodlaw-check?limit=10&order=recent"
+    },
+    {
+      "id": "GOODLAW-007",
+      "method": "GET",
+      "path": "/api/v1/cases/200197600000130/goodlaw-check?limit=10&order=recent"
+    },
+    {
+      "id": "GOODLAW-008",
+      "method": "GET",
+      "path": "/api/v1/cases/200198000000141/goodlaw-check?limit=10&order=recent"
+    },
+    {
+      "id": "GOODLAW-009",
+      "method": "GET",
+      "path": "/api/v1/cases/200196400000154/goodlaw-check?limit=10&order=recent"
+    },
+    {
+      "id": "GOODLAW-010",
+      "method": "GET",
+      "path": "/api/v1/cases/200194000000102/goodlaw-check?limit=50&order=negative"
+    },
+    {
+      "id": "GOODLAW-011",
+      "method": "GET",
+      "path": "/api/v1/cases/200192800000130/goodlaw-check?limit=10&order=recent"
+    },
+    {
+      "id": "GOODLAW-012",
+      "method": "GET",
+      "path": "/api/v1/cases/200199200000059/goodlaw-check?limit=10&order=recent"
+    },
+    {
+      "id": "GOODLAW-013",
+      "method": "GET",
+      "path": "/api/v1/cases/200197700000082/goodlaw-check?limit=10&order=recent"
+    },
+    {
+      "id": "GOODLAW-014",
+      "method": "GET",
+      "path": "/api/v1/cases/200194900000098/goodlaw-check?limit=10&order=recent"
+    },
+    {
+      "id": "GOODLAW-015",
+      "method": "GET",
+      "path": "/api/v1/cases/200194500000013/goodlaw-check?limit=10&order=negative"
+    },
+    {
+      "id": "GOODLAW-016",
+      "method": "GET",
+      "path": "/api/v1/cases/142200300000026/goodlaw-check?limit=10&order=recent"
+    },
+    {
+      "id": "GOODLAW-017",
+      "method": "GET",
+      "path": "/api/v1/cases/105198300000012/goodlaw-check?limit=10&order=recent"
+    },
+    {
+      "id": "GOODLAW-018",
+      "method": "GET",
+      "path": "/api/v1/cases/109198000001271/goodlaw-check?limit=10&order=recent"
+    },
+    {
+      "id": "GOODLAW-019",
+      "method": "GET",
+      "path": "/api/v1/cases/132189600000068/goodlaw-check?limit=10&order=recent"
+    },
+    {
+      "id": "GOODLAW-020",
+      "method": "GET",
+      "path": "/api/v1/cases/137200100000062/goodlaw-check?limit=50&order=negative"
+    },
+    {
+      "id": "GOODLAW-021",
+      "method": "GET",
+      "path": "/api/v1/cases/110198400000745/goodlaw-check?limit=10&order=recent"
+    },
+    {
+      "id": "GOODLAW-022",
+      "method": "GET",
+      "path": "/api/v1/cases/132200300000053/goodlaw-check?limit=10&order=recent"
+    },
+    {
+      "id": "GOODLAW-023",
+      "method": "GET",
+      "path": "/api/v1/cases/119198300000048/goodlaw-check?limit=10&order=recent"
+    },
+    {
+      "id": "GOODLAW-024",
+      "method": "GET",
+      "path": "/api/v1/cases/111200300000033/goodlaw-check?limit=10&order=recent"
+    },
+    {
+      "id": "GOODLAW-025",
+      "method": "GET",
+      "path": "/api/v1/cases/117199700000009/goodlaw-check?limit=10&order=negative"
+    },
+    {
+      "id": "GOODLAW-026",
+      "method": "GET",
+      "path": "/api/v1/cases/200180300000005/goodlaw-check?limit=10&order=recent"
+    },
+    {
+      "id": "GOODLAW-027",
+      "method": "GET",
+      "path": "/api/v1/cases/200195400000042/goodlaw-check?limit=10&order=recent"
+    },
+    {
+      "id": "GOODLAW-028",
+      "method": "GET",
+      "path": "/api/v1/cases/200196300000671/goodlaw-check?limit=10&order=recent"
+    },
+    {
+      "id": "GOODLAW-029",
+      "method": "GET",
+      "path": "/api/v1/cases/200196600000149/goodlaw-check?limit=10&order=recent"
+    },
+    {
+      "id": "GOODLAW-030",
+      "method": "GET",
+      "path": "/api/v1/cases/200196800000165/goodlaw-check?limit=50&order=negative"
+    },
+    {
+      "id": "GOODLAW-031",
+      "method": "GET",
+      "path": "/api/v1/cases/200196100000150/goodlaw-check?limit=10&order=recent"
+    },
+    {
+      "id": "GOODLAW-032",
+      "method": "GET",
+      "path": "/api/v1/cases/200194500000167/goodlaw-check?limit=10&order=recent"
+    },
+    {
+      "id": "GOODLAW-033",
+      "method": "GET",
+      "path": "/api/v1/cases/200700000385/goodlaw-check?limit=10&order=recent"
+    },
+    {
+      "id": "GOODLAW-034",
+      "method": "GET",
+      "path": "/api/v1/cases/200200900000131/goodlaw-check?limit=10&order=recent"
+    },
+    {
+      "id": "GOODLAW-035",
+      "method": "GET",
+      "path": "/api/v1/cases/200198600000144/goodlaw-check?limit=10&order=negative"
+    },
+    {
+      "id": "GOODLAW-036",
+      "method": "GET",
+      "path": "/api/v1/cases/200198600000147/goodlaw-check?limit=10&order=recent"
+    },
+    {
+      "id": "GOODLAW-037",
+      "method": "GET",
+      "path": "/api/v1/cases/200196700000164/goodlaw-check?limit=10&order=recent"
+    },
+    {
+      "id": "GOODLAW-038",
+      "method": "GET",
+      "path": "/api/v1/cases/200202000000030/goodlaw-check?limit=10&order=recent"
+    },
+    {
+      "id": "GOODLAW-039",
+      "method": "GET",
+      "path": "/api/v1/cases/202400004933/goodlaw-check?limit=10&order=recent"
+    },
+    {
+      "id": "GOODLAW-040",
+      "method": "GET",
+      "path": "/api/v1/cases/201400000688/goodlaw-check?limit=50&order=negative"
+    },
+    {
+      "id": "GOODLAW-041",
+      "method": "GET",
+      "path": "/api/v1/cases/143198300000173/goodlaw-check?limit=10&order=recent"
+    },
+    {
+      "id": "GOODLAW-042",
+      "method": "GET",
+      "path": "/api/v1/cases/128200500000062/goodlaw-check?limit=10&order=recent"
+    },
+    {
+      "id": "GOODLAW-043",
+      "method": "GET",
+      "path": "/api/v1/cases/105199100000859/goodlaw-check?limit=10&order=recent"
+    },
+    {
+      "id": "GOODLAW-044",
+      "method": "GET",
+      "path": "/api/v1/cases/147199200000095/goodlaw-check?limit=10&order=recent"
+    },
+    {
+      "id": "GOODLAW-045",
+      "method": "GET",
+      "path": "/api/v1/cases/125199300000135/goodlaw-check?limit=10&order=negative"
+    },
+    {
+      "id": "GOODLAW-046",
+      "method": "GET",
+      "path": "/api/v1/cases/113198800001090/goodlaw-check?limit=10&order=recent"
+    },
+    {
+      "id": "GOODLAW-047",
+      "method": "GET",
+      "path": "/api/v1/cases/121199100000150/goodlaw-check?limit=10&order=recent"
+    },
+    {
+      "id": "GOODLAW-048",
+      "method": "GET",
+      "path": "/api/v1/cases/109198500000733/goodlaw-check?limit=10&order=recent"
+    },
+    {
+      "id": "GOODLAW-049",
+      "method": "GET",
+      "path": "/api/v1/cases/133201200000095/goodlaw-check?limit=10&order=recent"
+    },
+    {
+      "id": "GOODLAW-050",
+      "method": "GET",
+      "path": "/api/v1/cases/117199900000046/goodlaw-check?limit=50&order=negative"
+    }
+  ]
+}

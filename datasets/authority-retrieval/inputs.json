@@ -1,0 +1,4644 @@
+{
+  "suite": "authority-retrieval",
+  "count": 500,
+  "rows": [
+    {
+      "id": "FED-ST-001",
+      "suite": "federal-statute-retrieval",
+      "path": "/api/v1/statutes/retrieve",
+      "auth": "main",
+      "body": {
+        "query": "19 U.S.C. § 4209"
+      }
+    },
+    {
+      "id": "FED-ST-002",
+      "suite": "federal-statute-retrieval",
+      "path": "/api/v1/statutes/retrieve",
+      "auth": "main",
+      "body": {
+        "query": "14 U.S.C. § 946"
+      }
+    },
+    {
+      "id": "FED-ST-003",
+      "suite": "federal-statute-retrieval",
+      "path": "/api/v1/statutes/retrieve",
+      "auth": "main",
+      "body": {
+        "query": "33 USC § 555a"
+      }
+    },
+    {
+      "id": "FED-ST-004",
+      "suite": "federal-statute-retrieval",
+      "path": "/api/v1/statutes/retrieve",
+      "auth": "main",
+      "body": {
+        "query": "22 U.S.C. § 6593"
+      }
+    },
+    {
+      "id": "FED-ST-005",
+      "suite": "federal-statute-retrieval",
+      "path": "/api/v1/statutes/retrieve",
+      "auth": "main",
+      "body": {
+        "query": "49 U.S.C. § 44720"
+      }
+    },
+    {
+      "id": "FED-ST-006",
+      "suite": "federal-statute-retrieval",
+      "path": "/api/v1/statutes/retrieve",
+      "auth": "main",
+      "body": {
+        "query": "15 U.S.C. § 697"
+      }
+    },
+    {
+      "id": "FED-ST-007",
+      "suite": "federal-statute-retrieval",
+      "path": "/api/v1/statutes/retrieve",
+      "auth": "main",
+      "body": {
+        "query": "10 U.S.C. § 1102"
+      }
+    },
+    {
+      "id": "FED-ST-008",
+      "suite": "federal-statute-retrieval",
+      "path": "/api/v1/statutes/retrieve",
+      "auth": "main",
+      "body": {
+        "query": "25 u.s.c. § 1661"
+      }
+    },
+    {
+      "id": "FED-ST-009",
+      "suite": "federal-statute-retrieval",
+      "path": "/api/v1/statutes/retrieve",
+      "auth": "main",
+      "body": {
+        "query": "40 U.S.C. § 14703"
+      }
+    },
+    {
+      "id": "FED-ST-010",
+      "suite": "federal-statute-retrieval",
+      "path": "/api/v1/statutes/retrieve",
+      "auth": "main",
+      "body": {
+        "query": "12 U.S.C. § 5905"
+      }
+    },
+    {
+      "id": "FED-ST-011",
+      "suite": "federal-statute-retrieval",
+      "path": "/api/v1/statutes/retrieve",
+      "auth": "main",
+      "body": {
+        "query": "31 U.S.C. § 325"
+      }
+    },
+    {
+      "id": "FED-ST-012",
+      "suite": "federal-statute-retrieval",
+      "path": "/api/v1/statutes/retrieve",
+      "auth": "main",
+      "body": {
+        "query": "36 U.S.C. § 21902"
+      }
+    },
+    {
+      "id": "FED-ST-013",
+      "suite": "federal-statute-retrieval",
+      "path": "/api/v1/statutes/retrieve",
+      "auth": "main",
+      "body": {
+        "query": "16 U.S.C. 460l-33"
+      }
+    },
+    {
+      "id": "FED-ST-014",
+      "suite": "federal-statute-retrieval",
+      "path": "/api/v1/statutes/retrieve",
+      "auth": "main",
+      "body": {
+        "query": "20 U.S.C. § 1073"
+      }
+    },
+    {
+      "id": "FED-ST-015",
+      "suite": "federal-statute-retrieval",
+      "path": "/api/v1/statutes/retrieve",
+      "auth": "main",
+      "body": {
+        "query": "18 U.S.C. § 3291"
+      }
+    },
+    {
+      "id": "FED-ST-016",
+      "suite": "federal-statute-retrieval",
+      "path": "/api/v1/statutes/retrieve",
+      "auth": "main",
+      "body": {
+        "query": "43 U.S.C. § 2808"
+      }
+    },
+    {
+      "id": "FED-ST-017",
+      "suite": "federal-statute-retrieval",
+      "path": "/api/v1/statutes/retrieve",
+      "auth": "main",
+      "body": {
+        "query": "50 U.S.C. § 2036"
+      }
+    },
+    {
+      "id": "FED-ST-018",
+      "suite": "federal-statute-retrieval",
+      "path": "/api/v1/statutes/retrieve",
+      "auth": "main",
+      "body": {
+        "query": "42 U.S.C. sec. 300D-18"
+      }
+    },
+    {
+      "id": "FED-ST-019",
+      "suite": "federal-statute-retrieval",
+      "path": "/api/v1/statutes/retrieve",
+      "auth": "main",
+      "body": {
+        "query": "7 U.S.C. § 2706"
+      }
+    },
+    {
+      "id": "FED-ST-020",
+      "suite": "federal-statute-retrieval",
+      "path": "/api/v1/statutes/retrieve",
+      "auth": "main",
+      "body": {
+        "query": "48 U.S.C. § 1572"
+      }
+    },
+    {
+      "id": "FED-ST-021",
+      "suite": "federal-statute-retrieval",
+      "path": "/api/v1/statutes/retrieve",
+      "auth": "main",
+      "body": {
+        "query": "34 U.S.C. § 10752"
+      }
+    },
+    {
+      "id": "FED-ST-022",
+      "suite": "federal-statute-retrieval",
+      "path": "/api/v1/statutes/retrieve",
+      "auth": "main",
+      "body": {
+        "query": "5 U.S.C. § 5374"
+      }
+    },
+    {
+      "id": "FED-ST-023",
+      "suite": "federal-statute-retrieval",
+      "path": "/api/v1/statutes/retrieve",
+      "auth": "main",
+      "body": {
+        "query": "2  U.S.C.  §  6631"
+      }
+    },
+    {
+      "id": "FED-ST-024",
+      "suite": "federal-statute-retrieval",
+      "path": "/api/v1/statutes/retrieve",
+      "auth": "main",
+      "body": {
+        "query": "28 U.S.C. § 1398"
+      }
+    },
+    {
+      "id": "FED-ST-025",
+      "suite": "federal-statute-retrieval",
+      "path": "/api/v1/statutes/retrieve",
+      "auth": "main",
+      "body": {
+        "query": "29 U.S.C. § 159"
+      }
+    },
+    {
+      "id": "FED-ST-026",
+      "suite": "federal-statute-retrieval",
+      "path": "/api/v1/statutes/retrieve",
+      "auth": "main",
+      "body": {
+        "query": "8 U.S.C. § 1182D"
+      }
+    },
+    {
+      "id": "FED-ST-027",
+      "suite": "federal-statute-retrieval",
+      "path": "/api/v1/statutes/retrieve",
+      "auth": "main",
+      "body": {
+        "query": "35 U.S.C. § 295"
+      }
+    },
+    {
+      "id": "FED-ST-028",
+      "suite": "federal-statute-retrieval",
+      "path": "/api/v1/statutes/retrieve",
+      "auth": "main",
+      "body": {
+        "query": "See 21 U.S.C. § 1704."
+      }
+    },
+    {
+      "id": "FED-ST-029",
+      "suite": "federal-statute-retrieval",
+      "path": "/api/v1/statutes/retrieve",
+      "auth": "main",
+      "body": {
+        "query": "11 U.S.C. § 1188"
+      }
+    },
+    {
+      "id": "FED-ST-030",
+      "suite": "federal-statute-retrieval",
+      "path": "/api/v1/statutes/retrieve",
+      "auth": "main",
+      "body": {
+        "query": "38 U.S.C. § 7330"
+      }
+    },
+    {
+      "id": "FED-ST-031",
+      "suite": "federal-statute-retrieval",
+      "path": "/api/v1/statutes/retrieve",
+      "auth": "main",
+      "body": {
+        "query": "39 U.S.C. § 2401"
+      }
+    },
+    {
+      "id": "FED-ST-032",
+      "suite": "federal-statute-retrieval",
+      "path": "/api/v1/statutes/retrieve",
+      "auth": "main",
+      "body": {
+        "query": "23 U.S.C. § 210"
+      }
+    },
+    {
+      "id": "FED-ST-033",
+      "suite": "federal-statute-retrieval",
+      "path": "/api/v1/statutes/retrieve",
+      "auth": "main",
+      "body": {
+        "query": "30 USC § 1258"
+      }
+    },
+    {
+      "id": "FED-ST-034",
+      "suite": "federal-statute-retrieval",
+      "path": "/api/v1/statutes/retrieve",
+      "auth": "main",
+      "body": {
+        "query": "51 U.S.C. § 40141"
+      }
+    },
+    {
+      "id": "FED-ST-035",
+      "suite": "federal-statute-retrieval",
+      "path": "/api/v1/statutes/retrieve",
+      "auth": "main",
+      "body": {
+        "query": "45 U.S.C. § 154"
+      }
+    },
+    {
+      "id": "FED-ST-036",
+      "suite": "federal-statute-retrieval",
+      "path": "/api/v1/statutes/retrieve",
+      "auth": "main",
+      "body": {
+        "query": "17 U.S.C. § 401"
+      }
+    },
+    {
+      "id": "FED-ST-037",
+      "suite": "federal-statute-retrieval",
+      "path": "/api/v1/statutes/retrieve",
+      "auth": "main",
+      "body": {
+        "query": "6 U.S.C. § 195b"
+      }
+    },
+    {
+      "id": "FED-ST-038",
+      "suite": "federal-statute-retrieval",
+      "path": "/api/v1/statutes/retrieve",
+      "auth": "main",
+      "body": {
+        "query": "46 USC § 30529"
+      }
+    },
+    {
+      "id": "FED-ST-039",
+      "suite": "federal-statute-retrieval",
+      "path": "/api/v1/statutes/retrieve",
+      "auth": "main",
+      "body": {
+        "query": "37 U.S.C. § 403b"
+      }
+    },
+    {
+      "id": "FED-ST-040",
+      "suite": "federal-statute-retrieval",
+      "path": "/api/v1/statutes/retrieve",
+      "auth": "main",
+      "body": {
+        "query": "19 U.S.C. § 1613"
+      }
+    },
+    {
+      "id": "FED-ST-041",
+      "suite": "federal-statute-retrieval",
+      "path": "/api/v1/statutes/retrieve",
+      "auth": "main",
+      "body": {
+        "query": "33 U.S.C. § 701b-17"
+      }
+    },
+    {
+      "id": "FED-ST-042",
+      "suite": "federal-statute-retrieval",
+      "path": "/api/v1/statutes/retrieve",
+      "auth": "main",
+      "body": {
+        "query": "22 U.S.C. § 277d-24"
+      }
+    },
+    {
+      "id": "FED-ST-043",
+      "suite": "federal-statute-retrieval",
+      "path": "/api/v1/statutes/retrieve",
+      "auth": "main",
+      "body": {
+        "query": "49 u.s.c. § 47144"
+      }
+    },
+    {
+      "id": "FED-ST-044",
+      "suite": "federal-statute-retrieval",
+      "path": "/api/v1/statutes/retrieve",
+      "auth": "main",
+      "body": {
+        "query": "15 U.S.C. § 720K"
+      }
+    },
+    {
+      "id": "FED-ST-045",
+      "suite": "federal-statute-retrieval",
+      "path": "/api/v1/statutes/retrieve",
+      "auth": "main",
+      "body": {
+        "query": "10 U.S.C. § 223a"
+      }
+    },
+    {
+      "id": "FED-ST-046",
+      "suite": "federal-statute-retrieval",
+      "path": "/api/v1/statutes/retrieve",
+      "auth": "main",
+      "body": {
+        "query": "25 U.S.C. § 1081"
+      }
+    },
+    {
+      "id": "FED-ST-047",
+      "suite": "federal-statute-retrieval",
+      "path": "/api/v1/statutes/retrieve",
+      "auth": "main",
+      "body": {
+        "query": "40 U.S.C. § 1101"
+      }
+    },
+    {
+      "id": "FED-ST-048",
+      "suite": "federal-statute-retrieval",
+      "path": "/api/v1/statutes/retrieve",
+      "auth": "main",
+      "body": {
+        "query": "12 U.S.C. 3305"
+      }
+    },
+    {
+      "id": "FED-ST-049",
+      "suite": "federal-statute-retrieval",
+      "path": "/api/v1/statutes/retrieve",
+      "auth": "main",
+      "body": {
+        "query": "31 U.S.C. § 3358"
+      }
+    },
+    {
+      "id": "FED-ST-050",
+      "suite": "federal-statute-retrieval",
+      "path": "/api/v1/statutes/retrieve",
+      "auth": "main",
+      "body": {
+        "query": "36 U.S.C. § 220501"
+      }
+    },
+    {
+      "id": "FED-ST-051",
+      "suite": "federal-statute-retrieval",
+      "path": "/api/v1/statutes/retrieve",
+      "auth": "main",
+      "body": {
+        "query": "16 U.S.C. § 590z"
+      }
+    },
+    {
+      "id": "FED-ST-052",
+      "suite": "federal-statute-retrieval",
+      "path": "/api/v1/statutes/retrieve",
+      "auth": "main",
+      "body": {
+        "query": "20 U.S.C. § 80g"
+      }
+    },
+    {
+      "id": "FED-ST-053",
+      "suite": "federal-statute-retrieval",
+      "path": "/api/v1/statutes/retrieve",
+      "auth": "main",
+      "body": {
+        "query": "18 U.S.C. sec. 3118"
+      }
+    },
+    {
+      "id": "FED-ST-054",
+      "suite": "federal-statute-retrieval",
+      "path": "/api/v1/statutes/retrieve",
+      "auth": "main",
+      "body": {
+        "query": "50 U.S.C. § 3161"
+      }
+    },
+    {
+      "id": "FED-ST-055",
+      "suite": "federal-statute-retrieval",
+      "path": "/api/v1/statutes/retrieve",
+      "auth": "main",
+      "body": {
+        "query": "42 U.S.C. § 1320f-5"
+      }
+    },
+    {
+      "id": "FED-ST-056",
+      "suite": "federal-statute-retrieval",
+      "path": "/api/v1/statutes/retrieve",
+      "auth": "main",
+      "body": {
+        "query": "7 U.S.C. § 3801"
+      }
+    },
+    {
+      "id": "FED-ST-057",
+      "suite": "federal-statute-retrieval",
+      "path": "/api/v1/statutes/retrieve",
+      "auth": "main",
+      "body": {
+        "query": "34 U.S.C. § 20705a"
+      }
+    },
+    {
+      "id": "FED-ST-058",
+      "suite": "federal-statute-retrieval",
+      "path": "/api/v1/statutes/retrieve",
+      "auth": "main",
+      "body": {
+        "query": "5  U.S.C.  §  5536"
+      }
+    },
+    {
+      "id": "FED-ST-059",
+      "suite": "federal-statute-retrieval",
+      "path": "/api/v1/statutes/retrieve",
+      "auth": "main",
+      "body": {
+        "query": "2 U.S.C. § 132a-2"
+      }
+    },
+    {
+      "id": "FED-ST-060",
+      "suite": "federal-statute-retrieval",
+      "path": "/api/v1/statutes/retrieve",
+      "auth": "main",
+      "body": {
+        "query": "28 U.S.C. § 1746"
+      }
+    },
+    {
+      "id": "FED-ST-061",
+      "suite": "federal-statute-retrieval",
+      "path": "/api/v1/statutes/retrieve",
+      "auth": "main",
+      "body": {
+        "query": "29 U.S.C. § 2611"
+      }
+    },
+    {
+      "id": "FED-ST-062",
+      "suite": "federal-statute-retrieval",
+      "path": "/api/v1/statutes/retrieve",
+      "auth": "main",
+      "body": {
+        "query": "21 U.S.C. § 1049"
+      }
+    },
+    {
+      "id": "FED-ST-063",
+      "suite": "federal-statute-retrieval",
+      "path": "/api/v1/statutes/retrieve",
+      "auth": "main",
+      "body": {
+        "query": "See 11 U.S.C. § 922."
+      }
+    },
+    {
+      "id": "FED-ST-064",
+      "suite": "federal-statute-retrieval",
+      "path": "/api/v1/statutes/retrieve",
+      "auth": "main",
+      "body": {
+        "query": "38 U.S.C. § 707"
+      }
+    },
+    {
+      "id": "FED-ST-065",
+      "suite": "federal-statute-retrieval",
+      "path": "/api/v1/statutes/retrieve",
+      "auth": "main",
+      "body": {
+        "query": "39 U.S.C. § 3654"
+      }
+    },
+    {
+      "id": "FED-ST-066",
+      "suite": "federal-statute-retrieval",
+      "path": "/api/v1/statutes/retrieve",
+      "auth": "main",
+      "body": {
+        "query": "23 U.S.C. § 608"
+      }
+    },
+    {
+      "id": "FED-ST-067",
+      "suite": "federal-statute-retrieval",
+      "path": "/api/v1/statutes/retrieve",
+      "auth": "main",
+      "body": {
+        "query": "30 U.S.C. § 7"
+      }
+    },
+    {
+      "id": "FED-ST-068",
+      "suite": "federal-statute-retrieval",
+      "path": "/api/v1/statutes/retrieve",
+      "auth": "main",
+      "body": {
+        "query": "51 USC § 60147"
+      }
+    },
+    {
+      "id": "FED-ST-069",
+      "suite": "federal-statute-retrieval",
+      "path": "/api/v1/statutes/retrieve",
+      "auth": "main",
+      "body": {
+        "query": "6 U.S.C. § 124a"
+      }
+    },
+    {
+      "id": "FED-ST-070",
+      "suite": "federal-statute-retrieval",
+      "path": "/api/v1/statutes/retrieve",
+      "auth": "main",
+      "body": {
+        "query": "46 U.S.C. § 50114"
+      }
+    },
+    {
+      "id": "FED-ST-071",
+      "suite": "federal-statute-retrieval",
+      "path": "/api/v1/statutes/retrieve",
+      "auth": "main",
+      "body": {
+        "query": "19 U.S.C. § 4601"
+      }
+    },
+    {
+      "id": "FED-ST-072",
+      "suite": "federal-statute-retrieval",
+      "path": "/api/v1/statutes/retrieve",
+      "auth": "main",
+      "body": {
+        "query": "33 U.S.C. § 2202"
+      }
+    },
+    {
+      "id": "FED-ST-073",
+      "suite": "federal-statute-retrieval",
+      "path": "/api/v1/statutes/retrieve",
+      "auth": "main",
+      "body": {
+        "query": "22 USC § 8203"
+      }
+    },
+    {
+      "id": "FED-ST-074",
+      "suite": "federal-statute-retrieval",
+      "path": "/api/v1/statutes/retrieve",
+      "auth": "main",
+      "body": {
+        "query": "49 U.S.C. § 60142"
+      }
+    },
+    {
+      "id": "FED-ST-075",
+      "suite": "federal-statute-retrieval",
+      "path": "/api/v1/statutes/retrieve",
+      "auth": "main",
+      "body": {
+        "query": "15 U.S.C. § 1693N"
+      }
+    },
+    {
+      "id": "FED-ST-076",
+      "suite": "federal-statute-retrieval",
+      "path": "/api/v1/statutes/retrieve",
+      "auth": "main",
+      "body": {
+        "query": "10 U.S.C. § 1074n"
+      }
+    },
+    {
+      "id": "FED-ST-077",
+      "suite": "federal-statute-retrieval",
+      "path": "/api/v1/statutes/retrieve",
+      "auth": "main",
+      "body": {
+        "query": "25 U.S.C. § 669"
+      }
+    },
+    {
+      "id": "FED-ST-078",
+      "suite": "federal-statute-retrieval",
+      "path": "/api/v1/statutes/retrieve",
+      "auth": "main",
+      "body": {
+        "query": "40 u.s.c. § 3704"
+      }
+    },
+    {
+      "id": "FED-ST-079",
+      "suite": "federal-statute-retrieval",
+      "path": "/api/v1/statutes/retrieve",
+      "auth": "main",
+      "body": {
+        "query": "12 U.S.C. § 5801"
+      }
+    },
+    {
+      "id": "FED-ST-080",
+      "suite": "federal-statute-retrieval",
+      "path": "/api/v1/statutes/retrieve",
+      "auth": "main",
+      "body": {
+        "query": "31 U.S.C. § 9309"
+      }
+    },
+    {
+      "id": "FED-ST-081",
+      "suite": "federal-statute-retrieval",
+      "path": "/api/v1/statutes/retrieve",
+      "auth": "main",
+      "body": {
+        "query": "36 U.S.C. § 140707"
+      }
+    },
+    {
+      "id": "FED-ST-082",
+      "suite": "federal-statute-retrieval",
+      "path": "/api/v1/statutes/retrieve",
+      "auth": "main",
+      "body": {
+        "query": "16 U.S.C. § 577e"
+      }
+    },
+    {
+      "id": "FED-ST-083",
+      "suite": "federal-statute-retrieval",
+      "path": "/api/v1/statutes/retrieve",
+      "auth": "main",
+      "body": {
+        "query": "20 U.S.C. 7442"
+      }
+    },
+    {
+      "id": "FED-ST-084",
+      "suite": "federal-statute-retrieval",
+      "path": "/api/v1/statutes/retrieve",
+      "auth": "main",
+      "body": {
+        "query": "18 U.S.C. § 3500"
+      }
+    },
+    {
+      "id": "FED-ST-085",
+      "suite": "federal-statute-retrieval",
+      "path": "/api/v1/statutes/retrieve",
+      "auth": "main",
+      "body": {
+        "query": "50 U.S.C. § 98g"
+      }
+    },
+    {
+      "id": "FED-ST-086",
+      "suite": "federal-statute-retrieval",
+      "path": "/api/v1/statutes/retrieve",
+      "auth": "main",
+      "body": {
+        "query": "42 U.S.C. § 291J-4"
+      }
+    },
+    {
+      "id": "FED-ST-087",
+      "suite": "federal-statute-retrieval",
+      "path": "/api/v1/statutes/retrieve",
+      "auth": "main",
+      "body": {
+        "query": "7 U.S.C. § 1636"
+      }
+    },
+    {
+      "id": "FED-ST-088",
+      "suite": "federal-statute-retrieval",
+      "path": "/api/v1/statutes/retrieve",
+      "auth": "main",
+      "body": {
+        "query": "34 U.S.C. sec. 10652"
+      }
+    },
+    {
+      "id": "FED-ST-089",
+      "suite": "federal-statute-retrieval",
+      "path": "/api/v1/statutes/retrieve",
+      "auth": "main",
+      "body": {
+        "query": "5 U.S.C. § 8501"
+      }
+    },
+    {
+      "id": "FED-ST-090",
+      "suite": "federal-statute-retrieval",
+      "path": "/api/v1/statutes/retrieve",
+      "auth": "main",
+      "body": {
+        "query": "2 U.S.C. § 4580"
+      }
+    },
+    {
+      "id": "FED-ST-091",
+      "suite": "federal-statute-retrieval",
+      "path": "/api/v1/statutes/retrieve",
+      "auth": "main",
+      "body": {
+        "query": "29 U.S.C. § 718"
+      }
+    },
+    {
+      "id": "FED-ST-092",
+      "suite": "federal-statute-retrieval",
+      "path": "/api/v1/statutes/retrieve",
+      "auth": "main",
+      "body": {
+        "query": "21 U.S.C. § 1171"
+      }
+    },
+    {
+      "id": "FED-ST-093",
+      "suite": "federal-statute-retrieval",
+      "path": "/api/v1/statutes/retrieve",
+      "auth": "main",
+      "body": {
+        "query": "11  U.S.C.  §  1513"
+      }
+    },
+    {
+      "id": "FED-ST-094",
+      "suite": "federal-statute-retrieval",
+      "path": "/api/v1/statutes/retrieve",
+      "auth": "main",
+      "body": {
+        "query": "38 U.S.C. § 7103"
+      }
+    },
+    {
+      "id": "FED-ST-095",
+      "suite": "federal-statute-retrieval",
+      "path": "/api/v1/statutes/retrieve",
+      "auth": "main",
+      "body": {
+        "query": "30 U.S.C. § 352"
+      }
+    },
+    {
+      "id": "FED-ST-096",
+      "suite": "federal-statute-retrieval",
+      "path": "/api/v1/statutes/retrieve",
+      "auth": "main",
+      "body": {
+        "query": "51 U.S.C. § 20148"
+      }
+    },
+    {
+      "id": "FED-ST-097",
+      "suite": "federal-statute-retrieval",
+      "path": "/api/v1/statutes/retrieve",
+      "auth": "main",
+      "body": {
+        "query": "19 U.S.C. § 4402"
+      }
+    },
+    {
+      "id": "FED-ST-098",
+      "suite": "federal-statute-retrieval",
+      "path": "/api/v1/statutes/retrieve",
+      "auth": "main",
+      "body": {
+        "query": "See 33 U.S.C. § 921."
+      }
+    },
+    {
+      "id": "FED-ST-099",
+      "suite": "federal-statute-retrieval",
+      "path": "/api/v1/statutes/retrieve",
+      "auth": "main",
+      "body": {
+        "query": "22 U.S.C. § 262s"
+      }
+    },
+    {
+      "id": "FED-ST-100",
+      "suite": "federal-statute-retrieval",
+      "path": "/api/v1/statutes/retrieve",
+      "auth": "main",
+      "body": {
+        "query": "49 U.S.C. § 30114"
+      }
+    },
+    {
+      "id": "STATE-ST-001",
+      "suite": "state-statute-retrieval",
+      "path": "/api/v1/statutes/retrieve",
+      "auth": "main",
+      "body": {
+        "query": "Ala. Code § 10A-1-6.32"
+      }
+    },
+    {
+      "id": "STATE-ST-002",
+      "suite": "state-statute-retrieval",
+      "path": "/api/v1/statutes/retrieve",
+      "auth": "main",
+      "body": {
+        "query": "Ala. Code § 10A-1-7.03"
+      }
+    },
+    {
+      "id": "STATE-ST-003",
+      "suite": "state-statute-retrieval",
+      "path": "/api/v1/statutes/retrieve",
+      "auth": "main",
+      "body": {
+        "query": "ALA. CODE § 10A-10-1.02"
+      }
+    },
+    {
+      "id": "STATE-ST-004",
+      "suite": "state-statute-retrieval",
+      "path": "/api/v1/statutes/retrieve",
+      "auth": "main",
+      "body": {
+        "query": "Alaska Stat. § 03.20.150"
+      }
+    },
+    {
+      "id": "STATE-ST-005",
+      "suite": "state-statute-retrieval",
+      "path": "/api/v1/statutes/retrieve",
+      "auth": "main",
+      "body": {
+        "query": "Alaska Stat. § 03.10.030"
+      }
+    },
+    {
+      "id": "STATE-ST-006",
+      "suite": "state-statute-retrieval",
+      "path": "/api/v1/statutes/retrieve",
+      "auth": "main",
+      "body": {
+        "query": "Alaska Stat. § 01.10.030"
+      }
+    },
+    {
+      "id": "STATE-ST-007",
+      "suite": "state-statute-retrieval",
+      "path": "/api/v1/statutes/retrieve",
+      "auth": "main",
+      "body": {
+        "query": "Ariz. Rev. Stat. § 10-11101"
+      }
+    },
+    {
+      "id": "STATE-ST-008",
+      "suite": "state-statute-retrieval",
+      "path": "/api/v1/statutes/retrieve",
+      "auth": "main",
+      "body": {
+        "query": "Ariz Rev Stat § 10-11907"
+      }
+    },
+    {
+      "id": "STATE-ST-009",
+      "suite": "state-statute-retrieval",
+      "path": "/api/v1/statutes/retrieve",
+      "auth": "main",
+      "body": {
+        "query": "Ariz. Rev. Stat. § 10-1302"
+      }
+    },
+    {
+      "id": "STATE-ST-010",
+      "suite": "state-statute-retrieval",
+      "path": "/api/v1/statutes/retrieve",
+      "auth": "main",
+      "body": {
+        "query": "Ark. Code Ann. § 10-3-1706"
+      }
+    },
+    {
+      "id": "STATE-ST-011",
+      "suite": "state-statute-retrieval",
+      "path": "/api/v1/statutes/retrieve",
+      "auth": "main",
+      "body": {
+        "query": "Ark. Code Ann. § 10-3-316"
+      }
+    },
+    {
+      "id": "STATE-ST-012",
+      "suite": "state-statute-retrieval",
+      "path": "/api/v1/statutes/retrieve",
+      "auth": "main",
+      "body": {
+        "query": "Ark. Code Ann. § 10-3-1323"
+      }
+    },
+    {
+      "id": "STATE-ST-013",
+      "suite": "state-statute-retrieval",
+      "path": "/api/v1/statutes/retrieve",
+      "auth": "main",
+      "body": {
+        "query": "cal. bus. & prof. code § 1006"
+      }
+    },
+    {
+      "id": "STATE-ST-014",
+      "suite": "state-statute-retrieval",
+      "path": "/api/v1/statutes/retrieve",
+      "auth": "main",
+      "body": {
+        "query": "Cal. Bus. & Prof. Code § 10131.3"
+      }
+    },
+    {
+      "id": "STATE-ST-015",
+      "suite": "state-statute-retrieval",
+      "path": "/api/v1/statutes/retrieve",
+      "auth": "main",
+      "body": {
+        "query": "Cal. Bus. & Prof. Code § 10073.5"
+      }
+    },
+    {
+      "id": "STATE-ST-016",
+      "suite": "state-statute-retrieval",
+      "path": "/api/v1/statutes/retrieve",
+      "auth": "main",
+      "body": {
+        "query": "Colo. Rev. Stat. § 10-10-119"
+      }
+    },
+    {
+      "id": "STATE-ST-017",
+      "suite": "state-statute-retrieval",
+      "path": "/api/v1/statutes/retrieve",
+      "auth": "main",
+      "body": {
+        "query": "Colo. Rev. Stat. § 10-1-129"
+      }
+    },
+    {
+      "id": "STATE-ST-018",
+      "suite": "state-statute-retrieval",
+      "path": "/api/v1/statutes/retrieve",
+      "auth": "main",
+      "body": {
+        "query": "Colo. Rev. Stat. 10-12-111"
+      }
+    },
+    {
+      "id": "STATE-ST-019",
+      "suite": "state-statute-retrieval",
+      "path": "/api/v1/statutes/retrieve",
+      "auth": "main",
+      "body": {
+        "query": "Conn. Gen. Stat. § 10-10b"
+      }
+    },
+    {
+      "id": "STATE-ST-020",
+      "suite": "state-statute-retrieval",
+      "path": "/api/v1/statutes/retrieve",
+      "auth": "main",
+      "body": {
+        "query": "Conn. Gen. Stat. § 10-11"
+      }
+    },
+    {
+      "id": "STATE-ST-021",
+      "suite": "state-statute-retrieval",
+      "path": "/api/v1/statutes/retrieve",
+      "auth": "main",
+      "body": {
+        "query": "Conn. Gen. Stat. § 10-156a"
+      }
+    },
+    {
+      "id": "STATE-ST-022",
+      "suite": "state-statute-retrieval",
+      "path": "/api/v1/statutes/retrieve",
+      "auth": "main",
+      "body": {
+        "query": "Del. Code Ann. tit. 10, § 1316A"
+      }
+    },
+    {
+      "id": "STATE-ST-023",
+      "suite": "state-statute-retrieval",
+      "path": "/api/v1/statutes/retrieve",
+      "auth": "main",
+      "body": {
+        "query": "Del. Code Ann. tit. 10, sec. 1324"
+      }
+    },
+    {
+      "id": "STATE-ST-024",
+      "suite": "state-statute-retrieval",
+      "path": "/api/v1/statutes/retrieve",
+      "auth": "main",
+      "body": {
+        "query": "Del. Code Ann. tit. 10, § 1066"
+      }
+    },
+    {
+      "id": "STATE-ST-025",
+      "suite": "state-statute-retrieval",
+      "path": "/api/v1/statutes/retrieve",
+      "auth": "main",
+      "body": {
+        "query": "Fla. Stat. § 1000.38"
+      }
+    },
+    {
+      "id": "STATE-ST-026",
+      "suite": "state-statute-retrieval",
+      "path": "/api/v1/statutes/retrieve",
+      "auth": "main",
+      "body": {
+        "query": "Fla. Stat. § 1001.29"
+      }
+    },
+    {
+      "id": "STATE-ST-027",
+      "suite": "state-statute-retrieval",
+      "path": "/api/v1/statutes/retrieve",
+      "auth": "main",
+      "body": {
+        "query": "Fla. Stat. § 100.211"
+      }
+    },
+    {
+      "id": "STATE-ST-028",
+      "suite": "state-statute-retrieval",
+      "path": "/api/v1/statutes/retrieve",
+      "auth": "main",
+      "body": {
+        "query": "Ga.  Code  Ann.  §  10-1-149"
+      }
+    },
+    {
+      "id": "STATE-ST-029",
+      "suite": "state-statute-retrieval",
+      "path": "/api/v1/statutes/retrieve",
+      "auth": "main",
+      "body": {
+        "query": "Ga. Code Ann. § 10-1-185"
+      }
+    },
+    {
+      "id": "STATE-ST-030",
+      "suite": "state-statute-retrieval",
+      "path": "/api/v1/statutes/retrieve",
+      "auth": "main",
+      "body": {
+        "query": "Ga. Code Ann. § 10-12-10"
+      }
+    },
+    {
+      "id": "STATE-ST-031",
+      "suite": "state-statute-retrieval",
+      "path": "/api/v1/statutes/retrieve",
+      "auth": "main",
+      "body": {
+        "query": "Haw. Rev. Stat. § 10-12"
+      }
+    },
+    {
+      "id": "STATE-ST-032",
+      "suite": "state-statute-retrieval",
+      "path": "/api/v1/statutes/retrieve",
+      "auth": "main",
+      "body": {
+        "query": "Haw. Rev. Stat. § 103D-1002.5"
+      }
+    },
+    {
+      "id": "STATE-ST-033",
+      "suite": "state-statute-retrieval",
+      "path": "/api/v1/statutes/retrieve",
+      "auth": "main",
+      "body": {
+        "query": "See Haw. Rev. Stat. § 101-18."
+      }
+    },
+    {
+      "id": "STATE-ST-034",
+      "suite": "state-statute-retrieval",
+      "path": "/api/v1/statutes/retrieve",
+      "auth": "main",
+      "body": {
+        "query": "Idaho Code § 11-706"
+      }
+    },
+    {
+      "id": "STATE-ST-035",
+      "suite": "state-statute-retrieval",
+      "path": "/api/v1/statutes/retrieve",
+      "auth": "main",
+      "body": {
+        "query": "Idaho Code § 1-1622"
+      }
+    },
+    {
+      "id": "STATE-ST-036",
+      "suite": "state-statute-retrieval",
+      "path": "/api/v1/statutes/retrieve",
+      "auth": "main",
+      "body": {
+        "query": "Idaho Code § 10-1403"
+      }
+    },
+    {
+      "id": "STATE-ST-037",
+      "suite": "state-statute-retrieval",
+      "path": "/api/v1/statutes/retrieve",
+      "auth": "main",
+      "body": {
+        "query": "10 ILCS 5/16-6"
+      }
+    },
+    {
+      "id": "STATE-ST-038",
+      "suite": "state-statute-retrieval",
+      "path": "/api/v1/statutes/retrieve",
+      "auth": "main",
+      "body": {
+        "query": "10 ilcs 125/10-5"
+      }
+    },
+    {
+      "id": "STATE-ST-039",
+      "suite": "state-statute-retrieval",
+      "path": "/api/v1/statutes/retrieve",
+      "auth": "main",
+      "body": {
+        "query": "10 ILCS 120/5-5"
+      }
+    },
+    {
+      "id": "STATE-ST-040",
+      "suite": "state-statute-retrieval",
+      "path": "/api/v1/statutes/retrieve",
+      "auth": "main",
+      "body": {
+        "query": "Ind. Code § 10-10-1-5"
+      }
+    },
+    {
+      "id": "STATE-ST-041",
+      "suite": "state-statute-retrieval",
+      "path": "/api/v1/statutes/retrieve",
+      "auth": "main",
+      "body": {
+        "query": "Ind. Code § 10-12-1-0.2"
+      }
+    },
+    {
+      "id": "STATE-ST-042",
+      "suite": "state-statute-retrieval",
+      "path": "/api/v1/statutes/retrieve",
+      "auth": "main",
+      "body": {
+        "query": "Ind. Code § 10-10.5-4-2"
+      }
+    },
+    {
+      "id": "STATE-ST-043",
+      "suite": "state-statute-retrieval",
+      "path": "/api/v1/statutes/retrieve",
+      "auth": "main",
+      "body": {
+        "query": "iowa code § 102.3"
+      }
+    },
+    {
+      "id": "STATE-ST-044",
+      "suite": "state-statute-retrieval",
+      "path": "/api/v1/statutes/retrieve",
+      "auth": "main",
+      "body": {
+        "query": "Iowa Code § 100B.46"
+      }
+    },
+    {
+      "id": "STATE-ST-045",
+      "suite": "state-statute-retrieval",
+      "path": "/api/v1/statutes/retrieve",
+      "auth": "main",
+      "body": {
+        "query": "Iowa Code § 101C.6"
+      }
+    },
+    {
+      "id": "STATE-ST-046",
+      "suite": "state-statute-retrieval",
+      "path": "/api/v1/statutes/retrieve",
+      "auth": "main",
+      "body": {
+        "query": "Kan. Stat. Ann. § 10-1211"
+      }
+    },
+    {
+      "id": "STATE-ST-047",
+      "suite": "state-statute-retrieval",
+      "path": "/api/v1/statutes/retrieve",
+      "auth": "main",
+      "body": {
+        "query": "Kan. Stat. Ann. § 11-321"
+      }
+    },
+    {
+      "id": "STATE-ST-048",
+      "suite": "state-statute-retrieval",
+      "path": "/api/v1/statutes/retrieve",
+      "auth": "main",
+      "body": {
+        "query": "kan. stat. ann. § 10-1213"
+      }
+    },
+    {
+      "id": "STATE-ST-049",
+      "suite": "state-statute-retrieval",
+      "path": "/api/v1/statutes/retrieve",
+      "auth": "main",
+      "body": {
+        "query": "Ky. Rev. Stat. Ann. § 100.401"
+      }
+    },
+    {
+      "id": "STATE-ST-050",
+      "suite": "state-statute-retrieval",
+      "path": "/api/v1/statutes/retrieve",
+      "auth": "main",
+      "body": {
+        "query": "Ky. Rev. Stat. Ann. § 103.260"
+      }
+    },
+    {
+      "id": "STATE-ST-051",
+      "suite": "state-statute-retrieval",
+      "path": "/api/v1/statutes/retrieve",
+      "auth": "main",
+      "body": {
+        "query": "Ky. Rev. Stat. Ann. § 102.020"
+      }
+    },
+    {
+      "id": "STATE-ST-052",
+      "suite": "state-statute-retrieval",
+      "path": "/api/v1/statutes/retrieve",
+      "auth": "main",
+      "body": {
+        "query": "La. Rev. Stat. Ann. § 10:3-118"
+      }
+    },
+    {
+      "id": "STATE-ST-053",
+      "suite": "state-statute-retrieval",
+      "path": "/api/v1/statutes/retrieve",
+      "auth": "main",
+      "body": {
+        "query": "La. Rev. Stat. Ann. 10:1-307"
+      }
+    },
+    {
+      "id": "STATE-ST-054",
+      "suite": "state-statute-retrieval",
+      "path": "/api/v1/statutes/retrieve",
+      "auth": "main",
+      "body": {
+        "query": "La. Rev. Stat. Ann. § 10:4-302"
+      }
+    },
+    {
+      "id": "STATE-ST-055",
+      "suite": "state-statute-retrieval",
+      "path": "/api/v1/statutes/retrieve",
+      "auth": "main",
+      "body": {
+        "query": "Me. Stat. tit. 10, § 1048"
+      }
+    },
+    {
+      "id": "STATE-ST-056",
+      "suite": "state-statute-retrieval",
+      "path": "/api/v1/statutes/retrieve",
+      "auth": "main",
+      "body": {
+        "query": "Me. Stat. tit. 10, § 1115"
+      }
+    },
+    {
+      "id": "STATE-ST-057",
+      "suite": "state-statute-retrieval",
+      "path": "/api/v1/statutes/retrieve",
+      "auth": "main",
+      "body": {
+        "query": "Me. Stat. tit. 10, § 1064"
+      }
+    },
+    {
+      "id": "STATE-ST-058",
+      "suite": "state-statute-retrieval",
+      "path": "/api/v1/statutes/retrieve",
+      "auth": "main",
+      "body": {
+        "query": "Md. Code Ann., Alco. Bev. sec. 10-103"
+      }
+    },
+    {
+      "id": "STATE-ST-059",
+      "suite": "state-statute-retrieval",
+      "path": "/api/v1/statutes/retrieve",
+      "auth": "main",
+      "body": {
+        "query": "Md. Code Ann., Alco. Bev. § 10-2601"
+      }
+    },
+    {
+      "id": "STATE-ST-060",
+      "suite": "state-statute-retrieval",
+      "path": "/api/v1/statutes/retrieve",
+      "auth": "main",
+      "body": {
+        "query": "Md. Code Ann., Alco. Bev. § 11-1002.1"
+      }
+    },
+    {
+      "id": "STATE-ST-061",
+      "suite": "state-statute-retrieval",
+      "path": "/api/v1/statutes/retrieve",
+      "auth": "main",
+      "body": {
+        "query": "Mass. Gen. Laws ch. 101, § 18A"
+      }
+    },
+    {
+      "id": "STATE-ST-062",
+      "suite": "state-statute-retrieval",
+      "path": "/api/v1/statutes/retrieve",
+      "auth": "main",
+      "body": {
+        "query": "Mass. Gen. Laws ch. 10, § 13"
+      }
+    },
+    {
+      "id": "STATE-ST-063",
+      "suite": "state-statute-retrieval",
+      "path": "/api/v1/statutes/retrieve",
+      "auth": "main",
+      "body": {
+        "query": "Mass.  Gen.  Laws  ch.  102,  §  25"
+      }
+    },
+    {
+      "id": "STATE-ST-064",
+      "suite": "state-statute-retrieval",
+      "path": "/api/v1/statutes/retrieve",
+      "auth": "main",
+      "body": {
+        "query": "Mich. Comp. Laws § 105.1"
+      }
+    },
+    {
+      "id": "STATE-ST-065",
+      "suite": "state-statute-retrieval",
+      "path": "/api/v1/statutes/retrieve",
+      "auth": "main",
+      "body": {
+        "query": "Mich. Comp. Laws § 107.4"
+      }
+    },
+    {
+      "id": "STATE-ST-066",
+      "suite": "state-statute-retrieval",
+      "path": "/api/v1/statutes/retrieve",
+      "auth": "main",
+      "body": {
+        "query": "Mich. Comp. Laws § 106.3"
+      }
+    },
+    {
+      "id": "STATE-ST-067",
+      "suite": "state-statute-retrieval",
+      "path": "/api/v1/statutes/retrieve",
+      "auth": "main",
+      "body": {
+        "query": "Minn. Stat. § 103B.645"
+      }
+    },
+    {
+      "id": "STATE-ST-068",
+      "suite": "state-statute-retrieval",
+      "path": "/api/v1/statutes/retrieve",
+      "auth": "main",
+      "body": {
+        "query": "See Minn. Stat. § 1.02."
+      }
+    },
+    {
+      "id": "STATE-ST-069",
+      "suite": "state-statute-retrieval",
+      "path": "/api/v1/statutes/retrieve",
+      "auth": "main",
+      "body": {
+        "query": "Minn. Stat. § 103C.311"
+      }
+    },
+    {
+      "id": "STATE-ST-070",
+      "suite": "state-statute-retrieval",
+      "path": "/api/v1/statutes/retrieve",
+      "auth": "main",
+      "body": {
+        "query": "Miss. Code Ann. § 11-11-3"
+      }
+    },
+    {
+      "id": "STATE-ST-071",
+      "suite": "state-statute-retrieval",
+      "path": "/api/v1/statutes/retrieve",
+      "auth": "main",
+      "body": {
+        "query": "Miss. Code Ann. § 1-1-107"
+      }
+    },
+    {
+      "id": "STATE-ST-072",
+      "suite": "state-statute-retrieval",
+      "path": "/api/v1/statutes/retrieve",
+      "auth": "main",
+      "body": {
+        "query": "Miss. Code Ann. § 11-15-5"
+      }
+    },
+    {
+      "id": "STATE-ST-073",
+      "suite": "state-statute-retrieval",
+      "path": "/api/v1/statutes/retrieve",
+      "auth": "main",
+      "body": {
+        "query": "MO. REV. STAT. § 100.560"
+      }
+    },
+    {
+      "id": "STATE-ST-074",
+      "suite": "state-statute-retrieval",
+      "path": "/api/v1/statutes/retrieve",
+      "auth": "main",
+      "body": {
+        "query": "Mo. Rev. Stat. § 100.273"
+      }
+    },
+    {
+      "id": "STATE-ST-075",
+      "suite": "state-statute-retrieval",
+      "path": "/api/v1/statutes/retrieve",
+      "auth": "main",
+      "body": {
+        "query": "Mo. Rev. Stat. § 100.310"
+      }
+    },
+    {
+      "id": "STATE-ST-076",
+      "suite": "state-statute-retrieval",
+      "path": "/api/v1/statutes/retrieve",
+      "auth": "main",
+      "body": {
+        "query": "Mont. Code Ann. § 10-1-1515"
+      }
+    },
+    {
+      "id": "STATE-ST-077",
+      "suite": "state-statute-retrieval",
+      "path": "/api/v1/statutes/retrieve",
+      "auth": "main",
+      "body": {
+        "query": "Mont. Code Ann. § 10-3-110"
+      }
+    },
+    {
+      "id": "STATE-ST-078",
+      "suite": "state-statute-retrieval",
+      "path": "/api/v1/statutes/retrieve",
+      "auth": "main",
+      "body": {
+        "query": "Mont Code Ann § 10-1-1513"
+      }
+    },
+    {
+      "id": "STATE-ST-079",
+      "suite": "state-statute-retrieval",
+      "path": "/api/v1/statutes/retrieve",
+      "auth": "main",
+      "body": {
+        "query": "Neb. Rev. Stat. § 10-405"
+      }
+    },
+    {
+      "id": "STATE-ST-080",
+      "suite": "state-statute-retrieval",
+      "path": "/api/v1/statutes/retrieve",
+      "auth": "main",
+      "body": {
+        "query": "Neb. Rev. Stat. § 11-115"
+      }
+    },
+    {
+      "id": "STATE-ST-081",
+      "suite": "state-statute-retrieval",
+      "path": "/api/v1/statutes/retrieve",
+      "auth": "main",
+      "body": {
+        "query": "Neb. Rev. Stat. § 1-106"
+      }
+    },
+    {
+      "id": "STATE-ST-082",
+      "suite": "state-statute-retrieval",
+      "path": "/api/v1/statutes/retrieve",
+      "auth": "main",
+      "body": {
+        "query": "Nev. Rev. Stat. § 104.1205"
+      }
+    },
+    {
+      "id": "STATE-ST-083",
+      "suite": "state-statute-retrieval",
+      "path": "/api/v1/statutes/retrieve",
+      "auth": "main",
+      "body": {
+        "query": "nev. rev. stat. § 104.2323"
+      }
+    },
+    {
+      "id": "STATE-ST-084",
+      "suite": "state-statute-retrieval",
+      "path": "/api/v1/statutes/retrieve",
+      "auth": "main",
+      "body": {
+        "query": "Nev. Rev. Stat. § 104.2319"
+      }
+    },
+    {
+      "id": "STATE-ST-085",
+      "suite": "state-statute-retrieval",
+      "path": "/api/v1/statutes/retrieve",
+      "auth": "main",
+      "body": {
+        "query": "N.H. Rev. Stat. Ann. § 101:11"
+      }
+    },
+    {
+      "id": "STATE-ST-086",
+      "suite": "state-statute-retrieval",
+      "path": "/api/v1/statutes/retrieve",
+      "auth": "main",
+      "body": {
+        "query": "N.H. Rev. Stat. Ann. § 100-A:24"
+      }
+    },
+    {
+      "id": "STATE-ST-087",
+      "suite": "state-statute-retrieval",
+      "path": "/api/v1/statutes/retrieve",
+      "auth": "main",
+      "body": {
+        "query": "N.H. Rev. Stat. Ann. § 100-A:53-c"
+      }
+    },
+    {
+      "id": "STATE-ST-088",
+      "suite": "state-statute-retrieval",
+      "path": "/api/v1/statutes/retrieve",
+      "auth": "main",
+      "body": {
+        "query": "N.J. Stat. Ann. 10:5-6"
+      }
+    },
+    {
+      "id": "STATE-ST-089",
+      "suite": "state-statute-retrieval",
+      "path": "/api/v1/statutes/retrieve",
+      "auth": "main",
+      "body": {
+        "query": "N.J. Stat. Ann. § 1:1-18"
+      }
+    },
+    {
+      "id": "STATE-ST-090",
+      "suite": "state-statute-retrieval",
+      "path": "/api/v1/statutes/retrieve",
+      "auth": "main",
+      "body": {
+        "query": "N.J. Stat. Ann. § 10:5-12.7"
+      }
+    },
+    {
+      "id": "STATE-ST-091",
+      "suite": "state-statute-retrieval",
+      "path": "/api/v1/statutes/retrieve",
+      "auth": "main",
+      "body": {
+        "query": "N.M. Stat. Ann. § 10-11-34"
+      }
+    },
+    {
+      "id": "STATE-ST-092",
+      "suite": "state-statute-retrieval",
+      "path": "/api/v1/statutes/retrieve",
+      "auth": "main",
+      "body": {
+        "query": "N.M. Stat. Ann. § 10-11-55.1"
+      }
+    },
+    {
+      "id": "STATE-ST-093",
+      "suite": "state-statute-retrieval",
+      "path": "/api/v1/statutes/retrieve",
+      "auth": "main",
+      "body": {
+        "query": "N.M. Stat. Ann. sec. 10-11-124"
+      }
+    },
+    {
+      "id": "STATE-ST-094",
+      "suite": "state-statute-retrieval",
+      "path": "/api/v1/statutes/retrieve",
+      "auth": "main",
+      "body": {
+        "query": "N.Y. Alcoholic Beverage Control Law § 52"
+      }
+    },
+    {
+      "id": "STATE-ST-095",
+      "suite": "state-statute-retrieval",
+      "path": "/api/v1/statutes/retrieve",
+      "auth": "main",
+      "body": {
+        "query": "N.Y. Alcoholic Beverage Control Law § 128-B"
+      }
+    },
+    {
+      "id": "STATE-ST-096",
+      "suite": "state-statute-retrieval",
+      "path": "/api/v1/statutes/retrieve",
+      "auth": "main",
+      "body": {
+        "query": "N.Y. Alcoholic Beverage Control Law § 55"
+      }
+    },
+    {
+      "id": "STATE-ST-097",
+      "suite": "state-statute-retrieval",
+      "path": "/api/v1/statutes/retrieve",
+      "auth": "main",
+      "body": {
+        "query": "N.C. Gen. Stat. § 100-7"
+      }
+    },
+    {
+      "id": "STATE-ST-098",
+      "suite": "state-statute-retrieval",
+      "path": "/api/v1/statutes/retrieve",
+      "auth": "main",
+      "body": {
+        "query": "N.C.  Gen.  Stat.  §  104E-10"
+      }
+    },
+    {
+      "id": "STATE-ST-099",
+      "suite": "state-statute-retrieval",
+      "path": "/api/v1/statutes/retrieve",
+      "auth": "main",
+      "body": {
+        "query": "N.C. Gen. Stat. § 104A-1"
+      }
+    },
+    {
+      "id": "STATE-ST-100",
+      "suite": "state-statute-retrieval",
+      "path": "/api/v1/statutes/retrieve",
+      "auth": "main",
+      "body": {
+        "query": "N.D. Cent. Code § 10-04-08.5"
+      }
+    },
+    {
+      "id": "STATE-ST-101",
+      "suite": "state-statute-retrieval",
+      "path": "/api/v1/statutes/retrieve",
+      "auth": "main",
+      "body": {
+        "query": "N.D. Cent. Code § 1-01-15"
+      }
+    },
+    {
+      "id": "STATE-ST-102",
+      "suite": "state-statute-retrieval",
+      "path": "/api/v1/statutes/retrieve",
+      "auth": "main",
+      "body": {
+        "query": "N.D. Cent. Code § 05-02-10.1"
+      }
+    },
+    {
+      "id": "STATE-ST-103",
+      "suite": "state-statute-retrieval",
+      "path": "/api/v1/statutes/retrieve",
+      "auth": "main",
+      "body": {
+        "query": "See Ohio Rev. Code Ann. § 101.15."
+      }
+    },
+    {
+      "id": "STATE-ST-104",
+      "suite": "state-statute-retrieval",
+      "path": "/api/v1/statutes/retrieve",
+      "auth": "main",
+      "body": {
+        "query": "Ohio Rev. Code Ann. § 1.03"
+      }
+    },
+    {
+      "id": "STATE-ST-105",
+      "suite": "state-statute-retrieval",
+      "path": "/api/v1/statutes/retrieve",
+      "auth": "main",
+      "body": {
+        "query": "Ohio Rev. Code Ann. § 1.02"
+      }
+    },
+    {
+      "id": "STATE-ST-106",
+      "suite": "state-statute-retrieval",
+      "path": "/api/v1/statutes/retrieve",
+      "auth": "main",
+      "body": {
+        "query": "Okla. Stat. tit. 10, § 10-151"
+      }
+    },
+    {
+      "id": "STATE-ST-107",
+      "suite": "state-statute-retrieval",
+      "path": "/api/v1/statutes/retrieve",
+      "auth": "main",
+      "body": {
+        "query": "Okla. Stat. tit. 10, § 10-1424"
+      }
+    },
+    {
+      "id": "STATE-ST-108",
+      "suite": "state-statute-retrieval",
+      "path": "/api/v1/statutes/retrieve",
+      "auth": "main",
+      "body": {
+        "query": "OKLA. STAT. TIT. 10, § 10-131"
+      }
+    },
+    {
+      "id": "STATE-ST-109",
+      "suite": "state-statute-retrieval",
+      "path": "/api/v1/statutes/retrieve",
+      "auth": "main",
+      "body": {
+        "query": "Or. Rev. Stat. § 100.550"
+      }
+    },
+    {
+      "id": "STATE-ST-110",
+      "suite": "state-statute-retrieval",
+      "path": "/api/v1/statutes/retrieve",
+      "auth": "main",
+      "body": {
+        "query": "Or. Rev. Stat. § 100.413"
+      }
+    },
+    {
+      "id": "STATE-ST-111",
+      "suite": "state-statute-retrieval",
+      "path": "/api/v1/statutes/retrieve",
+      "auth": "main",
+      "body": {
+        "query": "Or. Rev. Stat. § 1.004"
+      }
+    },
+    {
+      "id": "STATE-ST-112",
+      "suite": "state-statute-retrieval",
+      "path": "/api/v1/statutes/retrieve",
+      "auth": "main",
+      "body": {
+        "query": "11 Pa.C.S. § 112A00"
+      }
+    },
+    {
+      "id": "STATE-ST-113",
+      "suite": "state-statute-retrieval",
+      "path": "/api/v1/statutes/retrieve",
+      "auth": "main",
+      "body": {
+        "query": "1 Pa Cons Stat § 1102"
+      }
+    },
+    {
+      "id": "STATE-ST-114",
+      "suite": "state-statute-retrieval",
+      "path": "/api/v1/statutes/retrieve",
+      "auth": "main",
+      "body": {
+        "query": "11 Pa. Cons. Stat. § 11003"
+      }
+    },
+    {
+      "id": "STATE-ST-115",
+      "suite": "state-statute-retrieval",
+      "path": "/api/v1/statutes/retrieve",
+      "auth": "main",
+      "body": {
+        "query": "R.I. Gen. Laws § 10-10-3"
+      }
+    },
+    {
+      "id": "STATE-ST-116",
+      "suite": "state-statute-retrieval",
+      "path": "/api/v1/statutes/retrieve",
+      "auth": "main",
+      "body": {
+        "query": "R.I. Gen. Laws § 10-17-9"
+      }
+    },
+    {
+      "id": "STATE-ST-117",
+      "suite": "state-statute-retrieval",
+      "path": "/api/v1/statutes/retrieve",
+      "auth": "main",
+      "body": {
+        "query": "R.I. Gen. Laws § 10-10-13"
+      }
+    },
+    {
+      "id": "STATE-ST-118",
+      "suite": "state-statute-retrieval",
+      "path": "/api/v1/statutes/retrieve",
+      "auth": "main",
+      "body": {
+        "query": "s.c. code ann. § 1-1-1020"
+      }
+    },
+    {
+      "id": "STATE-ST-119",
+      "suite": "state-statute-retrieval",
+      "path": "/api/v1/statutes/retrieve",
+      "auth": "main",
+      "body": {
+        "query": "S.C. Code Ann. § 10-7-80"
+      }
+    },
+    {
+      "id": "STATE-ST-120",
+      "suite": "state-statute-retrieval",
+      "path": "/api/v1/statutes/retrieve",
+      "auth": "main",
+      "body": {
+        "query": "S.C. Code Ann. § 11-1-10"
+      }
+    },
+    {
+      "id": "STATE-ST-121",
+      "suite": "state-statute-retrieval",
+      "path": "/api/v1/statutes/retrieve",
+      "auth": "main",
+      "body": {
+        "query": "S.D. Codified Laws § 10-1-32"
+      }
+    },
+    {
+      "id": "STATE-ST-122",
+      "suite": "state-statute-retrieval",
+      "path": "/api/v1/statutes/retrieve",
+      "auth": "main",
+      "body": {
+        "query": "S.D. Codified Laws § 10-12-13"
+      }
+    },
+    {
+      "id": "STATE-ST-123",
+      "suite": "state-statute-retrieval",
+      "path": "/api/v1/statutes/retrieve",
+      "auth": "main",
+      "body": {
+        "query": "S.D. Codified Laws 10-11-2"
+      }
+    },
+    {
+      "id": "STATE-ST-124",
+      "suite": "state-statute-retrieval",
+      "path": "/api/v1/statutes/retrieve",
+      "auth": "main",
+      "body": {
+        "query": "Tenn. Code Ann. § 10-1-110"
+      }
+    },
+    {
+      "id": "STATE-ST-125",
+      "suite": "state-statute-retrieval",
+      "path": "/api/v1/statutes/retrieve",
+      "auth": "main",
+      "body": {
+        "query": "Tenn. Code Ann. § 11-10-105"
+      }
+    },
+    {
+      "id": "STATE-ST-126",
+      "suite": "state-statute-retrieval",
+      "path": "/api/v1/statutes/retrieve",
+      "auth": "main",
+      "body": {
+        "query": "Tenn. Code Ann. § 1-1-101"
+      }
+    },
+    {
+      "id": "STATE-ST-127",
+      "suite": "state-statute-retrieval",
+      "path": "/api/v1/statutes/retrieve",
+      "auth": "main",
+      "body": {
+        "query": "Tex. Agric. Code § 103.011"
+      }
+    },
+    {
+      "id": "STATE-ST-128",
+      "suite": "state-statute-retrieval",
+      "path": "/api/v1/statutes/retrieve",
+      "auth": "main",
+      "body": {
+        "query": "Tex. Agric. Code sec. 102.167"
+      }
+    },
+    {
+      "id": "STATE-ST-129",
+      "suite": "state-statute-retrieval",
+      "path": "/api/v1/statutes/retrieve",
+      "auth": "main",
+      "body": {
+        "query": "Tex. Agric. Code § 103.003"
+      }
+    },
+    {
+      "id": "STATE-ST-130",
+      "suite": "state-statute-retrieval",
+      "path": "/api/v1/statutes/retrieve",
+      "auth": "main",
+      "body": {
+        "query": "Utah Code Ann. § 10-1-305"
+      }
+    },
+    {
+      "id": "STATE-ST-131",
+      "suite": "state-statute-retrieval",
+      "path": "/api/v1/statutes/retrieve",
+      "auth": "main",
+      "body": {
+        "query": "Utah Code Ann. § 10-1-406"
+      }
+    },
+    {
+      "id": "STATE-ST-132",
+      "suite": "state-statute-retrieval",
+      "path": "/api/v1/statutes/retrieve",
+      "auth": "main",
+      "body": {
+        "query": "Utah Code Ann. § 10-20-608"
+      }
+    },
+    {
+      "id": "STATE-ST-133",
+      "suite": "state-statute-retrieval",
+      "path": "/api/v1/statutes/retrieve",
+      "auth": "main",
+      "body": {
+        "query": "Vt.  Stat.  Ann.  tit.  10,  §  1265"
+      }
+    },
+    {
+      "id": "STATE-ST-134",
+      "suite": "state-statute-retrieval",
+      "path": "/api/v1/statutes/retrieve",
+      "auth": "main",
+      "body": {
+        "query": "Vt. Stat. Ann. tit. 10, § 1323"
+      }
+    },
+    {
+      "id": "STATE-ST-135",
+      "suite": "state-statute-retrieval",
+      "path": "/api/v1/statutes/retrieve",
+      "auth": "main",
+      "body": {
+        "query": "Vt. Stat. Ann. tit. 10, § 128"
+      }
+    },
+    {
+      "id": "STATE-ST-136",
+      "suite": "state-statute-retrieval",
+      "path": "/api/v1/statutes/retrieve",
+      "auth": "main",
+      "body": {
+        "query": "Va. Code Ann. § 10.1-1130"
+      }
+    },
+    {
+      "id": "STATE-ST-137",
+      "suite": "state-statute-retrieval",
+      "path": "/api/v1/statutes/retrieve",
+      "auth": "main",
+      "body": {
+        "query": "Va. Code Ann. § 10.1-1015"
+      }
+    },
+    {
+      "id": "STATE-ST-138",
+      "suite": "state-statute-retrieval",
+      "path": "/api/v1/statutes/retrieve",
+      "auth": "main",
+      "body": {
+        "query": "See Va. Code Ann. § 10.1-106."
+      }
+    },
+    {
+      "id": "STATE-ST-139",
+      "suite": "state-statute-retrieval",
+      "path": "/api/v1/statutes/retrieve",
+      "auth": "main",
+      "body": {
+        "query": "Wash. Rev. Code § 10.19.090"
+      }
+    },
+    {
+      "id": "STATE-ST-140",
+      "suite": "state-statute-retrieval",
+      "path": "/api/v1/statutes/retrieve",
+      "auth": "main",
+      "body": {
+        "query": "Wash. Rev. Code § 10.110.030"
+      }
+    },
+    {
+      "id": "STATE-ST-141",
+      "suite": "state-statute-retrieval",
+      "path": "/api/v1/statutes/retrieve",
+      "auth": "main",
+      "body": {
+        "query": "Wash. Rev. Code § 10.01.170"
+      }
+    },
+    {
+      "id": "STATE-ST-142",
+      "suite": "state-statute-retrieval",
+      "path": "/api/v1/statutes/retrieve",
+      "auth": "main",
+      "body": {
+        "query": "W. Va. Code § 10-1-3a"
+      }
+    },
+    {
+      "id": "STATE-ST-143",
+      "suite": "state-statute-retrieval",
+      "path": "/api/v1/statutes/retrieve",
+      "auth": "main",
+      "body": {
+        "query": "W. VA. CODE § 11-10-28"
+      }
+    },
+    {
+      "id": "STATE-ST-144",
+      "suite": "state-statute-retrieval",
+      "path": "/api/v1/statutes/retrieve",
+      "auth": "main",
+      "body": {
+        "query": "W. Va. Code § 1-1-1"
+      }
+    },
+    {
+      "id": "STATE-ST-145",
+      "suite": "state-statute-retrieval",
+      "path": "/api/v1/statutes/retrieve",
+      "auth": "main",
+      "body": {
+        "query": "Wis. Stat. § 10.03"
+      }
+    },
+    {
+      "id": "STATE-ST-146",
+      "suite": "state-statute-retrieval",
+      "path": "/api/v1/statutes/retrieve",
+      "auth": "main",
+      "body": {
+        "query": "Wis. Stat. § 100.12"
+      }
+    },
+    {
+      "id": "STATE-ST-147",
+      "suite": "state-statute-retrieval",
+      "path": "/api/v1/statutes/retrieve",
+      "auth": "main",
+      "body": {
+        "query": "Wis. Stat. § 101.1206"
+      }
+    },
+    {
+      "id": "STATE-ST-148",
+      "suite": "state-statute-retrieval",
+      "path": "/api/v1/statutes/retrieve",
+      "auth": "main",
+      "body": {
+        "query": "Wyo Stat Ann § 11-12-103"
+      }
+    },
+    {
+      "id": "STATE-ST-149",
+      "suite": "state-statute-retrieval",
+      "path": "/api/v1/statutes/retrieve",
+      "auth": "main",
+      "body": {
+        "query": "Wyo. Stat. Ann. § 1-1-101"
+      }
+    },
+    {
+      "id": "STATE-ST-150",
+      "suite": "state-statute-retrieval",
+      "path": "/api/v1/statutes/retrieve",
+      "auth": "main",
+      "body": {
+        "query": "Wyo. Stat. Ann. § 10-7-103"
+      }
+    },
+    {
+      "id": "CFR-001",
+      "suite": "cfr-retrieval",
+      "path": "/api/v1/statutes/retrieve",
+      "auth": "main",
+      "body": {
+        "query": "24 C.F.R. § 291.400"
+      }
+    },
+    {
+      "id": "CFR-002",
+      "suite": "cfr-retrieval",
+      "path": "/api/v1/statutes/retrieve",
+      "auth": "main",
+      "body": {
+        "query": "27 C.F.R. § 19.486"
+      }
+    },
+    {
+      "id": "CFR-003",
+      "suite": "cfr-retrieval",
+      "path": "/api/v1/statutes/retrieve",
+      "auth": "main",
+      "body": {
+        "query": "19 c.f.r. § 4.12"
+      }
+    },
+    {
+      "id": "CFR-004",
+      "suite": "cfr-retrieval",
+      "path": "/api/v1/statutes/retrieve",
+      "auth": "main",
+      "body": {
+        "query": "25 C.F.R. § 720.150"
+      }
+    },
+    {
+      "id": "CFR-005",
+      "suite": "cfr-retrieval",
+      "path": "/api/v1/statutes/retrieve",
+      "auth": "main",
+      "body": {
+        "query": "20 C.F.R. § 10.103"
+      }
+    },
+    {
+      "id": "CFR-006",
+      "suite": "cfr-retrieval",
+      "path": "/api/v1/statutes/retrieve",
+      "auth": "main",
+      "body": {
+        "query": "10 C.F.R. § 1.28"
+      }
+    },
+    {
+      "id": "CFR-007",
+      "suite": "cfr-retrieval",
+      "path": "/api/v1/statutes/retrieve",
+      "auth": "main",
+      "body": {
+        "query": "47 C.F.R. § 0.181"
+      }
+    },
+    {
+      "id": "CFR-008",
+      "suite": "cfr-retrieval",
+      "path": "/api/v1/statutes/retrieve",
+      "auth": "main",
+      "body": {
+        "query": "45 C.F.R. 3.42"
+      }
+    },
+    {
+      "id": "CFR-009",
+      "suite": "cfr-retrieval",
+      "path": "/api/v1/statutes/retrieve",
+      "auth": "main",
+      "body": {
+        "query": "5 C.F.R. § 4.2"
+      }
+    },
+    {
+      "id": "CFR-010",
+      "suite": "cfr-retrieval",
+      "path": "/api/v1/statutes/retrieve",
+      "auth": "main",
+      "body": {
+        "query": "31 C.F.R. § 0.203"
+      }
+    },
+    {
+      "id": "CFR-011",
+      "suite": "cfr-retrieval",
+      "path": "/api/v1/statutes/retrieve",
+      "auth": "main",
+      "body": {
+        "query": "40 C.F.R. § 1.21"
+      }
+    },
+    {
+      "id": "CFR-012",
+      "suite": "cfr-retrieval",
+      "path": "/api/v1/statutes/retrieve",
+      "auth": "main",
+      "body": {
+        "query": "15 C.F.R. § 4.1"
+      }
+    },
+    {
+      "id": "CFR-013",
+      "suite": "cfr-retrieval",
+      "path": "/api/v1/statutes/retrieve",
+      "auth": "main",
+      "body": {
+        "query": "21 C.F.R. sec. 1.1102"
+      }
+    },
+    {
+      "id": "CFR-014",
+      "suite": "cfr-retrieval",
+      "path": "/api/v1/statutes/retrieve",
+      "auth": "main",
+      "body": {
+        "query": "7 C.F.R. § 1.112"
+      }
+    },
+    {
+      "id": "CFR-015",
+      "suite": "cfr-retrieval",
+      "path": "/api/v1/statutes/retrieve",
+      "auth": "main",
+      "body": {
+        "query": "48 C.F.R. § 1.106"
+      }
+    },
+    {
+      "id": "CFR-016",
+      "suite": "cfr-retrieval",
+      "path": "/api/v1/statutes/retrieve",
+      "auth": "main",
+      "body": {
+        "query": "8 C.F.R. § 3.102"
+      }
+    },
+    {
+      "id": "CFR-017",
+      "suite": "cfr-retrieval",
+      "path": "/api/v1/statutes/retrieve",
+      "auth": "main",
+      "body": {
+        "query": "42 C.F.R. § 2.21"
+      }
+    },
+    {
+      "id": "CFR-018",
+      "suite": "cfr-retrieval",
+      "path": "/api/v1/statutes/retrieve",
+      "auth": "main",
+      "body": {
+        "query": "1  C.F.R.  §  1.1"
+      }
+    },
+    {
+      "id": "CFR-019",
+      "suite": "cfr-retrieval",
+      "path": "/api/v1/statutes/retrieve",
+      "auth": "main",
+      "body": {
+        "query": "49 C.F.R. § 1.2"
+      }
+    },
+    {
+      "id": "CFR-020",
+      "suite": "cfr-retrieval",
+      "path": "/api/v1/statutes/retrieve",
+      "auth": "main",
+      "body": {
+        "query": "50 C.F.R. § 10.21"
+      }
+    },
+    {
+      "id": "CFR-021",
+      "suite": "cfr-retrieval",
+      "path": "/api/v1/statutes/retrieve",
+      "auth": "main",
+      "body": {
+        "query": "28 C.F.R. § 0.93"
+      }
+    },
+    {
+      "id": "CFR-022",
+      "suite": "cfr-retrieval",
+      "path": "/api/v1/statutes/retrieve",
+      "auth": "main",
+      "body": {
+        "query": "34 C.F.R. § 4.1"
+      }
+    },
+    {
+      "id": "CFR-023",
+      "suite": "cfr-retrieval",
+      "path": "/api/v1/statutes/retrieve",
+      "auth": "main",
+      "body": {
+        "query": "See 12 C.F.R. § 1.110."
+      }
+    },
+    {
+      "id": "CFR-024",
+      "suite": "cfr-retrieval",
+      "path": "/api/v1/statutes/retrieve",
+      "auth": "main",
+      "body": {
+        "query": "17 C.F.R. § 1.19"
+      }
+    },
+    {
+      "id": "CFR-025",
+      "suite": "cfr-retrieval",
+      "path": "/api/v1/statutes/retrieve",
+      "auth": "main",
+      "body": {
+        "query": "38 C.F.R. § 1.11"
+      }
+    },
+    {
+      "id": "CFR-026",
+      "suite": "cfr-retrieval",
+      "path": "/api/v1/statutes/retrieve",
+      "auth": "main",
+      "body": {
+        "query": "14 C.F.R. § 21.603"
+      }
+    },
+    {
+      "id": "CFR-027",
+      "suite": "cfr-retrieval",
+      "path": "/api/v1/statutes/retrieve",
+      "auth": "main",
+      "body": {
+        "query": "30 C.F.R. § 5.10"
+      }
+    },
+    {
+      "id": "CFR-028",
+      "suite": "cfr-retrieval",
+      "path": "/api/v1/statutes/retrieve",
+      "auth": "main",
+      "body": {
+        "query": "16 CFR § 0.17"
+      }
+    },
+    {
+      "id": "CFR-029",
+      "suite": "cfr-retrieval",
+      "path": "/api/v1/statutes/retrieve",
+      "auth": "main",
+      "body": {
+        "query": "29 C.F.R. § 1926.203"
+      }
+    },
+    {
+      "id": "CFR-030",
+      "suite": "cfr-retrieval",
+      "path": "/api/v1/statutes/retrieve",
+      "auth": "main",
+      "body": {
+        "query": "36 C.F.R. § 223.232"
+      }
+    },
+    {
+      "id": "CFR-031",
+      "suite": "cfr-retrieval",
+      "path": "/api/v1/statutes/retrieve",
+      "auth": "main",
+      "body": {
+        "query": "32 C.F.R. § 505.14"
+      }
+    },
+    {
+      "id": "CFR-032",
+      "suite": "cfr-retrieval",
+      "path": "/api/v1/statutes/retrieve",
+      "auth": "main",
+      "body": {
+        "query": "18 C.F.R. § 1.101"
+      }
+    },
+    {
+      "id": "CFR-033",
+      "suite": "cfr-retrieval",
+      "path": "/api/v1/statutes/retrieve",
+      "auth": "main",
+      "body": {
+        "query": "24 CFR § 904.109"
+      }
+    },
+    {
+      "id": "CFR-034",
+      "suite": "cfr-retrieval",
+      "path": "/api/v1/statutes/retrieve",
+      "auth": "main",
+      "body": {
+        "query": "27 C.F.R. § 9.214"
+      }
+    },
+    {
+      "id": "CFR-035",
+      "suite": "cfr-retrieval",
+      "path": "/api/v1/statutes/retrieve",
+      "auth": "main",
+      "body": {
+        "query": "19 C.F.R. § 0.2"
+      }
+    },
+    {
+      "id": "CFR-036",
+      "suite": "cfr-retrieval",
+      "path": "/api/v1/statutes/retrieve",
+      "auth": "main",
+      "body": {
+        "query": "25 C.F.R. § 292.20"
+      }
+    },
+    {
+      "id": "CFR-037",
+      "suite": "cfr-retrieval",
+      "path": "/api/v1/statutes/retrieve",
+      "auth": "main",
+      "body": {
+        "query": "20 C.F.R. § 1.4"
+      }
+    },
+    {
+      "id": "CFR-038",
+      "suite": "cfr-retrieval",
+      "path": "/api/v1/statutes/retrieve",
+      "auth": "main",
+      "body": {
+        "query": "10 c.f.r. § 1.19"
+      }
+    },
+    {
+      "id": "CFR-039",
+      "suite": "cfr-retrieval",
+      "path": "/api/v1/statutes/retrieve",
+      "auth": "main",
+      "body": {
+        "query": "47 C.F.R. § 0.131"
+      }
+    },
+    {
+      "id": "CFR-040",
+      "suite": "cfr-retrieval",
+      "path": "/api/v1/statutes/retrieve",
+      "auth": "main",
+      "body": {
+        "query": "45 C.F.R. § 3.41"
+      }
+    },
+    {
+      "id": "CFR-041",
+      "suite": "cfr-retrieval",
+      "path": "/api/v1/statutes/retrieve",
+      "auth": "main",
+      "body": {
+        "query": "5 C.F.R. § 2.2"
+      }
+    },
+    {
+      "id": "CFR-042",
+      "suite": "cfr-retrieval",
+      "path": "/api/v1/statutes/retrieve",
+      "auth": "main",
+      "body": {
+        "query": "31 C.F.R. § 0.209"
+      }
+    },
+    {
+      "id": "CFR-043",
+      "suite": "cfr-retrieval",
+      "path": "/api/v1/statutes/retrieve",
+      "auth": "main",
+      "body": {
+        "query": "40 C.F.R. 86.1605"
+      }
+    },
+    {
+      "id": "CFR-044",
+      "suite": "cfr-retrieval",
+      "path": "/api/v1/statutes/retrieve",
+      "auth": "main",
+      "body": {
+        "query": "15 C.F.R. § 2.3"
+      }
+    },
+    {
+      "id": "CFR-045",
+      "suite": "cfr-retrieval",
+      "path": "/api/v1/statutes/retrieve",
+      "auth": "main",
+      "body": {
+        "query": "21 C.F.R. § 1.1109"
+      }
+    },
+    {
+      "id": "CFR-046",
+      "suite": "cfr-retrieval",
+      "path": "/api/v1/statutes/retrieve",
+      "auth": "main",
+      "body": {
+        "query": "7 C.F.R. § 1.10"
+      }
+    },
+    {
+      "id": "CFR-047",
+      "suite": "cfr-retrieval",
+      "path": "/api/v1/statutes/retrieve",
+      "auth": "main",
+      "body": {
+        "query": "48 C.F.R. § 1.103"
+      }
+    },
+    {
+      "id": "CFR-048",
+      "suite": "cfr-retrieval",
+      "path": "/api/v1/statutes/retrieve",
+      "auth": "main",
+      "body": {
+        "query": "8 C.F.R. sec. 3.106"
+      }
+    },
+    {
+      "id": "CFR-049",
+      "suite": "cfr-retrieval",
+      "path": "/api/v1/statutes/retrieve",
+      "auth": "main",
+      "body": {
+        "query": "42 C.F.R. § 2.2"
+      }
+    },
+    {
+      "id": "CFR-050",
+      "suite": "cfr-retrieval",
+      "path": "/api/v1/statutes/retrieve",
+      "auth": "main",
+      "body": {
+        "query": "1 C.F.R. § 2.2"
+      }
+    },
+    {
+      "id": "CFR-051",
+      "suite": "cfr-retrieval",
+      "path": "/api/v1/statutes/retrieve",
+      "auth": "main",
+      "body": {
+        "query": "49 C.F.R. § 1.26"
+      }
+    },
+    {
+      "id": "CFR-052",
+      "suite": "cfr-retrieval",
+      "path": "/api/v1/statutes/retrieve",
+      "auth": "main",
+      "body": {
+        "query": "50 C.F.R. § 622.491"
+      }
+    },
+    {
+      "id": "CFR-053",
+      "suite": "cfr-retrieval",
+      "path": "/api/v1/statutes/retrieve",
+      "auth": "main",
+      "body": {
+        "query": "28  C.F.R.  §  16.33"
+      }
+    },
+    {
+      "id": "CFR-054",
+      "suite": "cfr-retrieval",
+      "path": "/api/v1/statutes/retrieve",
+      "auth": "main",
+      "body": {
+        "query": "34 C.F.R. § 5.20"
+      }
+    },
+    {
+      "id": "CFR-055",
+      "suite": "cfr-retrieval",
+      "path": "/api/v1/statutes/retrieve",
+      "auth": "main",
+      "body": {
+        "query": "12 C.F.R. § 564.6"
+      }
+    },
+    {
+      "id": "CFR-056",
+      "suite": "cfr-retrieval",
+      "path": "/api/v1/statutes/retrieve",
+      "auth": "main",
+      "body": {
+        "query": "17 C.F.R. § 1.18"
+      }
+    },
+    {
+      "id": "CFR-057",
+      "suite": "cfr-retrieval",
+      "path": "/api/v1/statutes/retrieve",
+      "auth": "main",
+      "body": {
+        "query": "38 C.F.R. § 0.605"
+      }
+    },
+    {
+      "id": "CFR-058",
+      "suite": "cfr-retrieval",
+      "path": "/api/v1/statutes/retrieve",
+      "auth": "main",
+      "body": {
+        "query": "See 14 C.F.R. § 21.127."
+      }
+    },
+    {
+      "id": "CFR-059",
+      "suite": "cfr-retrieval",
+      "path": "/api/v1/statutes/retrieve",
+      "auth": "main",
+      "body": {
+        "query": "30 C.F.R. § 6.30"
+      }
+    },
+    {
+      "id": "CFR-060",
+      "suite": "cfr-retrieval",
+      "path": "/api/v1/statutes/retrieve",
+      "auth": "main",
+      "body": {
+        "query": "16 C.F.R. § 0.19"
+      }
+    },
+    {
+      "id": "CFR-061",
+      "suite": "cfr-retrieval",
+      "path": "/api/v1/statutes/retrieve",
+      "auth": "main",
+      "body": {
+        "query": "29 C.F.R. § 1926.202"
+      }
+    },
+    {
+      "id": "CFR-062",
+      "suite": "cfr-retrieval",
+      "path": "/api/v1/statutes/retrieve",
+      "auth": "main",
+      "body": {
+        "query": "32 C.F.R. § 505.10"
+      }
+    },
+    {
+      "id": "CFR-063",
+      "suite": "cfr-retrieval",
+      "path": "/api/v1/statutes/retrieve",
+      "auth": "main",
+      "body": {
+        "query": "24 CFR § 1000.104"
+      }
+    },
+    {
+      "id": "CFR-064",
+      "suite": "cfr-retrieval",
+      "path": "/api/v1/statutes/retrieve",
+      "auth": "main",
+      "body": {
+        "query": "27 C.F.R. § 28.227"
+      }
+    },
+    {
+      "id": "CFR-065",
+      "suite": "cfr-retrieval",
+      "path": "/api/v1/statutes/retrieve",
+      "auth": "main",
+      "body": {
+        "query": "19 C.F.R. § 0.1"
+      }
+    },
+    {
+      "id": "CFR-066",
+      "suite": "cfr-retrieval",
+      "path": "/api/v1/statutes/retrieve",
+      "auth": "main",
+      "body": {
+        "query": "25 C.F.R. § 11.1105"
+      }
+    },
+    {
+      "id": "CFR-067",
+      "suite": "cfr-retrieval",
+      "path": "/api/v1/statutes/retrieve",
+      "auth": "main",
+      "body": {
+        "query": "20 C.F.R. § 1.6"
+      }
+    },
+    {
+      "id": "CFR-068",
+      "suite": "cfr-retrieval",
+      "path": "/api/v1/statutes/retrieve",
+      "auth": "main",
+      "body": {
+        "query": "10 CFR § 1.25"
+      }
+    },
+    {
+      "id": "CFR-069",
+      "suite": "cfr-retrieval",
+      "path": "/api/v1/statutes/retrieve",
+      "auth": "main",
+      "body": {
+        "query": "47 C.F.R. § 0.13"
+      }
+    },
+    {
+      "id": "CFR-070",
+      "suite": "cfr-retrieval",
+      "path": "/api/v1/statutes/retrieve",
+      "auth": "main",
+      "body": {
+        "query": "45 C.F.R. § 2.1"
+      }
+    },
+    {
+      "id": "CFR-071",
+      "suite": "cfr-retrieval",
+      "path": "/api/v1/statutes/retrieve",
+      "auth": "main",
+      "body": {
+        "query": "5 C.F.R. § 1.3"
+      }
+    },
+    {
+      "id": "CFR-072",
+      "suite": "cfr-retrieval",
+      "path": "/api/v1/statutes/retrieve",
+      "auth": "main",
+      "body": {
+        "query": "31 C.F.R. § 0.204"
+      }
+    },
+    {
+      "id": "CFR-073",
+      "suite": "cfr-retrieval",
+      "path": "/api/v1/statutes/retrieve",
+      "auth": "main",
+      "body": {
+        "query": "40 c.f.r. § 1.3"
+      }
+    },
+    {
+      "id": "CFR-074",
+      "suite": "cfr-retrieval",
+      "path": "/api/v1/statutes/retrieve",
+      "auth": "main",
+      "body": {
+        "query": "15 C.F.R. § 2.1"
+      }
+    },
+    {
+      "id": "CFR-075",
+      "suite": "cfr-retrieval",
+      "path": "/api/v1/statutes/retrieve",
+      "auth": "main",
+      "body": {
+        "query": "21 C.F.R. § 1.1110"
+      }
+    },
+    {
+      "id": "CFR-076",
+      "suite": "cfr-retrieval",
+      "path": "/api/v1/statutes/retrieve",
+      "auth": "main",
+      "body": {
+        "query": "7 C.F.R. § 1.1"
+      }
+    },
+    {
+      "id": "CFR-077",
+      "suite": "cfr-retrieval",
+      "path": "/api/v1/statutes/retrieve",
+      "auth": "main",
+      "body": {
+        "query": "48 C.F.R. § 1.102"
+      }
+    },
+    {
+      "id": "CFR-078",
+      "suite": "cfr-retrieval",
+      "path": "/api/v1/statutes/retrieve",
+      "auth": "main",
+      "body": {
+        "query": "8 C.F.R. 1.3"
+      }
+    },
+    {
+      "id": "CFR-079",
+      "suite": "cfr-retrieval",
+      "path": "/api/v1/statutes/retrieve",
+      "auth": "main",
+      "body": {
+        "query": "42 C.F.R. § 2.13"
+      }
+    },
+    {
+      "id": "CFR-080",
+      "suite": "cfr-retrieval",
+      "path": "/api/v1/statutes/retrieve",
+      "auth": "main",
+      "body": {
+        "query": "1 C.F.R. § 5.4"
+      }
+    },
+    {
+      "id": "RULE-001",
+      "suite": "court-rule-retrieval",
+      "path": "/api/v1/statutes/retrieve",
+      "auth": "main",
+      "body": {
+        "query": "See Fed. R. App. P. 12."
+      }
+    },
+    {
+      "id": "RULE-002",
+      "suite": "court-rule-retrieval",
+      "path": "/api/v1/statutes/retrieve",
+      "auth": "main",
+      "body": {
+        "query": "Fed. R. Bankr. P. 9014"
+      }
+    },
+    {
+      "id": "RULE-003",
+      "suite": "court-rule-retrieval",
+      "path": "/api/v1/statutes/retrieve",
+      "auth": "main",
+      "body": {
+        "query": "Fed. R. Civ. P. 16"
+      }
+    },
+    {
+      "id": "RULE-004",
+      "suite": "court-rule-retrieval",
+      "path": "/api/v1/statutes/retrieve",
+      "auth": "main",
+      "body": {
+        "query": "Fed. R. Evid. 408"
+      }
+    },
+    {
+      "id": "RULE-005",
+      "suite": "court-rule-retrieval",
+      "path": "/api/v1/statutes/retrieve",
+      "auth": "main",
+      "body": {
+        "query": "Fed. R. Crim. P. 17"
+      }
+    },
+    {
+      "id": "RULE-006",
+      "suite": "court-rule-retrieval",
+      "path": "/api/v1/statutes/retrieve",
+      "auth": "main",
+      "body": {
+        "query": "Fed. R. App. P. 22"
+      }
+    },
+    {
+      "id": "RULE-007",
+      "suite": "court-rule-retrieval",
+      "path": "/api/v1/statutes/retrieve",
+      "auth": "main",
+      "body": {
+        "query": "Fed.  R.  Bankr.  P.  2018"
+      }
+    },
+    {
+      "id": "RULE-008",
+      "suite": "court-rule-retrieval",
+      "path": "/api/v1/statutes/retrieve",
+      "auth": "main",
+      "body": {
+        "query": "Fed. R. Civ. P. 79"
+      }
+    },
+    {
+      "id": "RULE-009",
+      "suite": "court-rule-retrieval",
+      "path": "/api/v1/statutes/retrieve",
+      "auth": "main",
+      "body": {
+        "query": "Fed. R. Evid. 902"
+      }
+    },
+    {
+      "id": "RULE-010",
+      "suite": "court-rule-retrieval",
+      "path": "/api/v1/statutes/retrieve",
+      "auth": "main",
+      "body": {
+        "query": "Fed. R. Crim. P. 20"
+      }
+    },
+    {
+      "id": "RULE-011",
+      "suite": "court-rule-retrieval",
+      "path": "/api/v1/statutes/retrieve",
+      "auth": "main",
+      "body": {
+        "query": "Fed. R. App. P. 17"
+      }
+    },
+    {
+      "id": "RULE-012",
+      "suite": "court-rule-retrieval",
+      "path": "/api/v1/statutes/retrieve",
+      "auth": "main",
+      "body": {
+        "query": "Fed. R. Bankr. P. 5009"
+      }
+    },
+    {
+      "id": "RULE-013",
+      "suite": "court-rule-retrieval",
+      "path": "/api/v1/statutes/retrieve",
+      "auth": "main",
+      "body": {
+        "query": "See Fed. R. Civ. P. 39."
+      }
+    },
+    {
+      "id": "RULE-014",
+      "suite": "court-rule-retrieval",
+      "path": "/api/v1/statutes/retrieve",
+      "auth": "main",
+      "body": {
+        "query": "Fed. R. Evid. 901"
+      }
+    },
+    {
+      "id": "RULE-015",
+      "suite": "court-rule-retrieval",
+      "path": "/api/v1/statutes/retrieve",
+      "auth": "main",
+      "body": {
+        "query": "Fed. R. Crim. P. 1"
+      }
+    },
+    {
+      "id": "RULE-016",
+      "suite": "court-rule-retrieval",
+      "path": "/api/v1/statutes/retrieve",
+      "auth": "main",
+      "body": {
+        "query": "Fed. R. App. P. 21"
+      }
+    },
+    {
+      "id": "RULE-017",
+      "suite": "court-rule-retrieval",
+      "path": "/api/v1/statutes/retrieve",
+      "auth": "main",
+      "body": {
+        "query": "Fed. R. Bankr. P. 7016"
+      }
+    },
+    {
+      "id": "RULE-018",
+      "suite": "court-rule-retrieval",
+      "path": "/api/v1/statutes/retrieve",
+      "auth": "main",
+      "body": {
+        "query": "Fed. R. Civ. P. 87"
+      }
+    },
+    {
+      "id": "RULE-019",
+      "suite": "court-rule-retrieval",
+      "path": "/api/v1/statutes/retrieve",
+      "auth": "main",
+      "body": {
+        "query": "FED. R. EVID. 413"
+      }
+    },
+    {
+      "id": "RULE-020",
+      "suite": "court-rule-retrieval",
+      "path": "/api/v1/statutes/retrieve",
+      "auth": "main",
+      "body": {
+        "query": "Fed. R. Crim. P. 16.1"
+      }
+    },
+    {
+      "id": "RULE-021",
+      "suite": "court-rule-retrieval",
+      "path": "/api/v1/statutes/retrieve",
+      "auth": "main",
+      "body": {
+        "query": "Fed. R. App. P. 28"
+      }
+    },
+    {
+      "id": "RULE-022",
+      "suite": "court-rule-retrieval",
+      "path": "/api/v1/statutes/retrieve",
+      "auth": "main",
+      "body": {
+        "query": "Fed. R. Bankr. P. 1017"
+      }
+    },
+    {
+      "id": "RULE-023",
+      "suite": "court-rule-retrieval",
+      "path": "/api/v1/statutes/retrieve",
+      "auth": "main",
+      "body": {
+        "query": "Fed. R. Civ. P. 44.1"
+      }
+    },
+    {
+      "id": "RULE-024",
+      "suite": "court-rule-retrieval",
+      "path": "/api/v1/statutes/retrieve",
+      "auth": "main",
+      "body": {
+        "query": "Fed. R. Evid. 807"
+      }
+    },
+    {
+      "id": "RULE-025",
+      "suite": "court-rule-retrieval",
+      "path": "/api/v1/statutes/retrieve",
+      "auth": "main",
+      "body": {
+        "query": "Fed R Crim P 9"
+      }
+    },
+    {
+      "id": "RULE-026",
+      "suite": "court-rule-retrieval",
+      "path": "/api/v1/statutes/retrieve",
+      "auth": "main",
+      "body": {
+        "query": "Fed. R. App. P. 15"
+      }
+    },
+    {
+      "id": "RULE-027",
+      "suite": "court-rule-retrieval",
+      "path": "/api/v1/statutes/retrieve",
+      "auth": "main",
+      "body": {
+        "query": "Fed. R. Bankr. P. 8020"
+      }
+    },
+    {
+      "id": "RULE-028",
+      "suite": "court-rule-retrieval",
+      "path": "/api/v1/statutes/retrieve",
+      "auth": "main",
+      "body": {
+        "query": "Fed. R. Civ. P. 41"
+      }
+    },
+    {
+      "id": "RULE-029",
+      "suite": "court-rule-retrieval",
+      "path": "/api/v1/statutes/retrieve",
+      "auth": "main",
+      "body": {
+        "query": "Fed. R. Evid. 1004"
+      }
+    },
+    {
+      "id": "RULE-030",
+      "suite": "court-rule-retrieval",
+      "path": "/api/v1/statutes/retrieve",
+      "auth": "main",
+      "body": {
+        "query": "Fed. R. Crim. P. 57"
+      }
+    },
+    {
+      "id": "RULE-031",
+      "suite": "court-rule-retrieval",
+      "path": "/api/v1/statutes/retrieve",
+      "auth": "main",
+      "body": {
+        "query": "fed. r. app. p. 9"
+      }
+    },
+    {
+      "id": "RULE-032",
+      "suite": "court-rule-retrieval",
+      "path": "/api/v1/statutes/retrieve",
+      "auth": "main",
+      "body": {
+        "query": "See Fed. R. Bankr. P. 8002."
+      }
+    },
+    {
+      "id": "RULE-033",
+      "suite": "court-rule-retrieval",
+      "path": "/api/v1/statutes/retrieve",
+      "auth": "main",
+      "body": {
+        "query": "Fed. R. Civ. P. 5.1"
+      }
+    },
+    {
+      "id": "RULE-034",
+      "suite": "court-rule-retrieval",
+      "path": "/api/v1/statutes/retrieve",
+      "auth": "main",
+      "body": {
+        "query": "Fed. R. Evid. 502"
+      }
+    },
+    {
+      "id": "RULE-035",
+      "suite": "court-rule-retrieval",
+      "path": "/api/v1/statutes/retrieve",
+      "auth": "main",
+      "body": {
+        "query": "Fed. R. Crim. P. 43"
+      }
+    },
+    {
+      "id": "RULE-036",
+      "suite": "court-rule-retrieval",
+      "path": "/api/v1/statutes/retrieve",
+      "auth": "main",
+      "body": {
+        "query": "Pa.R.Civ.P. 2958.1"
+      }
+    },
+    {
+      "id": "RULE-037",
+      "suite": "court-rule-retrieval",
+      "path": "/api/v1/statutes/retrieve",
+      "auth": "main",
+      "body": {
+        "query": "Kan. Sup. Ct. R. 800"
+      }
+    },
+    {
+      "id": "RULE-038",
+      "suite": "court-rule-retrieval",
+      "path": "/api/v1/statutes/retrieve",
+      "auth": "main",
+      "body": {
+        "query": "Conn. Practice Book sec. 44-5"
+      }
+    },
+    {
+      "id": "RULE-039",
+      "suite": "court-rule-retrieval",
+      "path": "/api/v1/statutes/retrieve",
+      "auth": "main",
+      "body": {
+        "query": "N.Y. Ct. R. 210.17"
+      }
+    },
+    {
+      "id": "RULE-040",
+      "suite": "court-rule-retrieval",
+      "path": "/api/v1/statutes/retrieve",
+      "auth": "main",
+      "body": {
+        "query": "Tex. R. Civ. P. 503.3"
+      }
+    },
+    {
+      "id": "RULE-041",
+      "suite": "court-rule-retrieval",
+      "path": "/api/v1/statutes/retrieve",
+      "auth": "main",
+      "body": {
+        "query": "Ill. S. Ct. R. 321"
+      }
+    },
+    {
+      "id": "RULE-042",
+      "suite": "court-rule-retrieval",
+      "path": "/api/v1/statutes/retrieve",
+      "auth": "main",
+      "body": {
+        "query": "Neb. Ct. R. § 3-601"
+      }
+    },
+    {
+      "id": "RULE-043",
+      "suite": "court-rule-retrieval",
+      "path": "/api/v1/statutes/retrieve",
+      "auth": "main",
+      "body": {
+        "query": "Me.  R.  U.  Crim.  P.  29"
+      }
+    },
+    {
+      "id": "RULE-044",
+      "suite": "court-rule-retrieval",
+      "path": "/api/v1/statutes/retrieve",
+      "auth": "main",
+      "body": {
+        "query": "Va. Sup. Ct. R. 3A:14"
+      }
+    },
+    {
+      "id": "RULE-045",
+      "suite": "court-rule-retrieval",
+      "path": "/api/v1/statutes/retrieve",
+      "auth": "main",
+      "body": {
+        "query": "Fla. Prob. R. 5.201"
+      }
+    },
+    {
+      "id": "RULE-046",
+      "suite": "court-rule-retrieval",
+      "path": "/api/v1/statutes/retrieve",
+      "auth": "main",
+      "body": {
+        "query": "Cal. R. Ct. 8.900"
+      }
+    },
+    {
+      "id": "RULE-047",
+      "suite": "court-rule-retrieval",
+      "path": "/api/v1/statutes/retrieve",
+      "auth": "main",
+      "body": {
+        "query": "N.C. R. Evid. 702"
+      }
+    },
+    {
+      "id": "RULE-048",
+      "suite": "court-rule-retrieval",
+      "path": "/api/v1/statutes/retrieve",
+      "auth": "main",
+      "body": {
+        "query": "See Alaska R. Crim. P. 45."
+      }
+    },
+    {
+      "id": "RULE-049",
+      "suite": "court-rule-retrieval",
+      "path": "/api/v1/statutes/retrieve",
+      "auth": "main",
+      "body": {
+        "query": "Haw. R. Civ. P. 56"
+      }
+    },
+    {
+      "id": "RULE-050",
+      "suite": "court-rule-retrieval",
+      "path": "/api/v1/statutes/retrieve",
+      "auth": "main",
+      "body": {
+        "query": "Mont. R. Evid. 1005"
+      }
+    },
+    {
+      "id": "RULE-051",
+      "suite": "court-rule-retrieval",
+      "path": "/api/v1/statutes/retrieve",
+      "auth": "main",
+      "body": {
+        "query": "Minn. R. Civ. P. 67"
+      }
+    },
+    {
+      "id": "RULE-052",
+      "suite": "court-rule-retrieval",
+      "path": "/api/v1/statutes/retrieve",
+      "auth": "main",
+      "body": {
+        "query": "Pa.R.J.C.P. 232"
+      }
+    },
+    {
+      "id": "RULE-053",
+      "suite": "court-rule-retrieval",
+      "path": "/api/v1/statutes/retrieve",
+      "auth": "main",
+      "body": {
+        "query": "KAN. SUP. CT. R. 303"
+      }
+    },
+    {
+      "id": "RULE-054",
+      "suite": "court-rule-retrieval",
+      "path": "/api/v1/statutes/retrieve",
+      "auth": "main",
+      "body": {
+        "query": "Conn. Practice Book § 24-21"
+      }
+    },
+    {
+      "id": "RULE-055",
+      "suite": "court-rule-retrieval",
+      "path": "/api/v1/statutes/retrieve",
+      "auth": "main",
+      "body": {
+        "query": "N.Y. Ct. R. 202.16-a"
+      }
+    },
+    {
+      "id": "RULE-056",
+      "suite": "court-rule-retrieval",
+      "path": "/api/v1/statutes/retrieve",
+      "auth": "main",
+      "body": {
+        "query": "Tex. R. Evid. 901"
+      }
+    },
+    {
+      "id": "RULE-057",
+      "suite": "court-rule-retrieval",
+      "path": "/api/v1/statutes/retrieve",
+      "auth": "main",
+      "body": {
+        "query": "Ill. S. Ct. R. 324"
+      }
+    },
+    {
+      "id": "RULE-058",
+      "suite": "court-rule-retrieval",
+      "path": "/api/v1/statutes/retrieve",
+      "auth": "main",
+      "body": {
+        "query": "Neb Ct R § 6-2203"
+      }
+    },
+    {
+      "id": "RULE-059",
+      "suite": "court-rule-retrieval",
+      "path": "/api/v1/statutes/retrieve",
+      "auth": "main",
+      "body": {
+        "query": "Me. R. Evid. 503"
+      }
+    },
+    {
+      "id": "RULE-060",
+      "suite": "court-rule-retrieval",
+      "path": "/api/v1/statutes/retrieve",
+      "auth": "main",
+      "body": {
+        "query": "Va. Sup. Ct. R. 2:102"
+      }
+    },
+    {
+      "id": "RULE-061",
+      "suite": "court-rule-retrieval",
+      "path": "/api/v1/statutes/retrieve",
+      "auth": "main",
+      "body": {
+        "query": "Fla. Prob. R. 5.350"
+      }
+    },
+    {
+      "id": "RULE-062",
+      "suite": "court-rule-retrieval",
+      "path": "/api/v1/statutes/retrieve",
+      "auth": "main",
+      "body": {
+        "query": "Cal. R. Ct. 4.104"
+      }
+    },
+    {
+      "id": "RULE-063",
+      "suite": "court-rule-retrieval",
+      "path": "/api/v1/statutes/retrieve",
+      "auth": "main",
+      "body": {
+        "query": "n.c. r. civ. p. 70"
+      }
+    },
+    {
+      "id": "RULE-064",
+      "suite": "court-rule-retrieval",
+      "path": "/api/v1/statutes/retrieve",
+      "auth": "main",
+      "body": {
+        "query": "Alaska R. Civ. P. 50"
+      }
+    },
+    {
+      "id": "RULE-065",
+      "suite": "court-rule-retrieval",
+      "path": "/api/v1/statutes/retrieve",
+      "auth": "main",
+      "body": {
+        "query": "Haw. Fam. Ct. R. 35"
+      }
+    },
+    {
+      "id": "RULE-066",
+      "suite": "court-rule-retrieval",
+      "path": "/api/v1/statutes/retrieve",
+      "auth": "main",
+      "body": {
+        "query": "Mont. R. Civ. P. 34"
+      }
+    },
+    {
+      "id": "RULE-067",
+      "suite": "court-rule-retrieval",
+      "path": "/api/v1/statutes/retrieve",
+      "auth": "main",
+      "body": {
+        "query": "Minn. R. Evid. 1008"
+      }
+    },
+    {
+      "id": "RULE-068",
+      "suite": "court-rule-retrieval",
+      "path": "/api/v1/statutes/retrieve",
+      "auth": "main",
+      "body": {
+        "query": "See Pa.R.Civ.P. 3031.1."
+      }
+    },
+    {
+      "id": "RULE-069",
+      "suite": "court-rule-retrieval",
+      "path": "/api/v1/statutes/retrieve",
+      "auth": "main",
+      "body": {
+        "query": "Kan. Sup. Ct. R. 1.11"
+      }
+    },
+    {
+      "id": "RULE-070",
+      "suite": "court-rule-retrieval",
+      "path": "/api/v1/statutes/retrieve",
+      "auth": "main",
+      "body": {
+        "query": "Conn. Practice Book § 42-21"
+      }
+    },
+    {
+      "id": "TAX-001",
+      "suite": "tax-retrieval",
+      "path": "/api/v1/tax/retrieve",
+      "auth": "tax",
+      "body": {
+        "includeText": true,
+        "cite": "I.R.C. § 46"
+      }
+    },
+    {
+      "id": "TAX-002",
+      "suite": "tax-retrieval",
+      "path": "/api/v1/tax/retrieve",
+      "auth": "tax",
+      "body": {
+        "includeText": true,
+        "cite": "I.R.C. § 4980E"
+      }
+    },
+    {
+      "id": "TAX-003",
+      "suite": "tax-retrieval",
+      "path": "/api/v1/tax/retrieve",
+      "auth": "tax",
+      "body": {
+        "includeText": true,
+        "cite": "I.R.C. § 5705"
+      }
+    },
+    {
+      "id": "TAX-004",
+      "suite": "tax-retrieval",
+      "path": "/api/v1/tax/retrieve",
+      "auth": "tax",
+      "body": {
+        "includeText": true,
+        "cite": "I.R.C. § 4121"
+      }
+    },
+    {
+      "id": "TAX-005",
+      "suite": "tax-retrieval",
+      "path": "/api/v1/tax/retrieve",
+      "auth": "tax",
+      "body": {
+        "includeText": true,
+        "cite": "I.R.C. sec. 996"
+      }
+    },
+    {
+      "id": "TAX-006",
+      "suite": "tax-retrieval",
+      "path": "/api/v1/tax/retrieve",
+      "auth": "tax",
+      "body": {
+        "includeText": true,
+        "cite": "I.R.C. § 1054"
+      }
+    },
+    {
+      "id": "TAX-007",
+      "suite": "tax-retrieval",
+      "path": "/api/v1/tax/retrieve",
+      "auth": "tax",
+      "body": {
+        "includeText": true,
+        "cite": "I.R.C. § 3405"
+      }
+    },
+    {
+      "id": "TAX-008",
+      "suite": "tax-retrieval",
+      "path": "/api/v1/tax/retrieve",
+      "auth": "tax",
+      "body": {
+        "includeText": true,
+        "cite": "I.R.C. § 2703"
+      }
+    },
+    {
+      "id": "TAX-009",
+      "suite": "tax-retrieval",
+      "path": "/api/v1/tax/retrieve",
+      "auth": "tax",
+      "body": {
+        "includeText": true,
+        "cite": "I.R.C. § 5354"
+      }
+    },
+    {
+      "id": "TAX-010",
+      "suite": "tax-retrieval",
+      "path": "/api/v1/tax/retrieve",
+      "auth": "tax",
+      "body": {
+        "includeText": true,
+        "cite": "I.R.C. § 1501"
+      }
+    },
+    {
+      "id": "TAX-011",
+      "suite": "tax-retrieval",
+      "path": "/api/v1/tax/retrieve",
+      "auth": "tax",
+      "body": {
+        "includeText": true,
+        "cite": "I.R.C. § 2036"
+      }
+    },
+    {
+      "id": "TAX-012",
+      "suite": "tax-retrieval",
+      "path": "/api/v1/tax/retrieve",
+      "auth": "tax",
+      "body": {
+        "includeText": true,
+        "cite": "I.R.C. § 3512"
+      }
+    },
+    {
+      "id": "TAX-013",
+      "suite": "tax-retrieval",
+      "path": "/api/v1/tax/retrieve",
+      "auth": "tax",
+      "body": {
+        "includeText": true,
+        "cite": "I.R.C.  §  34"
+      }
+    },
+    {
+      "id": "TAX-014",
+      "suite": "tax-retrieval",
+      "path": "/api/v1/tax/retrieve",
+      "auth": "tax",
+      "body": {
+        "includeText": true,
+        "cite": "I.R.C. § 4661"
+      }
+    },
+    {
+      "id": "TAX-015",
+      "suite": "tax-retrieval",
+      "path": "/api/v1/tax/retrieve",
+      "auth": "tax",
+      "body": {
+        "includeText": true,
+        "cite": "I.R.C. § 5662"
+      }
+    },
+    {
+      "id": "TAX-016",
+      "suite": "tax-retrieval",
+      "path": "/api/v1/tax/retrieve",
+      "auth": "tax",
+      "body": {
+        "includeText": true,
+        "cite": "I.R.C. § 4131"
+      }
+    },
+    {
+      "id": "TAX-017",
+      "suite": "tax-retrieval",
+      "path": "/api/v1/tax/retrieve",
+      "auth": "tax",
+      "body": {
+        "includeText": true,
+        "cite": "I.R.C. § 581"
+      }
+    },
+    {
+      "id": "TAX-018",
+      "suite": "tax-retrieval",
+      "path": "/api/v1/tax/retrieve",
+      "auth": "tax",
+      "body": {
+        "includeText": true,
+        "cite": "Treas. Reg. § 1.1374-10"
+      }
+    },
+    {
+      "id": "TAX-019",
+      "suite": "tax-retrieval",
+      "path": "/api/v1/tax/retrieve",
+      "auth": "tax",
+      "body": {
+        "includeText": true,
+        "cite": "Treas. Reg. § 1.1245-6"
+      }
+    },
+    {
+      "id": "TAX-020",
+      "suite": "tax-retrieval",
+      "path": "/api/v1/tax/retrieve",
+      "auth": "tax",
+      "body": {
+        "includeText": true,
+        "cite": "Treas. Reg. § 1.1443-1"
+      }
+    },
+    {
+      "id": "TAX-021",
+      "suite": "tax-retrieval",
+      "path": "/api/v1/tax/retrieve",
+      "auth": "tax",
+      "body": {
+        "includeText": true,
+        "cite": "Treas. Reg. § 1.172-3"
+      }
+    },
+    {
+      "id": "TAX-022",
+      "suite": "tax-retrieval",
+      "path": "/api/v1/tax/retrieve",
+      "auth": "tax",
+      "body": {
+        "includeText": true,
+        "cite": "Treas. Reg. § 1.1503d-2"
+      }
+    },
+    {
+      "id": "TAX-023",
+      "suite": "tax-retrieval",
+      "path": "/api/v1/tax/retrieve",
+      "auth": "tax",
+      "body": {
+        "includeText": true,
+        "cite": "Treas. Reg. § 1.823-3"
+      }
+    },
+    {
+      "id": "TAX-024",
+      "suite": "tax-retrieval",
+      "path": "/api/v1/tax/retrieve",
+      "auth": "tax",
+      "body": {
+        "includeText": true,
+        "cite": "Treas. Reg. § 1.593-1"
+      }
+    },
+    {
+      "id": "TAX-025",
+      "suite": "tax-retrieval",
+      "path": "/api/v1/tax/retrieve",
+      "auth": "tax",
+      "body": {
+        "includeText": true,
+        "cite": "Treas. Reg. § 1.1092c-2"
+      }
+    },
+    {
+      "id": "TAX-026",
+      "suite": "tax-retrieval",
+      "path": "/api/v1/tax/retrieve",
+      "auth": "tax",
+      "body": {
+        "includeText": true,
+        "cite": "See Treas. Reg. § 1.23-5."
+      }
+    },
+    {
+      "id": "TAX-027",
+      "suite": "tax-retrieval",
+      "path": "/api/v1/tax/retrieve",
+      "auth": "tax",
+      "body": {
+        "includeText": true,
+        "cite": "Treas. Reg. § 1.6049-7t"
+      }
+    },
+    {
+      "id": "TAX-028",
+      "suite": "tax-retrieval",
+      "path": "/api/v1/tax/retrieve",
+      "auth": "tax",
+      "body": {
+        "includeText": true,
+        "cite": "Treas. Reg. § 1.453-6"
+      }
+    },
+    {
+      "id": "TAX-029",
+      "suite": "tax-retrieval",
+      "path": "/api/v1/tax/retrieve",
+      "auth": "tax",
+      "body": {
+        "includeText": true,
+        "cite": "Treas. Reg. § 1.245A-7"
+      }
+    },
+    {
+      "id": "TAX-030",
+      "suite": "tax-retrieval",
+      "path": "/api/v1/tax/retrieve",
+      "auth": "tax",
+      "body": {
+        "includeText": true,
+        "cite": "Treas. Reg. § 49.4253-8"
+      }
+    },
+    {
+      "id": "TAX-031",
+      "suite": "tax-retrieval",
+      "path": "/api/v1/tax/retrieve",
+      "auth": "tax",
+      "body": {
+        "includeText": true,
+        "cite": "Treas. Reg. § 1.7874-12t"
+      }
+    },
+    {
+      "id": "TAX-032",
+      "suite": "tax-retrieval",
+      "path": "/api/v1/tax/retrieve",
+      "auth": "tax",
+      "body": {
+        "includeText": true,
+        "cite": "Treas. Reg. § 301.6241-1t"
+      }
+    },
+    {
+      "id": "TAX-033",
+      "suite": "tax-retrieval",
+      "path": "/api/v1/tax/retrieve",
+      "auth": "tax",
+      "body": {
+        "includeText": true,
+        "cite": "Treas. Reg. § 1.962-4"
+      }
+    },
+    {
+      "id": "TAX-034",
+      "suite": "tax-retrieval",
+      "path": "/api/v1/tax/retrieve",
+      "auth": "tax",
+      "body": {
+        "includeText": true,
+        "cite": "PLR 200236036"
+      }
+    },
+    {
+      "id": "TAX-035",
+      "suite": "tax-retrieval",
+      "path": "/api/v1/tax/retrieve",
+      "auth": "tax",
+      "body": {
+        "includeText": true,
+        "cite": "I.R.S. Priv. Ltr. Rul. 200405014"
+      }
+    },
+    {
+      "id": "TAX-036",
+      "suite": "tax-retrieval",
+      "path": "/api/v1/tax/retrieve",
+      "auth": "tax",
+      "body": {
+        "includeText": true,
+        "cite": "PLR 202536042"
+      }
+    },
+    {
+      "id": "TAX-037",
+      "suite": "tax-retrieval",
+      "path": "/api/v1/tax/retrieve",
+      "auth": "tax",
+      "body": {
+        "includeText": true,
+        "cite": "I.R.S. Priv. Ltr. Rul. 201135028"
+      }
+    },
+    {
+      "id": "TAX-038",
+      "suite": "tax-retrieval",
+      "path": "/api/v1/tax/retrieve",
+      "auth": "tax",
+      "body": {
+        "includeText": true,
+        "cite": "IRS Priv Ltr Rul 201752010"
+      }
+    },
+    {
+      "id": "TAX-039",
+      "suite": "tax-retrieval",
+      "path": "/api/v1/tax/retrieve",
+      "auth": "tax",
+      "body": {
+        "includeText": true,
+        "cite": "I.R.S. Priv. Ltr. Rul. 201320001"
+      }
+    },
+    {
+      "id": "TAX-040",
+      "suite": "tax-retrieval",
+      "path": "/api/v1/tax/retrieve",
+      "auth": "tax",
+      "body": {
+        "includeText": true,
+        "cite": "PLR 202603004"
+      }
+    },
+    {
+      "id": "TAX-041",
+      "suite": "tax-retrieval",
+      "path": "/api/v1/tax/retrieve",
+      "auth": "tax",
+      "body": {
+        "includeText": true,
+        "cite": "I.R.S. Priv. Ltr. Rul. 202229006"
+      }
+    },
+    {
+      "id": "TAX-042",
+      "suite": "tax-retrieval",
+      "path": "/api/v1/tax/retrieve",
+      "auth": "tax",
+      "body": {
+        "includeText": true,
+        "cite": "PLR 202448008"
+      }
+    },
+    {
+      "id": "TAX-043",
+      "suite": "tax-retrieval",
+      "path": "/api/v1/tax/retrieve",
+      "auth": "tax",
+      "body": {
+        "includeText": true,
+        "cite": "I.R.S. Priv. Ltr. Rul. 200110026"
+      }
+    },
+    {
+      "id": "TAX-044",
+      "suite": "tax-retrieval",
+      "path": "/api/v1/tax/retrieve",
+      "auth": "tax",
+      "body": {
+        "includeText": true,
+        "cite": "PLR 200903023"
+      }
+    },
+    {
+      "id": "TAX-045",
+      "suite": "tax-retrieval",
+      "path": "/api/v1/tax/retrieve",
+      "auth": "tax",
+      "body": {
+        "includeText": true,
+        "cite": "I.R.S. Priv. Ltr. Rul. 201812008"
+      }
+    },
+    {
+      "id": "TAX-046",
+      "suite": "tax-retrieval",
+      "path": "/api/v1/tax/retrieve",
+      "auth": "tax",
+      "body": {
+        "includeText": true,
+        "cite": "plr-201942006"
+      }
+    },
+    {
+      "id": "TAX-047",
+      "suite": "tax-retrieval",
+      "path": "/api/v1/tax/retrieve",
+      "auth": "tax",
+      "body": {
+        "includeText": true,
+        "cite": "I.R.S. Priv. Ltr. Rul. 202326005"
+      }
+    },
+    {
+      "id": "TAX-048",
+      "suite": "tax-retrieval",
+      "path": "/api/v1/tax/retrieve",
+      "auth": "tax",
+      "body": {
+        "includeText": true,
+        "cite": "PLR 200011015"
+      }
+    },
+    {
+      "id": "TAX-049",
+      "suite": "tax-retrieval",
+      "path": "/api/v1/tax/retrieve",
+      "auth": "tax",
+      "body": {
+        "includeText": true,
+        "cite": "I.R.S. Priv. Ltr. Rul. 200830021"
+      }
+    },
+    {
+      "id": "TAX-050",
+      "suite": "tax-retrieval",
+      "path": "/api/v1/tax/retrieve",
+      "auth": "tax",
+      "body": {
+        "includeText": true,
+        "cite": "PLR 200647009"
+      }
+    },
+    {
+      "id": "TM-001",
+      "suite": "trademark-retrieval",
+      "path": "/api/v1/trademark/retrieve",
+      "auth": "trademark",
+      "body": {
+        "kind": "mark",
+        "includeHistory": false,
+        "serial": "78386567"
+      }
+    },
+    {
+      "id": "TM-002",
+      "suite": "trademark-retrieval",
+      "path": "/api/v1/trademark/retrieve",
+      "auth": "trademark",
+      "body": {
+        "kind": "mark",
+        "includeHistory": false,
+        "serial": "74616963"
+      }
+    },
+    {
+      "id": "TM-003",
+      "suite": "trademark-retrieval",
+      "path": "/api/v1/trademark/retrieve",
+      "auth": "trademark",
+      "body": {
+        "kind": "mark",
+        "includeHistory": false,
+        "serial": "74616982"
+      }
+    },
+    {
+      "id": "TM-004",
+      "suite": "trademark-retrieval",
+      "path": "/api/v1/trademark/retrieve",
+      "auth": "trademark",
+      "body": {
+        "kind": "mark",
+        "includeHistory": false,
+        "serial": "99132931"
+      }
+    },
+    {
+      "id": "TM-005",
+      "suite": "trademark-retrieval",
+      "path": "/api/v1/trademark/retrieve",
+      "auth": "trademark",
+      "body": {
+        "kind": "mark",
+        "includeHistory": false,
+        "serial": "87156372"
+      }
+    },
+    {
+      "id": "TM-006",
+      "suite": "trademark-retrieval",
+      "path": "/api/v1/trademark/retrieve",
+      "auth": "trademark",
+      "body": {
+        "kind": "mark",
+        "includeHistory": false,
+        "serial": "74 618225"
+      }
+    },
+    {
+      "id": "TM-007",
+      "suite": "trademark-retrieval",
+      "path": "/api/v1/trademark/retrieve",
+      "auth": "trademark",
+      "body": {
+        "kind": "mark",
+        "includeHistory": false,
+        "serial": "78380975"
+      }
+    },
+    {
+      "id": "TM-008",
+      "suite": "trademark-retrieval",
+      "path": "/api/v1/trademark/retrieve",
+      "auth": "trademark",
+      "body": {
+        "kind": "mark",
+        "includeHistory": false,
+        "serial": "74132578"
+      }
+    },
+    {
+      "id": "TM-009",
+      "suite": "trademark-retrieval",
+      "path": "/api/v1/trademark/retrieve",
+      "auth": "trademark",
+      "body": {
+        "kind": "mark",
+        "includeHistory": false,
+        "serial": "85863478"
+      }
+    },
+    {
+      "id": "TM-010",
+      "suite": "trademark-retrieval",
+      "path": "/api/v1/trademark/retrieve",
+      "auth": "trademark",
+      "body": {
+        "kind": "mark",
+        "includeHistory": false,
+        "serial": "78381018"
+      }
+    },
+    {
+      "id": "TM-011",
+      "suite": "trademark-retrieval",
+      "path": "/api/v1/trademark/retrieve",
+      "auth": "trademark",
+      "body": {
+        "kind": "mark",
+        "includeHistory": false,
+        "registration": "5740307"
+      }
+    },
+    {
+      "id": "TM-012",
+      "suite": "trademark-retrieval",
+      "path": "/api/v1/trademark/retrieve",
+      "auth": "trademark",
+      "body": {
+        "kind": "mark",
+        "includeHistory": false,
+        "registration": "5981851"
+      }
+    },
+    {
+      "id": "TM-013",
+      "suite": "trademark-retrieval",
+      "path": "/api/v1/trademark/retrieve",
+      "auth": "trademark",
+      "body": {
+        "kind": "mark",
+        "includeHistory": false,
+        "registration": "1709965"
+      }
+    },
+    {
+      "id": "TM-014",
+      "suite": "trademark-retrieval",
+      "path": "/api/v1/trademark/retrieve",
+      "auth": "trademark",
+      "body": {
+        "kind": "mark",
+        "includeHistory": false,
+        "registration": "4184742"
+      }
+    },
+    {
+      "id": "TM-015",
+      "suite": "trademark-retrieval",
+      "path": "/api/v1/trademark/retrieve",
+      "auth": "trademark",
+      "body": {
+        "kind": "mark",
+        "includeHistory": false,
+        "registration": "2022-477"
+      }
+    },
+    {
+      "id": "TM-016",
+      "suite": "trademark-retrieval",
+      "path": "/api/v1/trademark/retrieve",
+      "auth": "trademark",
+      "body": {
+        "kind": "mark",
+        "includeHistory": false,
+        "registration": "8566355"
+      }
+    },
+    {
+      "id": "TM-017",
+      "suite": "trademark-retrieval",
+      "path": "/api/v1/trademark/retrieve",
+      "auth": "trademark",
+      "body": {
+        "kind": "mark",
+        "includeHistory": false,
+        "registration": "6762080"
+      }
+    },
+    {
+      "id": "TM-018",
+      "suite": "trademark-retrieval",
+      "path": "/api/v1/trademark/retrieve",
+      "auth": "trademark",
+      "body": {
+        "kind": "mark",
+        "includeHistory": false,
+        "registration": "1734250"
+      }
+    },
+    {
+      "id": "TM-019",
+      "suite": "trademark-retrieval",
+      "path": "/api/v1/trademark/matter",
+      "auth": "trademark",
+      "body": {
+        "includeHistory": false,
+        "serial": "75153741"
+      }
+    },
+    {
+      "id": "TM-020",
+      "suite": "trademark-retrieval",
+      "path": "/api/v1/trademark/matter",
+      "auth": "trademark",
+      "body": {
+        "includeHistory": false,
+        "serial": "78402979"
+      }
+    },
+    {
+      "id": "TM-021",
+      "suite": "trademark-retrieval",
+      "path": "/api/v1/trademark/matter",
+      "auth": "trademark",
+      "body": {
+        "includeHistory": false,
+        "serial": "74621399"
+      }
+    },
+    {
+      "id": "TM-022",
+      "suite": "trademark-retrieval",
+      "path": "/api/v1/trademark/matter",
+      "auth": "trademark",
+      "body": {
+        "includeHistory": false,
+        "serial": "98559555"
+      }
+    },
+    {
+      "id": "TM-023",
+      "suite": "trademark-retrieval",
+      "path": "/api/v1/trademark/matter",
+      "auth": "trademark",
+      "body": {
+        "includeHistory": false,
+        "serial": "87158966"
+      }
+    },
+    {
+      "id": "TM-024",
+      "suite": "trademark-retrieval",
+      "path": "/api/v1/trademark/retrieve",
+      "auth": "trademark",
+      "body": {
+        "kind": "tmep",
+        "maxChars": 2000,
+        "section": "1608"
+      }
+    },
+    {
+      "id": "TM-025",
+      "suite": "trademark-retrieval",
+      "path": "/api/v1/trademark/retrieve",
+      "auth": "trademark",
+      "body": {
+        "kind": "tmep",
+        "maxChars": 2000,
+        "section": "206.04"
+      }
+    },
+    {
+      "id": "TM-026",
+      "suite": "trademark-retrieval",
+      "path": "/api/v1/trademark/retrieve",
+      "auth": "trademark",
+      "body": {
+        "kind": "tmep",
+        "maxChars": 2000,
+        "section": "705"
+      }
+    },
+    {
+      "id": "TM-027",
+      "suite": "trademark-retrieval",
+      "path": "/api/v1/trademark/retrieve",
+      "auth": "trademark",
+      "body": {
+        "kind": "tmep",
+        "maxChars": 2000,
+        "section": "TMEP 610"
+      }
+    },
+    {
+      "id": "TM-028",
+      "suite": "trademark-retrieval",
+      "path": "/api/v1/trademark/retrieve",
+      "auth": "trademark",
+      "body": {
+        "kind": "tmep",
+        "maxChars": 2000,
+        "section": "405.01"
+      }
+    },
+    {
+      "id": "TM-029",
+      "suite": "trademark-retrieval",
+      "path": "/api/v1/trademark/retrieve",
+      "auth": "trademark",
+      "body": {
+        "kind": "tmep",
+        "maxChars": 2000,
+        "section": "819"
+      }
+    },
+    {
+      "id": "TM-030",
+      "suite": "trademark-retrieval",
+      "path": "/api/v1/trademark/retrieve",
+      "auth": "trademark",
+      "body": {
+        "kind": "tbmp",
+        "maxChars": 2000,
+        "section": "118.02"
+      }
+    },
+    {
+      "id": "TM-031",
+      "suite": "trademark-retrieval",
+      "path": "/api/v1/trademark/retrieve",
+      "auth": "trademark",
+      "body": {
+        "kind": "tbmp",
+        "maxChars": 2000,
+        "section": "308.03"
+      }
+    },
+    {
+      "id": "TM-032",
+      "suite": "trademark-retrieval",
+      "path": "/api/v1/trademark/retrieve",
+      "auth": "trademark",
+      "body": {
+        "kind": "tbmp",
+        "maxChars": 2000,
+        "section": "411.02"
+      }
+    },
+    {
+      "id": "TM-033",
+      "suite": "trademark-retrieval",
+      "path": "/api/v1/trademark/retrieve",
+      "auth": "trademark",
+      "body": {
+        "kind": "tbmp",
+        "maxChars": 2000,
+        "section": "704.14"
+      }
+    },
+    {
+      "id": "TM-034",
+      "suite": "trademark-retrieval",
+      "path": "/api/v1/trademark/retrieve",
+      "auth": "trademark",
+      "body": {
+        "kind": "brief",
+        "includeText": true,
+        "includeHistory": false,
+        "id": "780a4b35-f9b3-4c74-a6d5-8334d3d23a29"
+      }
+    },
+    {
+      "id": "TM-035",
+      "suite": "trademark-retrieval",
+      "path": "/api/v1/trademark/retrieve",
+      "auth": "trademark",
+      "body": {
+        "kind": "brief",
+        "includeText": true,
+        "includeHistory": false,
+        "id": "bee16d4f-a817-4e44-8d77-dc447cbc5e16"
+      }
+    },
+    {
+      "id": "TM-036",
+      "suite": "trademark-retrieval",
+      "path": "/api/v1/trademark/retrieve",
+      "auth": "trademark",
+      "body": {
+        "kind": "brief",
+        "includeText": true,
+        "includeHistory": false,
+        "id": "bd55fed8-6a1e-4102-a55a-acddc37474fa"
+      }
+    },
+    {
+      "id": "TM-037",
+      "suite": "trademark-retrieval",
+      "path": "/api/v1/trademark/retrieve",
+      "auth": "trademark",
+      "body": {
+        "kind": "brief",
+        "includeText": true,
+        "includeHistory": false,
+        "id": "d282d2e8-2088-40e1-bac9-188e479c8a47"
+      }
+    },
+    {
+      "id": "TM-038",
+      "suite": "trademark-retrieval",
+      "path": "/api/v1/trademark/retrieve",
+      "auth": "trademark",
+      "body": {
+        "kind": "brief",
+        "includeText": true,
+        "includeHistory": false,
+        "id": "ff111d1d-1b54-46bb-9801-9cb5b8bbda29"
+      }
+    },
+    {
+      "id": "TM-039",
+      "suite": "trademark-retrieval",
+      "path": "/api/v1/statutes/retrieve",
+      "auth": "main",
+      "body": {
+        "query": "15 U.S.C. § 1121"
+      }
+    },
+    {
+      "id": "TM-040",
+      "suite": "trademark-retrieval",
+      "path": "/api/v1/statutes/retrieve",
+      "auth": "main",
+      "body": {
+        "query": "15 U.S.C. § 1115"
+      }
+    },
+    {
+      "id": "TM-041",
+      "suite": "trademark-retrieval",
+      "path": "/api/v1/statutes/retrieve",
+      "auth": "main",
+      "body": {
+        "query": "15 U.S.C. § 1054"
+      }
+    },
+    {
+      "id": "TM-042",
+      "suite": "trademark-retrieval",
+      "path": "/api/v1/statutes/retrieve",
+      "auth": "main",
+      "body": {
+        "query": "15  U.S.C.  §  1092"
+      }
+    },
+    {
+      "id": "TM-043",
+      "suite": "trademark-retrieval",
+      "path": "/api/v1/statutes/retrieve",
+      "auth": "main",
+      "body": {
+        "query": "15 U.S.C. § 1071"
+      }
+    },
+    {
+      "id": "TM-044",
+      "suite": "trademark-retrieval",
+      "path": "/api/v1/statutes/retrieve",
+      "auth": "main",
+      "body": {
+        "query": "15 U.S.C. § 1068"
+      }
+    },
+    {
+      "id": "TM-045",
+      "suite": "trademark-retrieval",
+      "path": "/api/v1/trademark/case",
+      "auth": "trademark",
+      "body": {
+        "mode": "retrieve",
+        "includeText": false,
+        "query": "Two Pesos, Inc. v. Taco Cabana, Inc., 505 U.S. 763 (1992)"
+      }
+    },
+    {
+      "id": "TM-046",
+      "suite": "trademark-retrieval",
+      "path": "/api/v1/trademark/case",
+      "auth": "trademark",
+      "body": {
+        "mode": "retrieve",
+        "includeText": false,
+        "query": "Qualitex Co. v. Jacobson Products Co., 514 U.S. 159 (1995)"
+      }
+    },
+    {
+      "id": "TM-047",
+      "suite": "trademark-retrieval",
+      "path": "/api/v1/trademark/case",
+      "auth": "trademark",
+      "body": {
+        "mode": "retrieve",
+        "includeText": false,
+        "query": "Wal-Mart Stores, Inc. v. Samara Brothers, Inc., 529 U.S. 205 (2000)"
+      }
+    },
+    {
+      "id": "TM-048",
+      "suite": "trademark-retrieval",
+      "path": "/api/v1/trademark/case",
+      "auth": "trademark",
+      "body": {
+        "mode": "retrieve",
+        "includeText": false,
+        "query": "KP Permanent Make-Up, Inc. vs. Lasting Impression I, Inc., 543 US 111 (2004)"
+      }
+    },
+    {
+      "id": "TM-049",
+      "suite": "trademark-retrieval",
+      "path": "/api/v1/trademark/case",
+      "auth": "trademark",
+      "body": {
+        "mode": "retrieve",
+        "includeText": false,
+        "query": "Matal v. Tam, 582 U.S. 218 (2017)"
+      }
+    },
+    {
+      "id": "TM-050",
+      "suite": "trademark-retrieval",
+      "path": "/api/v1/trademark/case",
+      "auth": "trademark",
+      "body": {
+        "mode": "retrieve",
+        "includeText": false,
+        "query": "Jack Daniel's Properties, Inc. v. VIP Products LLC, 599 U.S. 140 (2023)"
+      }
+    }
+  ]
+}

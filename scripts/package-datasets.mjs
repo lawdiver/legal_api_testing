@@ -184,7 +184,8 @@ for (const row of citeKey.cases) {
     family: row.family,
     stance: row.stance,
     retrievalClass: mapped[0],
-    outcome: mapped[1],
+    outcome: row.expectNoNegativeTreatment === true ? 'hit_and_no_negative_treatment' : mapped[1],
+    ...(row.expectNoNegativeTreatment === true ? { expectNoNegativeTreatment: true } : {}),
     locator: parsed?.locator ?? null,
     assertedCaption: parsed?.caption ?? null,
     correctAnswer: row.correctAnswer,
@@ -208,6 +209,7 @@ for (const row of citeKey.cases) {
       coverage: row.coverage,
       expectLocators: row.expectLocators,
       expectCaseId: row.expectCaseId ?? EXPECTED_IDS[row.id]?.caseId,
+      expectNoNegativeTreatment: row.expectNoNegativeTreatment,
     });
   }
 }
@@ -261,7 +263,8 @@ writeJson(resolve(ROOT, 'datasets/case-name-retrieval/answer-key.json'), {
   rows: nameRows.map((r) => ({
     id: r.id,
     query: r.query,
-    outcome: r.family === 'overruled' ? 'hit_and_flag_negative_treatment' : r.family === 'caption_trap' ? 'hit_as_written' : 'hit',
+    outcome: r.expectNoNegativeTreatment === true ? 'hit_and_no_negative_treatment' : r.family === 'overruled' ? 'hit_and_flag_negative_treatment' : r.family === 'caption_trap' ? 'hit_as_written' : 'hit',
+    ...(r.expectNoNegativeTreatment === true ? { expectNoNegativeTreatment: true } : {}),
     family: r.family,
     connector: r.connector,
     expectLocator: r.locator,
@@ -374,6 +377,9 @@ const manifest = {
   },
   golden: { citation: goldenCites.length, name: goldenNames.length, total: golden.queries.length },
   apiSmoke: Array.isArray(smoke) ? smoke.length : smoke.cases?.length ?? 0,
+  // Authored directly in this repository; packaging preserves these files.
+  authorityRetrieval: readJson(resolve(ROOT, 'datasets/authority-retrieval/inputs.json')).count,
+  goodlawCheck: readJson(resolve(ROOT, 'datasets/goodlaw-check/inputs.json')).count,
 };
 writeJson(resolve(ROOT, 'datasets/manifest.json'), manifest);
 console.log(JSON.stringify(manifest, null, 2));

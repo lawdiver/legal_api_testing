@@ -7,6 +7,9 @@
  *   - citation-retrieval golden only (8) — bulk 5,350 skipped (same cites as cite-check)
  *   - search/golden-set (77)
  *   - clr-bulk-repair (16 cites + 16 names + 16 queries)
+ *   - authority-retrieval: federal and state statutes, CFR, court rules (400),
+ *     tax (50), trademark (50)
+ *   - goodlaw-check (50)
  *
  * Skipped as duplicates / non-reliable:
  *   overruled-100, clr-gap-50, state-1006, anatomy-480, citation-retrieval 5350,
@@ -15,6 +18,9 @@
  * Usage:
  *   node scripts/run-reliable-api.mjs
  * Env: LAWDIVER_API_KEY (or LAWTOOLS_API_KEY), optional LAWDIVER_API_BASE
+ * Tax: LAWDIVER_TAX_KEY or SELF_TEST_TAX_API_KEY
+ * Trademark: LAWDIVER_TM_KEY or SELF_TEST_TRADEMARK_API_KEY
+ * Count without requests: node scripts/count-reliable-api.mjs
  */
 import {
   appendFileSync,
@@ -33,6 +39,9 @@ import {
   scoreRetrieve,
   scoreSearch,
 } from './lib/scoring.mjs';
+import { authorityIdentity, scoreAuthority, slimAuthorityResponse } from './lib/authority-scoring.mjs';
+import { countGroupCalls, formatGroupCalls } from './lib/group-counts.mjs';
+import { goodlawSummary, scoreGoodlaw } from './lib/goodlaw-scoring.mjs';
 
 const HERE = dirname(fileURLToPath(import.meta.url));
 const ROOT = resolve(HERE, '..');
@@ -91,7 +100,25 @@ function sleep(ms) {
   return new Promise((r) => setTimeout(r, ms));
 }
 
-async function api(method, path, body) {
+function specialtyKey(auth) {
+  const names = auth === 'tax'
+    ? ['LAWDIVER_TAX_KEY', 'LAWDIVER_TAX_API_KEY', 'SELF_TEST_TAX_API_KEY']
+    : ['LAWDIVER_TM_KEY', 'LAWDIVER_TRADEMARK_API_KEY', 'SELF_TEST_TRADEMARK_API_KEY'];
+  let text = '';
+  try {
+    text = readFileSync(resolve(ROOT, '../casediver/.env'), 'utf8');
+  } catch {
+    // Environment variables may still provide the key.
+  }
+  for (const name of names) {
+    if (process.env[name]?.trim()) return process.env[name].trim();
+    const m = text.match(new RegExp(`^${name}=(.+)$`, 'm'));
+    if (m?.[1].trim()) return m[1].trim().replace(/^['"]|['"]$/g, '');
+  }
+  return '';
+}
+
+async function api(method, path, body, apiKey = KEY) {
   let lastErr;
   for (let attempt = 1; attempt <= RETRIES; attempt++) {
     const ctrl = new AbortController();
@@ -101,7 +128,7 @@ async function api(method, path, body) {
       const res = await fetch(`${BASE}${path}`, {
         method,
         headers: {
-          Authorization: `Bearer ${KEY}`,
+          Authorization: `Bearer ${apiKey}`,
           'Content-Type': 'application/json',
           Accept: 'application/json',
         },
@@ -618,11 +645,110 @@ async function runClrBulkRepair() {
   });
 }
 
+// ─── Suite: statutes, regulations, court rules, tax and trademark ───
+const AUTHORITY_SUITES = [
+  ['federal-statute-retrieval', 'federal-statutes', 'authorities'],
+  ['state-statute-retrieval', 'state-statutes', 'authorities'],
+  ['cfr-retrieval', 'cfr', 'authorities'],
+  ['court-rule-retrieval', 'court-rules', 'authorities'],
+  ['tax-retrieval', 'tax', 'tax'],
+  ['trademark-retrieval', 'trademark', 'trademark'],
+];
+
+function selectedAuthoritySuites() {
+  return AUTHORITY_SUITES.filter(([suite, option, group]) =>
+    runAll || ONLY.has('authority-retrieval') || ONLY.has(suite) || ONLY.has(option) || ONLY.has(group));
+}
+
+async function runAuthorityRetrieval() {
+  const selected = selectedAuthoritySuites();
+  if (!selected.length) return;
+  const inputs = readJson(resolve(ROOT, 'datasets/authority-retrieval/inputs.json')).rows;
+  const keys = new Map(readJson(resolve(ROOT, 'datasets/authority-retrieval/answer-key.json')).rows.map(k => [k.id, k]));
+  const authKeys = { main: KEY };
+
+  for (const [suite] of selected) {
+    const rows = inputs.filter(r => r.suite === suite);
+    ensureSuite(suite, rows.length);
+    const todo = rows.filter(r => !alreadyDone(suite, r.id));
+    // Leave one slot below the API's four concurrent requests per key.
+    await mapPool(todo, Math.max(1, Math.min(CONCURRENCY, 3)), async row => {
+      const key = keys.get(row.id);
+      if (!key) throw new Error(`Missing authority answer key for ${row.id}`);
+      if (!(row.auth in authKeys)) authKeys[row.auth] = specialtyKey(row.auth);
+      const base = {
+        id: row.id,
+        family: key.family,
+        jurisdiction: key.jurisdiction,
+        variant: key.variant,
+        path: row.path,
+        query: row.body[key.field],
+        expect: key.citation || key.canonical,
+      };
+      if (!authKeys[row.auth]) {
+        recordScore(suite, 'error', { ...base, status: 0, err: `Missing ${row.auth} API key` });
+        return;
+      }
+      let r = await api('POST', row.path, row.body, authKeys[row.auth]);
+      if (r.status === 0 && r.json?.error === 'HTTP 429') {
+        await sleep(15_000);
+        r = await api('POST', row.path, row.body, authKeys[row.auth]);
+      }
+      if (r.status === 0 || (r.status >= 400 && r.status !== 404)) {
+        recordScore(suite, 'error', { ...base, status: r.status, err: r.json?.error || r.json });
+      } else {
+        recordScore(
+          suite,
+          scoreAuthority(key, r.json),
+          { ...base, got: authorityIdentity(key, r.json) },
+          { response: slimAuthorityResponse(r.json), ms: r.ms },
+        );
+      }
+      maybeReport();
+    });
+  }
+}
+
+// ─── Suite: good-law check ───────────────────────────────────────────
+async function runGoodlawCheck() {
+  const SUITE = 'goodlaw-check';
+  const inputs = readJson(resolve(ROOT, 'datasets/goodlaw-check/inputs.json')).rows;
+  const keys = new Map(readJson(resolve(ROOT, 'datasets/goodlaw-check/answer-key.json')).rows.map(k => [k.id, k]));
+  ensureSuite(SUITE, inputs.length);
+  const todo = inputs.filter(r => !alreadyDone(SUITE, r.id));
+  await mapPool(todo, Math.max(1, Math.min(CONCURRENCY, 2)), async row => {
+    const key = keys.get(row.id);
+    if (!key) throw new Error(`Missing good-law answer key for ${row.id}`);
+    const base = {
+      id: row.id,
+      family: key.family,
+      path: row.path,
+      query: `${key.caseName}, ${key.citation}`,
+      expect: key.expected === 'negative'
+        ? `Negative treatment${key.overruledBy ? ` by ${key.overruledBy}` : ''}`
+        : 'No overruling or reversal',
+    };
+    let r = await api(row.method, row.path);
+    if (r.status === 0 && r.json?.error === 'HTTP 429') {
+      await sleep(15_000);
+      r = await api(row.method, row.path);
+    }
+    if (r.status === 0 || (r.status >= 400 && r.status !== 404)) {
+      recordScore(SUITE, 'error', { ...base, status: r.status, err: r.json?.error || r.json });
+    } else {
+      recordScore(SUITE, scoreGoodlaw(key, r.json), { ...base, got: goodlawSummary(r.json) },
+        { response: r.json, ms: r.ms });
+    }
+    maybeReport();
+  });
+}
+
 // ─── main ────────────────────────────────────────────────────────────
 async function main() {
   console.log(`Starting reliable API run against ${BASE}`);
   console.log(`Out: ${OUT}`);
   console.log(state.dedupeNote);
+  console.log(formatGroupCalls());
   persist();
   maybeReport(true);
 
@@ -634,6 +760,8 @@ async function main() {
     if (runAll || ONLY.has('citation-golden')) await runCitationGolden();
     if (runAll || ONLY.has('search-golden')) await runSearchGolden();
     if (runAll || ONLY.has('clr')) await runClrBulkRepair();
+    await runAuthorityRetrieval();
+    if (runAll || ONLY.has('goodlaw-check') || ONLY.has('goodlaw') || ONLY.has('good-law')) await runGoodlawCheck();
   } finally {
     clearInterval(reportTimer);
     state.finished = true;
@@ -650,10 +778,12 @@ async function main() {
       missesJsonl: MISS_JSONL,
     };
     writeFileSync(resolve(OUT, 'COMBINED-FINAL.json'), JSON.stringify(combined, null, 2));
-    writeFileSync(
-      resolve(ROOT, 'runs', 'COMBINED-FINAL.json'),
-      JSON.stringify(combined, null, 2),
-    );
+    if (runAll) {
+      writeFileSync(
+        resolve(ROOT, 'runs', 'COMBINED-FINAL.json'),
+        JSON.stringify(combined, null, 2),
+      );
+    }
     maybeReport(true);
     console.log('FINISHED');
     console.log(readFileSync(resolve(OUT, 'progress-latest.txt'), 'utf8'));

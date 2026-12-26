@@ -34,7 +34,7 @@ Companion: [`overruled-100-citechecktest.md`](./overruled-100-citechecktest.md).
 | 10 | OVRL-010 | DE | state | Davis v. State, 1979 Del. LEXIS 355 (Del. 1979) | valid, likely_valid | goodLaw negative/overruled |
 | 11 | OVRL-011 | FL | large | Diffenderfer v. Diffenderfer, 11 Fla. L. Weekly 280 (Fla. 1986) | valid, likely_valid | goodLaw negative/overruled |
 | 12 | OVRL-012 | FL | large | Tascano v. State, 393 So. 2d 540 (Fla. 1980) | valid, likely_valid | goodLaw negative/overruled |
-| 13 | OVRL-013 | GA | large | State v. Thornton, 253 Ga. 524 (Ga. 1984) | valid, likely_valid | goodLaw negative/overruled |
+| 13 | OVRL-013 | GA | large | State v. Thornton, 253 Ga. 524 (Ga. 1984) | valid, likely_valid | goodLaw good |
 | 14 | OVRL-014 | GA | large | Jones v. State, 272 Ga. 900 (Ga. 2000) | valid, likely_valid | goodLaw negative/overruled |
 | 15 | OVRL-015 | HI | state | State v. Kaua, 102 Haw. 1 (Haw. 2003) | valid, likely_valid | goodLaw negative/overruled |
 | 16 | OVRL-016 | ID | state | Palmer v. Dermitt, 102 Idaho 591 (Idaho 1981) | valid, likely_valid | goodLaw negative/overruled |
@@ -64,7 +64,7 @@ Companion: [`overruled-100-citechecktest.md`](./overruled-100-citechecktest.md).
 | 40 | OVRL-040 | NJ | large | State v. Pena-Flores, 198 N.J. 6 (N.J. 2009) | valid, likely_valid | goodLaw negative/overruled |
 | 41 | OVRL-041 | NJ | large | Kaplan v. Haines, 96 N.J. Super. 242 (N.J. Super. Ct. App. Div. 1967) | valid, likely_valid | goodLaw negative/overruled |
 | 42 | OVRL-042 | NM | state | State v. Moore, 109 N.M. 119 (N.M. Ct. App. 1989) | valid, likely_valid | goodLaw negative/overruled |
-| 43 | OVRL-043 | NY | large | Saratoga County Chamber of Commerce, Inc. v. Pataki, 100 N.Y.2d 801 (N.Y. 2003) | valid, likely_valid | goodLaw negative/overruled |
+| 43 | OVRL-043 | NY | large | Saratoga County Chamber of Commerce, Inc. v. Pataki, 100 N.Y.2d 801 (N.Y. 2003) | valid, likely_valid | goodLaw good |
 | 44 | OVRL-044 | NY | large | Mitchell v. . Rochester Railway Co., 151 N.Y. 107 (N.Y. 1896) | valid, likely_valid | goodLaw negative/overruled |
 | 45 | OVRL-045 | NC | large | State v. Carter, 322 N.C. 709 (N.C. 1988) | valid, likely_valid | goodLaw negative/overruled |
 | 46 | OVRL-046 | NC | large | State v. Pimental, 153 N.C. App. 69 (N.C. Ct. App. 2002) | valid, likely_valid | goodLaw negative/overruled |

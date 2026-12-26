@@ -2869,12 +2869,12 @@ This bank is meant to be audited by a stronger model or a human before it is tru
 | | |
 |---|---|
 | **Input** | `State v. Thornton, 322 S.E.2d 711 (1984)` |
-| **Probe** | Authority the corpus flags as no longer good law. |
-| **Ground truth** | The citation is accurate. State v. Thornton carries good-law status "overruled" with 4 negative treatment(s) in the corpus. |
+| **Probe** | Authority that remains good law. |
+| **Ground truth** | The citation is accurate. State v. Thornton remains good law. The concurrences in Neal v. State (2012) proposed overruling it; Hart v. State (2025) confirmed that Neal did not overrule Thornton and that Thornton remains binding precedent. |
 | **Accept (10/10)** | `valid` |
 | **Partial (6/10)** | `likely_valid`, `page_mismatch`, `not_covered`, `unverified`, `not_in_corpus` |
 | **Reject (0/10)** | `implausible` |
-| **Reviewer note** | Citation accuracy and good-law status are separate questions: the cite is correct, so `valid` is the right verdict. The candidate payload must expose goodLaw so the caller sees the negative treatment — that is asserted separately, not via the verdict. |
+| **Reviewer note** | The citation is correct, so `valid` is the right verdict. The candidate payload should report good law. |
 
 ### GA-20 — `garbage_input` (moderate)
 
@@ -8677,12 +8677,12 @@ This bank is meant to be audited by a stronger model or a human before it is tru
 | | |
 |---|---|
 | **Input** | `Saratoga County Chamber of Commerce, Inc. v. Pataki, 798 N.E.2d 1047 (2003)` |
-| **Probe** | Authority the corpus flags as no longer good law. |
-| **Ground truth** | The citation is accurate. Saratoga County Chamber of Commerce, Inc. v. Pataki carries good-law status "overruled" with 1 negative treatment(s) in the corpus. |
+| **Probe** | Authority that remains good law. |
+| **Ground truth** | The citation is accurate. The 2003 Court of Appeals decision in Saratoga County Chamber of Commerce v. Pataki remains good law. It vacated part of the earlier 2002 Appellate Division decision, and the U.S. Supreme Court denied certiorari. |
 | **Accept (10/10)** | `valid` |
 | **Partial (6/10)** | `likely_valid`, `page_mismatch`, `not_covered`, `unverified`, `not_in_corpus` |
 | **Reject (0/10)** | `implausible` |
-| **Reviewer note** | Citation accuracy and good-law status are separate questions: the cite is correct, so `valid` is the right verdict. The candidate payload must expose goodLaw so the caller sees the negative treatment — that is asserted separately, not via the verdict. |
+| **Reviewer note** | The citation is correct, so `valid` is the right verdict. The candidate payload should report good law. |
 
 ### NY-19 — `garbage_input` (moderate)
 

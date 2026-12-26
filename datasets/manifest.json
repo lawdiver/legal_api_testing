@@ -101,5 +101,7 @@
     "name": 6,
     "total": 77
   },
-  "apiSmoke": 11
+  "apiSmoke": 11,
+  "authorityRetrieval": 500,
+  "goodlawCheck": 50
 }

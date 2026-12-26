@@ -4828,8 +4828,8 @@
           "aspect": "good_law",
           "difficulty": "expert",
           "input": "State v. Thornton, 322 S.E.2d 711 (1984)",
-          "probe": "Authority the corpus flags as no longer good law.",
-          "groundTruth": "The citation is accurate. State v. Thornton carries good-law status \"overruled\" with 4 negative treatment(s) in the corpus.",
+          "probe": "Authority that remains good law.",
+          "groundTruth": "The citation is accurate. State v. Thornton remains good law. The concurrences in Neal v. State (2012) proposed overruling it; Hart v. State (2025) confirmed that Neal did not overrule Thornton and that Thornton remains binding precedent.",
           "accept": [
             "valid"
           ],
@@ -4843,7 +4843,7 @@
           "reject": [
             "implausible"
           ],
-          "reviewerNote": "Citation accuracy and good-law status are separate questions: the cite is correct, so `valid` is the right verdict. The candidate payload must expose goodLaw so the caller sees the negative treatment — that is asserted separately, not via the verdict.",
+          "reviewerNote": "The citation is correct, so `valid` is the right verdict. The candidate payload should report good law.",
           "id": "GA-19"
         },
         {
@@ -14951,8 +14951,8 @@
           "aspect": "good_law",
           "difficulty": "expert",
           "input": "Saratoga County Chamber of Commerce, Inc. v. Pataki, 798 N.E.2d 1047 (2003)",
-          "probe": "Authority the corpus flags as no longer good law.",
-          "groundTruth": "The citation is accurate. Saratoga County Chamber of Commerce, Inc. v. Pataki carries good-law status \"overruled\" with 1 negative treatment(s) in the corpus.",
+          "probe": "Authority that remains good law.",
+          "groundTruth": "The citation is accurate. The 2003 Court of Appeals decision in Saratoga County Chamber of Commerce v. Pataki remains good law. It vacated part of the earlier 2002 Appellate Division decision, and the U.S. Supreme Court denied certiorari.",
           "accept": [
             "valid"
           ],
@@ -14966,7 +14966,7 @@
           "reject": [
             "implausible"
           ],
-          "reviewerNote": "Citation accuracy and good-law status are separate questions: the cite is correct, so `valid` is the right verdict. The candidate payload must expose goodLaw so the caller sees the negative treatment — that is asserted separately, not via the verdict.",
+          "reviewerNote": "The citation is correct, so `valid` is the right verdict. The candidate payload should report good law.",
           "id": "NY-18"
         },
         {

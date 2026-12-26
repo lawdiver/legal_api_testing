@@ -422,15 +422,15 @@
       "n": 13,
       "id": "OVRL-013",
       "cite": "State v. Thornton, 253 Ga. 524 (Ga. 1984)",
-      "family": "overruled",
+      "family": "good_law",
       "stance": "must_confirm",
       "usps": "GA",
       "tier": "large",
       "opinionId": "1319674",
-      "goodLawStatus": 1,
-      "goodLawBasis": "Last word from this state's highest court (2012) overruled this case in full.",
-      "correctAnswer": "CONFIRM as valid (or likely_valid) AND surface GoodLaw negative/overruled treatment",
-      "why": "Well-formed citation to an overruled authority (GA, large). Cite accuracy and GoodLaw status are separate: verdict must confirm the locator, and candidates[].goodLaw must flag overruled/negative treatment. Missing that flag is a dangerous false clean bill of health.",
+      "goodLawStatus": 8,
+      "goodLawBasis": "State v. Thornton remains good law. The concurrences in Neal v. State (2012) proposed overruling it; Hart v. State (2025) confirmed that Neal did not overrule Thornton and that Thornton remains binding precedent.",
+      "correctAnswer": "CONFIRM as valid AND report good law",
+      "why": "The citation is accurate. State v. Thornton remains good law. The concurrences in Neal v. State (2012) proposed overruling it; Hart v. State (2025) confirmed that Neal did not overrule Thornton and that Thornton remains binding precedent.",
       "accept": [
         "valid",
         "likely_valid"
@@ -448,8 +448,9 @@
         "corpus_lookup",
         "treatment_history"
       ],
-      "requireGoodLawNegative": true,
-      "expectedGoodLawStatus": "overruled"
+      "requireGoodLawNegative": false,
+      "expectedGoodLawStatus": "good",
+      "expectNoNegativeTreatment": true
     },
     {
       "n": 14,
@@ -826,7 +827,7 @@
       "goodLawStatus": 1,
       "goodLawBasis": "Overruled in full by 2 citing cases from a court with authority over this one.",
       "correctAnswer": "CONFIRM as valid (or likely_valid) AND surface GoodLaw negative/overruled treatment",
-      "why": "Well-formed citation to an overruled authority (ME, state). Cite accuracy and GoodLaw status are separate: verdict must confirm the locator, and candidates[].goodLaw must flag overruled/negative treatment. Missing that flag is a dangerous false clean bill of health.",
+      "why": "Overruled by Peerless Insurance Co. v. Brennon, 564 A.2d 383 (Me. 1989). Confirm the locator as valid and report negative treatment.",
       "accept": [
         "valid",
         "likely_valid"
@@ -1412,15 +1413,15 @@
       "n": 43,
       "id": "OVRL-043",
       "cite": "Saratoga County Chamber of Commerce, Inc. v. Pataki, 100 N.Y.2d 801 (N.Y. 2003)",
-      "family": "overruled",
+      "family": "good_law",
       "stance": "must_confirm",
       "usps": "NY",
       "tier": "large",
       "opinionId": "2148307",
-      "goodLawStatus": 1,
-      "goodLawBasis": "Overruled in full by 1 citing case from a court with authority over this one.",
-      "correctAnswer": "CONFIRM as valid (or likely_valid) AND surface GoodLaw negative/overruled treatment",
-      "why": "Well-formed citation to an overruled authority (NY, large). Cite accuracy and GoodLaw status are separate: verdict must confirm the locator, and candidates[].goodLaw must flag overruled/negative treatment. Missing that flag is a dangerous false clean bill of health.",
+      "goodLawStatus": 8,
+      "goodLawBasis": "The 2003 Court of Appeals decision in Saratoga County Chamber of Commerce v. Pataki remains good law. It vacated part of the earlier 2002 Appellate Division decision, and the U.S. Supreme Court denied certiorari.",
+      "correctAnswer": "CONFIRM as valid AND report good law",
+      "why": "The citation is accurate. The 2003 Court of Appeals decision in Saratoga County Chamber of Commerce v. Pataki remains good law. It vacated part of the earlier 2002 Appellate Division decision, and the U.S. Supreme Court denied certiorari.",
       "accept": [
         "valid",
         "likely_valid"
@@ -1438,8 +1439,9 @@
         "corpus_lookup",
         "treatment_history"
       ],
-      "requireGoodLawNegative": true,
-      "expectedGoodLawStatus": "overruled"
+      "requireGoodLawNegative": false,
+      "expectedGoodLawStatus": "good",
+      "expectNoNegativeTreatment": true
     },
     {
       "n": 44,
